@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Echo Lease",
+  "logline": "A man rents out his future spoken words to survive, until he realizes he has none left for the moment that matters most.",
+  "theme": "The true cost of trading the future for the present.",
+  "twist": "The words he leased away were his final apology to his dying daughter.",
+  "ending": "What is the price of a voice when nobody is left to listen?",
+  "scenes": [
+   {
+    "narration": "I sold the very next five thousand words I was supposed to speak, just to pay last month's rent.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, sitting in a dimly lit, cramped apartment, staring at a glowing digital contract.",
+    "camera": "Vertical medium close-up, sharp focus on the man's anxious eyes.",
+    "transition": "Hard cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "The leasing company handles everything. They harvest my future conversations straight from my brain before I even voice them.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, touching his temple as a blue digital tether blinks faintly.",
+    "camera": "Vertical close-up, tracking slight head movement.",
+    "transition": "Match cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "At first, it felt harmless. I stayed quiet, letting the automated system chatter away on my behalf during boring meetings.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, sitting silently in an office while his phone speaks a synthesized sentence.",
+    "camera": "Vertical wide shot, high angle.",
+    "transition": "Quick pan",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Then the restrictions started. I could no longer greet strangers, complain about the weather, or whisper sweet things to anyone.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, pressing his hand tightly over his mouth in a quiet hallway.",
+    "camera": "Vertical close-up on mouth and hand.",
+    "transition": "Slow push-in",
+    "mood": "Tense"
+   },
+   {
+    "narration": "My phone chimed with the daily quota update. Four thousand words spent today. My bank account finally stopped bleeding red.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, looking down at a banking app showing a green positive balance.",
+    "camera": "Vertical insert shot of the phone screen reflecting in his eyes.",
+    "transition": "Fast zoom",
+    "mood": "Relieved"
+   },
+   {
+    "narration": "That is when my phone buzzed with an emergency alert from the hospital. My daughter had just woken up.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, eyes widening in sheer panic as a red hospital notification pops up.",
+    "camera": "Vertical extreme close-up on the glaring red alert.",
+    "transition": "Jerk cut",
+    "mood": "Terrified"
+   },
+   {
+    "narration": "I sprinted through the sterile hospital corridors, gasping for air, needing to tell her how sorry I was for staying away.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, running frantically down a bright white hospital hallway.",
+    "camera": "Vertical tracking shot moving backward ahead of him.",
+    "transition": "Blur pan",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "I threw open her hospital room door, desperate to speak, but my throat locked up completely. Not a single sound came out.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, standing frozen in a doorway, mouth open in a silent scream.",
+    "camera": "Vertical wide shot framing the empty hospital bed.",
+    "transition": "Slow fade",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "The leasing app flashed a final notification on my locked screen: Lease fulfilled. Zero words remaining in your account.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, looking down at his phone displaying a mocking zero balance.",
+    "camera": "Vertical close-up on the dark, lifeless phone screen.",
+    "transition": "Hard cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "She smiled at me from the pillows, waiting for the apology I had traded away just to buy dinner.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, standing by a bedside with tears carving clean tracks down his dusty face.",
+    "camera": "Vertical slow push-in on his tear-stained face.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "He sold his future words to survive.",
+  "title": "The Echo Lease",
+  "caption": "Arthur traded tomorrow's voice just to get through today, never expecting the interest would be billed in goodbyes. When the moment came to speak his final truth, the ledger was empty.\n\nWhat is a future worth if the present steals everything?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "scifi",
+   "dystopia",
+   "emotional",
+   "storytelling",
+   "writing",
+   "fiction",
+   "plotwist",
+   "shortfilm"
+  ]
+ }
+}

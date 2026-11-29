@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Echo Floor",
+  "logline": "A teenager investigating a phone call from his long-lost mother discovers that his entire life inside his family's shop is a digital loop hiding a dark secret beneath the floorboards.",
+  "theme": "Identity and reality",
+  "twist": "Leo is not the real person living in the shop\u2014he is a digital echo created to guard the real trapped teenager in the cellar.",
+  "ending": "As the cellar locks forever, the narrator realizes he is trapped in the very illusion he was built to protect.",
+  "scenes": [
+   {
+    "narration": "My dead mother just called my phone. Her trembling voice warned me never to open the cellar door under the floorboards.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie stands in a dimly lit vintage record shop filled with vinyl crates and warm neon lighting, staring in shock at his glowing smartphone screen.",
+    "camera": "Extreme close-up on face and glowing smartphone screen",
+    "transition": "Quick cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "She vanished two years ago, but the caller ID clearly displayed her name, along with an urgent background sound of blaring sirens.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates and warm neon lighting, holding the glowing phone to his ear with a terrified expression.",
+    "camera": "Medium shot slightly low angle",
+    "transition": "Dissolve",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "I stepped toward the heavy wooden trapdoor hidden behind vinyl crates, feeling cold air seep through the ancient, rusted iron hinges.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates and warm neon lighting, kneeling beside a heavy wooden trapdoor on the wooden floor.",
+    "camera": "Slow push-in high angle looking down",
+    "transition": "Fade to black",
+    "mood": "Tense"
+   },
+   {
+    "narration": "My hand shook as I pulled the brass ring, revealing a pitch-black staircase leading down into a hollow, echoing darkness below.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates and warm neon lighting, lifting an open wooden trapdoor that reveals a dark staircase.",
+    "camera": "Over-the-shoulder shot down into darkness",
+    "transition": "Wipe",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Halfway down the steps, my phone buzzed again with a text message containing a single horrifying photo of my current living room.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop setting, standing on dark cellar stairs with blue phone screen light illuminating his pale face.",
+    "camera": "Close-up on phone screen showing interior photo",
+    "transition": "Quick cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "In the photo, someone wearing my exact green hoodie was standing right behind me near the shop counter, clutching a heavy crowbar.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie on dark cellar stairs in the vintage record shop, looking back up toward the open trapdoor in panic.",
+    "camera": "Dutch angle medium shot",
+    "transition": "Match cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I sprinted back upstairs, but the record shop was completely silent, empty, and locked tight from the outside with heavy iron chains.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates and warm neon lighting, pulling frantically on chained glass front doors.",
+    "camera": "Wide tracking shot",
+    "transition": "Dissolve",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "That is when the voicemail played automatically on speaker, revealing the frantic truth: I was the intruder who disappeared two years ago.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates and warm neon lighting, dropping his hands while neon light casts long shadows.",
+    "camera": "Medium close-up slow zoom",
+    "transition": "Fade to dark",
+    "mood": "Mind-bending"
+   },
+   {
+    "narration": "The real Leo was trapped below this entire time, and my memories were just phantom echoes trapped inside a digital loop.",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates, staring down into the glowing basement hole where another figure sits.",
+    "camera": "High angle shot looking past Leo down into basement",
+    "transition": "Slow dissolve",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "Now the cellar door is locking from the outside, and my mother\u2019s voice whispers: who is really trapped in the dark?",
+    "visual_prompt": "19-year-old Leo with messy brown hair and a faded green hoodie in a dimly lit vintage record shop filled with vinyl crates, watching the floor trapdoor slam shut in total shadow.",
+    "camera": "Extreme close-up on Leo's eyes reflecting darkness",
+    "transition": "Fade to black",
+    "mood": "Gut-wrenching"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Who is actually answering the phone?",
+  "title": "The Echo Floor",
+  "caption": "Leo thought he was just a regular teenager helping out in the family shop. But every repeated phrase and glitching memory hides a terrifying truth waiting beneath the floorboards. Are you real, or just a copy?",
+  "hashtags": [
+   "cinematic",
+   "shortfilm",
+   "scifi",
+   "mystery",
+   "thriller",
+   "identity",
+   "twist",
+   "dystopian",
+   "simulation",
+   "storytelling",
+   "mindblown"
+  ]
+ }
+}
