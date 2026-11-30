@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Last Receipt",
+  "logline": "A frugal man discovers his daily coffee shop receipts are actually purchasing fragments of his future memories.",
+  "theme": "The hidden cost of routine.",
+  "twist": "The final receipt was for the memories of his own funeral, which he had already paid for.",
+  "ending": "What memory are you buying today?",
+  "scenes": [
+   {
+    "narration": "Every single morning, twenty-eight year old Leo buys a black coffee, unaware his receipt lists more than just milk.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, inside a brightly lit modern cafe holding a white receipt.",
+    "camera": "Extreme close-up on the thermal receipt paper printing black ink.",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Leo, 28, messy dark hair, in a gray hoodie, glances at the paper, ignoring the weird charge listed right below caffeine.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, standing inside the modern cafe, frowning at the paper.",
+    "camera": "Medium shot pushing in over his shoulder.",
+    "transition": "Smooth pan",
+    "mood": "Curious"
+   },
+   {
+    "narration": "It reads itemized joy: Tuesday's laugh with Maya, priced at four dollars and fifty cents. A memory sold.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, inside the cafe, staring wide-eyed at the small text.",
+    "camera": "Macro insert of the receipt text blurring slightly.",
+    "transition": "Fast zoom",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Leo, 28, messy dark hair, in a gray hoodie, remembers laughing yesterday, but his chest suddenly feels entirely hollow and cold.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, inside the cafe, clutching his chest in sudden panic.",
+    "camera": "Handheld tracking shot circling Leo.",
+    "transition": "Match cut",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "He checks yesterday's slip in his pocket. Item: the smell of rain. Cost: three dollars. Already gone forever.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, frantically pulling crumpled paper from his pocket inside the cafe.",
+    "camera": "Quick montage of hands shuffling papers.",
+    "transition": "Jump cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "Leo, 28, messy dark hair, in a gray hoodie, rushes to the counter, slamming his fists down on the slick wooden surface.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, leaning aggressively over the cafe counter, demanding answers.",
+    "camera": "Low angle looking up at Leo's angry face.",
+    "transition": "Whip pan",
+    "mood": "Aggressive"
+   },
+   {
+    "narration": "The barista smiles, sliding today's final bill across. You keep buying habits, Leo. We just supply the cost.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, staring at a calm barista across the cafe counter.",
+    "camera": "Two-shot tracking profile of the exchange.",
+    "transition": "Slow push-in",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Leo, 28, messy dark hair, in a gray hoodie, looks down at the new paper trembling violently in his shaking fingers.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, looking down at his trembling hands holding the final white slip.",
+    "camera": "Close-up on trembling hands and paper.",
+    "transition": "Dissolve",
+    "mood": "Dread"
+   },
+   {
+    "narration": "The final item reads: tomorrow's peaceful goodbye. Paid in full. No refunds allowed. His time has run completely out.",
+    "visual_prompt": "Vertical framing. Leo, 28, messy dark hair, wearing a worn gray hoodie, standing alone in the now empty, dark cafe.",
+    "camera": "High angle overhead shot pulling straight up.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "Leo, 28, messy dark hair, in a gray hoodie, vanishes into thin air. What memory are you buying today?",
+    "visual_prompt": "Vertical framing. An empty cafe stool, a fluttering receipt on the floor, Leo is entirely gone.",
+    "camera": "Static wide shot holding on the empty seat.",
+    "transition": "Final cut",
+    "mood": "Chilling"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every morning cup bought his tomorrow.",
+  "title": "The Last Receipt",
+  "caption": "He tracked every penny of his mundane routine, never suspecting the currency was his own timeline. When the final slip printed, he realized he had just paid for the day he'd be buried.\n\nWhat would you pay to unsee your end?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "thriller",
+   "darkfiction",
+   "existential",
+   "mystery",
+   "twistofthefate",
+   "flashfiction",
+   "mindblown"
+  ]
+ }
+}

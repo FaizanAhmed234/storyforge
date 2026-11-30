@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Tip Jar's Secret",
+  "logline": "A weary barista discovers that the digital tips left by her favorite regular are actually paying for her own funeral.",
+  "theme": "Mortality and unseen kindness",
+  "twist": "The generous tipper is not a living customer, but her future self sending funds backward through a terminal glitch.",
+  "ending": "A final realization that every coin she spends buys another day of borrowed time.",
+  "scenes": [
+   {
+    "narration": "My favorite regular just tipped me five hundred dollars. Too bad the receipt prints from a grave.",
+    "visual_prompt": "Close-up of Maya, a 24-year-old woman with messy dark curls and a faded green apron, staring at a glowing card reader inside a cozy, dimly lit caf\u00e9.",
+    "camera": "Extreme close-up pushing back to medium shot",
+    "transition": "Hard cut",
+    "mood": "Shocking and unsettling"
+   },
+   {
+    "narration": "Leo always orders a black coffee at precisely seven a.m. He leaves a massive digital tip every single day.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, watching an older man in a wool coat walk away from the wooden counter in the cozy caf\u00e9.",
+    "camera": "Tracking shot from behind the counter",
+    "transition": "Smooth match cut",
+    "mood": "Mysterious and calm"
+   },
+   {
+    "narration": "Today, the tip note didn't say thanks. It listed the exact cost of my own burial plot.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, holding a small thermal receipt with shaking hands in the cozy caf\u00e9.",
+    "camera": "Insert shot of the receipt focusing on printed text",
+    "transition": "Quick zoom",
+    "mood": "Dread"
+   },
+   {
+    "narration": "My heart slammed against my ribs. I ran to the front door to call out his name, but he was gone.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, pushing open the glass door and looking down an empty, rain-slicked city street.",
+    "camera": "Over-the-shoulder wide shot",
+    "transition": "Fast pan",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "I checked the terminal history. Every single transaction from Leo traced back to an internal routing number.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, tapping frantically on the glowing screen of the caf\u00e9's point-of-sale terminal.",
+    "camera": "Low angle looking up at her tense face",
+    "transition": "Whip pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The routing number belonged to an account that hasn't even been opened yet. An account registered under my own name.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, staring wide-eyed at a bank ledger displayed on the glowing terminal screen.",
+    "camera": "Push in on her terrified eyes",
+    "transition": "Dissolve",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "Leo isn't a customer. He's just the courier delivering what is left of my savings from the future.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, standing alone in the quiet, shadows-filled cozy caf\u00e9 at closing time.",
+    "camera": "Static medium wide shot",
+    "transition": "Slow fade",
+    "mood": "Melancholy"
+   },
+   {
+    "narration": "If he keeps paying for my funeral in advance, that means the date is already set in stone.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, tracing her fingers slowly across the polished wooden counter.",
+    "camera": "Close up on her trembling hands",
+    "transition": "Hard cut",
+    "mood": "Tragic"
+   },
+   {
+    "narration": "I look at the tip jar sitting by the register. It rattles with coins, heavy with tomorrow's inevitability.",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, looking down at a glass jar filled with dollar bills and shiny coins on the counter.",
+    "camera": "Slow orbit around the jar",
+    "transition": "Smooth push-in",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Would you keep accepting tips if every dollar you earned bought you one less day to live?",
+    "visual_prompt": "Maya, 24, with messy dark curls and a faded green apron, staring directly into the camera lens inside the dim cozy caf\u00e9 as the lights flicker off.",
+    "camera": "Direct-to-camera lock-off",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her favorite regular was tipping from the future.",
+  "title": "The Tip Jar's Secret",
+  "caption": "Every tap on the screen felt like a lifeline in a suffocating shift, until the sender's identity finally loaded. Some kindnesses transcend time, but the cost of survival is terrifying.\n\nWould you want to know how much time you have left?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "timetravel",
+   "mysterious",
+   "baristalife",
+   "emotional",
+   "darkfiction",
+   "twistending",
+   "creativewriting",
+   "microfiction"
+  ]
+ }
+}
