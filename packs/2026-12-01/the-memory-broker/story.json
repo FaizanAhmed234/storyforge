@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Memory Broker",
+  "logline": "A woman selling her worst memories realizes the buyer is planting them as his own.",
+  "theme": "Identity ownership",
+  "twist": "The buyer is not erasing her pain; he is absorbing it to build his stolen life.",
+  "ending": "If he owns your worst mistakes, who are you standing here right now?",
+  "scenes": [
+   {
+    "narration": "I just sold the night my car crashed into the lake for four hundred bucks.",
+    "visual_prompt": "Close-up of Maya, 25, short dark bob hair, wearing a worn denim jacket, sitting in a dim neon-lit broker office.",
+    "camera": "Extreme close-up on face, slow push in",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The broker, a pale man named Leo, clicked his silver device and drained the memory right from my skull.",
+    "visual_prompt": "Maya, 25, short dark bob hair, denim jacket, in the dim neon office as a glowing blue wire pulls light from her temple.",
+    "camera": "Medium shot, tracking the glowing wire",
+    "transition": "Smooth pan",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "A sharp, hollow ringing echoed in my ears as the heavy terror of drowning instantly vanished.",
+    "visual_prompt": "Maya, 25, short dark bob hair, denim jacket, gasping in the dim neon office, touching her smooth forehead with relief.",
+    "camera": "Close-up on hands and face",
+    "transition": "Quick dissolve",
+    "mood": "Relief"
+   },
+   {
+    "narration": "Most people sell their joy just to pay rent, but I sell the agony I cannot survive alone.",
+    "visual_prompt": "Maya, 25, short dark bob hair, denim jacket, walking out onto a rainy concrete city street at night.",
+    "camera": "Wide tracking shot from behind",
+    "transition": "Match cut",
+    "mood": "Melancholy"
+   },
+   {
+    "narration": "Three days later, I saw Leo on the news accepting an award for bravery at a lake rescue.",
+    "visual_prompt": "Maya, 25, short dark bob, denim jacket, staring up at a giant outdoor TV screen showing a smiling man in a suit.",
+    "camera": "Push in from wide to screen reflection in her eyes",
+    "transition": "Fast zoom",
+    "mood": "Shock"
+   },
+   {
+    "narration": "He was crying, clutching the trophy, describing every single terrifying detail of my car sinking underwater.",
+    "visual_prompt": "Maya, 25, short dark bob, denim jacket, standing frozen on the wet pavement as people rush past her.",
+    "camera": "Low angle, orbiting around her",
+    "transition": "Whip pan",
+    "mood": "Uneasy"
+   },
+   {
+    "narration": "My heart raced. He didn't just store my trauma in a vault. He lived it.",
+    "visual_prompt": "Maya, 25, short dark bob, denim jacket, gripping her jacket tighter as rain pours down her face.",
+    "camera": "Tight close-up, shaky cam",
+    "transition": "Jcut",
+    "mood": "Paranoid"
+   },
+   {
+    "narration": "I ran back to the broker shop, slamming my fists against the locked glass door until my knuckles bled.",
+    "visual_prompt": "Maya, 25, short dark bob, soaked denim jacket, beating frantically on a dark, empty storefront window.",
+    "camera": "Handheld medium shot, chaotic movement",
+    "transition": "Hard cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Inside, the neon sign flickered off, leaving only a glowing digital frame on the empty desk.",
+    "visual_prompt": "Maya, 25, short dark bob, soaked denim jacket, peering through the glass at a lonely glowing monitor inside.",
+    "camera": "POV through the glass, slow pull back",
+    "transition": "Slow fade",
+    "mood": "Creepy"
+   },
+   {
+    "narration": "On the screen, my name flashed as sold. If he is living my worst mistakes, then who am I?",
+    "visual_prompt": "Maya, 25, short dark bob, soaked denim jacket, staring at her own reflection fading in the dark glass.",
+    "camera": "Extreme close-up on her eyes reflecting the dark room",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Selling my worst memories. He bought them all.",
+  "title": "The Memory Broker",
+  "caption": "She thought parting with her deepest trauma was the ultimate relief. But when strangers start living the exact life she tried to forget, she realizes he didn't buy her pain to bury it\u2014he used it to become her.\n\nWho are you when someone else wears your scars?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "psychologicalthriller",
+   "identity",
+   "mindbend",
+   "darkfiction",
+   "storytelling",
+   "mystery",
+   "twistoftheplot",
+   "existential"
+  ]
+ }
+}

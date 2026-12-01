@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Memory Lease",
+  "logline": "A woman discovers her landlord is charging her rent in actual childhood memories.",
+  "theme": "The true cost of survival",
+  "twist": "She realizes she never lived those memories; she only rented them to feel human.",
+  "ending": "If I never owned my past, whose life am I standing inside right now?",
+  "scenes": [
+   {
+    "narration": "My landlord doesn't want my money. He just took my very first memory of riding a red bicycle.",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, standing inside a dimly lit cramped apartment.",
+    "camera": "Extreme close-up on her wide, panicked eyes",
+    "transition": "Hard cut",
+    "mood": "Tense and unsettling"
+   },
+   {
+    "narration": "Maya, 24, wearing an oversized green hoodie, touches her empty mind as the vivid flash of the red bicycle vanishes.",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, touching her forehead in an empty apartment with peeling wallpaper.",
+    "camera": "Medium tracking shot following her movement",
+    "transition": "Smooth pan",
+    "mood": "Confused and vulnerable"
+   },
+   {
+    "narration": "Mr. Vance, 60, wearing a sharp grey suit, holds a glowing glass jar containing my stolen afternoon in the hallway.",
+    "visual_prompt": "Mr. Vance, 60, neatly combed grey hair, sharp grey suit, holding a glowing glass jar in a narrow hallway.",
+    "camera": "Over-the-shoulder shot looking at Mr. Vance",
+    "transition": "Quick zoom",
+    "mood": "Cold and clinical"
+   },
+   {
+    "narration": "He smiles warmly, his voice dripping with false kindness. Memories are legal tender now, he whispers softly to me.",
+    "visual_prompt": "Mr. Vance, 60, grey hair, sharp grey suit, smiling coldly in a narrow hallway holding the glowing jar.",
+    "camera": "Low angle close-up on his face",
+    "transition": "Match cut",
+    "mood": "Menacing"
+   },
+   {
+    "narration": "Maya, 24, wearing an oversized green hoodie, backs away into her cold kitchen. Rent is due, and my mind is empty.",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, retreating into a sparse kitchen with bare counters.",
+    "camera": "Wide static shot showing the cramped kitchen",
+    "transition": "Dissolve",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "If I do not pay him tonight, he promises to evict every single feeling I have left inside.",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, biting her lip nervously by the kitchen counter.",
+    "camera": "Push in slowly on her face",
+    "transition": "Fast cut",
+    "mood": "Terrified"
+   },
+   {
+    "narration": "I reach deep into my past and offer him the smell of rain on my mother's porch.",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, extending her trembling hand toward the dark apartment doorway.",
+    "camera": "Close-up on her trembling hand",
+    "transition": "Whip pan",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "Mr. Vance takes the rain, and instantly my mother's face blurs into an unrecognizable white smudge of nothing.",
+    "visual_prompt": "Mr. Vance, 60, grey hair, sharp grey suit, accepting a second glowing jar as the hallway dims further.",
+    "camera": "Medium shot of the exchange",
+    "transition": "Fade to black",
+    "mood": "Tragic"
+   },
+   {
+    "narration": "Maya, 24, wearing an oversized green hoodie, looks around the bare room. Nothing belongs to me anymore.",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, standing alone in an entirely empty, whitewashed room.",
+    "camera": "High angle wide shot",
+    "transition": "Slow zoom out",
+    "mood": "Eerie and hollow"
+   },
+   {
+    "narration": "If I never owned my past, whose life am I standing inside right now?",
+    "visual_prompt": "Maya, 24, short dark hair, wearing an oversized green hoodie, staring blankly into the camera as her reflection fades.",
+    "camera": "Extreme close-up staring straight down the lens",
+    "transition": "Final fade",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Rent is due. Your first-grade summer.",
+  "title": "The Memory Lease",
+  "caption": "She thought she was paying for a roof over her head with cash. But the ledger showed a heavier currency\u2014the scent of her grandmother's kitchen, the thrill of her first bike ride. Now the apartment is paid in full, and she realizes those golden years never belonged to her at all.\n\nWhat would you pay just to feel human?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "psychologicalthriller",
+   "darksurrealism",
+   "writing",
+   "storytelling",
+   "memories",
+   "mindbend",
+   "fiction",
+   "creativestory"
+  ]
+ }
+}
