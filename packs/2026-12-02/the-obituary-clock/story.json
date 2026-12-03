@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Obituary Clock",
+  "logline": "A man discovers an app that counts down the exact minutes until people die, until it flags his own daughter.",
+  "theme": "Mortality and control",
+  "twist": "The app doesn't predict death; it sets the timer for when the person is erased from everyone's memory.",
+  "ending": "When her timer hits zero, my phone buzzes, and I stare at a child I no longer remember having.",
+  "scenes": [
+   {
+    "narration": "My phone buzzed with an app I never downloaded, showing a countdown timer over my sleeping wife's face.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie staring at a glowing smartphone in a dark bedroom.",
+    "camera": "Extreme close-up on the phone screen",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Zero hours, twelve minutes. I panicked, shaking her awake, begging her to tell me if she felt sick.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie shaking a startled woman in a dimly lit bedroom.",
+    "camera": "Medium shaky shot",
+    "transition": "Quick pan",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "She smiled, completely fine. Exactly twelve minutes later, a stray lightning bolt struck our bedroom window, killing her instantly.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie shielding his face as a bright flash shatters the window.",
+    "camera": "Wide dynamic angle",
+    "transition": "Flash cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "I spent weeks drowning in grief, until I noticed the app was still running, tracking numbers above passing strangers.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie sitting alone in a crowded, rainy cafe staring at his phone.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Match cut",
+    "mood": "Melancholy"
+   },
+   {
+    "narration": "Every single countdown was accurate. People dropped dead precisely when their digital clock hit zero.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie watching a man on the street collapse as a timer hits zero.",
+    "camera": "POV zoom",
+    "transition": "Fast zoom",
+    "mood": "Tense"
+   },
+   {
+    "narration": "It was a death predictor. I tried to delete it, but the icon stubbornly refused to leave my screen.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie swiping angrily at a smartphone screen in a dark room.",
+    "camera": "Close-up on face",
+    "transition": "Whip pan",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Then, yesterday, the app updated. A new name appeared at the top, paired with a terrifyingly short timer.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie gasping in horror at his phone screen in the kitchen.",
+    "camera": "Push in",
+    "transition": "Smash cut",
+    "mood": "Horror"
+   },
+   {
+    "narration": "It was my seven-year-old daughter, Lily. Her countdown read just three minutes. I grabbed her and ran outside.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie frantically picking up a young girl in a bright yellow jacket.",
+    "camera": "Tracking shot",
+    "transition": "Fast cut",
+    "mood": "Panic"
+   },
+   {
+    "narration": "We stood safely in the open street as her timer hit zero. No lightning struck. No car crashed.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie standing on an empty sidewalk holding a little girl, looking confused.",
+    "camera": "Wide static shot",
+    "transition": "Slow fade",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "She looked up and asked, mister, who are you? The app dinged, and my entire history with her vanished.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a grey hoodie looking down at a confused little girl in a bright yellow jacket.",
+    "camera": "Slow push in on his hollow eyes",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "The app counts down. Then it chose her.",
+  "title": "The Obituary Clock",
+  "caption": "Every stranger has a timer. You watch the minutes slip away, powerless to stop the inevitable. But when the countdown appears over your daughter's face, you realize the seconds aren't for dying\u2014they're for forgetting.\n\nWould you want to know when everyone you love forgets you ever existed?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "cinematic",
+   "thriller",
+   "mortality",
+   "mindbend",
+   "darkfiction",
+   "storytelling",
+   "existential",
+   "plottwist"
+  ]
+ }
+}

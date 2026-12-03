@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Weight of Gold",
+  "logline": "A courier discovers his own sweat is literally turning into solid gold, until he realizes what his body is actually spending to make it.",
+  "theme": "The hidden cost of sudden wealth",
+  "twist": "The gold isn't being created by his body; it's replacing his own skeleton, bone by bone.",
+  "ending": "How much of you is left when you can finally afford everything?",
+  "scenes": [
+   {
+    "narration": "My sweat doesn't wash off in the shower anymore. It dries into flakes of twenty-four karat gold.",
+    "visual_prompt": "Close up of Leo, 25, short dark messy hair, wearing a worn gray hoodie, in a steamy bathroom wiping glowing yellow flakes from his arm.",
+    "camera": "Extreme close-up on skin, tracking movement",
+    "transition": "Hard cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "I scraped a single drop off my wrist and sold it for rent money. The landlord just stared.",
+    "visual_prompt": "Leo, 25, short dark messy hair, in a gray hoodie, inside a dimly lit cramped apartment, handing a glittering coin to a shocked older man.",
+    "camera": "Medium shot, eye-level",
+    "transition": "Quick pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Soon rent wasn't enough. I needed a new car, a penthouse, a life I only saw on screens.",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing an expensive black jacket, standing inside a massive luxury glass-walled penthouse overlooking the city.",
+    "camera": "Wide angle, slow push-in",
+    "transition": "Smooth match cut",
+    "mood": "Eager"
+   },
+   {
+    "narration": "So I sat in the sauna for hours, sweating out my fortune, pushing my body to the absolute limit.",
+    "visual_prompt": "Leo, 25, short dark messy hair, shirtless, sitting in a glowing wooden sauna, heavy golden sweat pouring down his chest.",
+    "camera": "Medium close-up, shaky cam",
+    "transition": "Fast cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "The wealth piled up in glass jars by my bed. Millions of dollars gleaming in the dark.",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing a gray hoodie, sitting on a massive silk bed surrounded by glowing jars filled with gold dust.",
+    "camera": "High angle looking down",
+    "transition": "Slow zoom",
+    "mood": "Greedy"
+   },
+   {
+    "narration": "Then came the morning my right arm refused to bend. It didn't hurt. It just felt impossibly heavy.",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing a gray hoodie, staring blankly at his stiff, unmoving arm in the morning light.",
+    "camera": "Close-up on arm and hand",
+    "transition": "Jump cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "I grabbed a kitchen knife and pressed it against my forearm, needing to know why it was locking up.",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing a gray hoodie, in a modern kitchen, holding a sharp knife near his rigid forearm.",
+    "camera": "Tight over-the-shoulder shot",
+    "transition": "Match cut",
+    "mood": "Terrified"
+   },
+   {
+    "narration": "The blade didn't cut flesh. It scraped against solid metal with a sickening, metallic screech.",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing a gray hoodie, staring in horror as a silver blade scrapes against exposed golden bone.",
+    "camera": "Macro shot on incision point",
+    "transition": "Fast zoom",
+    "mood": "Horrifying"
+   },
+   {
+    "narration": "The gold wasn't coming from my sweat. My entire skeleton was quietly turning into solid bullion.",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing a torn gray hoodie, looking at an X-ray screen showing a glowing gold spine and ribs.",
+    "camera": "Medium shot, eerie backlighting",
+    "transition": "Dissolve",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "I am the richest man alive. But tell me, how much of you is left when you can finally afford everything?",
+    "visual_prompt": "Leo, 25, short dark messy hair, wearing a gray hoodie, sitting completely frozen and heavy in the center of a blindingly rich, empty room.",
+    "camera": "Static wide shot, slowly dimming lights",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Rich beyond measure. Dying by degrees.",
+  "title": "The Weight of Gold",
+  "caption": "Every coin in his pocket cost him a piece of himself. True wealth demands a sacrifice, but some prices are never meant to be paid.\n\nWhat would you trade to have it all?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "darkfantasy",
+   "storytelling",
+   "thriller",
+   "wealth",
+   "twistedending",
+   "horror",
+   "fiction",
+   "mystery",
+   "gold"
+  ]
+ }
+}

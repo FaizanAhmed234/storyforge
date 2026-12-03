@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Goodbye Fee",
+  "logline": "A heartbroken man tries to delete his ex-fiancee from his cloud memories, only to discover the algorithm charges him in living days.",
+  "theme": "The true cost of erasing grief.",
+  "twist": "The deletion fee didn't take future days from him; it took days from her living heart.",
+  "ending": "How many days left do we have to pay?",
+  "scenes": [
+   {
+    "narration": "My phone just charged me five thousand dollars to delete my dead fiancee from the cloud forever.",
+    "visual_prompt": "Close-up of twenty-five-year-old Leo with messy brown hair and a dark hoodie, staring at a glowing phone screen in a dark, messy bedroom.",
+    "camera": "Extreme close-up on phone, fast push in",
+    "transition": "Hard cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Leo didn't want money. The app popped up a new menu demanding something far more precious than cash.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, staring wide-eyed at a glowing phone screen in a dark bedroom.",
+    "camera": "Medium shot, slight dutch angle",
+    "transition": "Quick whip pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "It wanted time. Seventy-two hours of my own future life, sliced right off my biological clock to wipe her clean.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, tapping a red confirmation button on his phone in a dark bedroom.",
+    "camera": "Close-up on thumb tapping screen",
+    "transition": "Match cut",
+    "mood": "Reckless"
+   },
+   {
+    "narration": "I pressed confirm. Her smiling face vanished from my gallery instantly, replaced by a cold, empty gray box.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, looking at a blank phone screen in a dark bedroom.",
+    "camera": "Medium push in on Leo's face",
+    "transition": "Smash cut",
+    "mood": "Hollow"
+   },
+   {
+    "narration": "A sudden, sharp pain flared in my chest. I fell to my knees, gasping as three whole days evaporated.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, clutching his chest and falling on the bedroom floor.",
+    "camera": "Low angle tracking shot down",
+    "transition": "Fast zoom",
+    "mood": "Painful"
+   },
+   {
+    "narration": "I caught my breath and laughed through the tears. Finally, I was free. No more memories to haunt me.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, sitting on the floor, breathing heavily in the dark bedroom.",
+    "camera": "Medium shot, static",
+    "transition": "Dissolve",
+    "mood": "Relieved"
+   },
+   {
+    "narration": "Then my phone buzzed with a breaking news alert. A miracle at the hospital across town.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, looking down at a flashing notification banner on his phone.",
+    "camera": "Over-the-shoulder shot on phone",
+    "transition": "Hard cut",
+    "mood": "Shocked"
+   },
+   {
+    "narration": "Maya, who had been brain dead on life support for weeks, suddenly woke up gasping for air.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, staring in absolute horror at a news photo on his phone.",
+    "camera": "Push in on terrified eyes",
+    "transition": "Rapid zoom",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "The screen showed her alive in the hospital bed, weeping because her memory of me was completely gone.",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, dropping his phone onto the dark bedroom floor.",
+    "camera": "Wide shot from above",
+    "transition": "Match cut",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "I bought her life back by stealing our past. How many days left do we have to pay?",
+    "visual_prompt": "Twenty-five-year-old Leo with messy brown hair and a dark hoodie, staring blankly at the dark ceiling from the floor.",
+    "camera": "Extreme close-up on tearful eye",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Erasing her memory cost his life.",
+  "title": "The Goodbye Fee",
+  "caption": "To delete his fianc\u00e9e from the cloud, he paid the algorithmic price\u2014not knowing the currency was drawn from her living heart. Would you pay to unlove someone?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "emotional",
+   "cyberpunk",
+   "twistofthefate",
+   "cinematics",
+   "grief",
+   "heartbreak",
+   "ai",
+   "storytelling",
+   "darkfantasies"
+  ]
+ }
+}
