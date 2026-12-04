@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Echo Room",
+  "logline": "A man realizes the voice in his smart apartment is not artificial intelligence, but his own future self screaming warnings.",
+  "theme": "The terrifying weight of future regret.",
+  "twist": "The apartment is not recording him; he is the one who built the loop to trap his past self.",
+  "ending": "Who is going to warn you when your time runs out?",
+  "scenes": [
+   {
+    "narration": "Your smart home just lied to your face. Listen closely to the walls before it speaks again.",
+    "visual_prompt": "Close-up of Leo, a 28-year-old man with messy brown hair and a faded black hoodie, standing inside a minimalist white smart apartment.",
+    "camera": "Extreme close-up on his ear, tracking to a wide shot",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Every morning at seven, the wall speaker repeats my exact thoughts before I even form the words in my head.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, standing in the same minimalist white smart apartment, staring at the sleek speaker panel.",
+    "camera": "Medium tracking shot",
+    "transition": "Smooth match cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "I asked it to stop copying me. Instead, the voice changed from a smooth computer tone into my own.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, in the minimalist white smart apartment, pressing his palms against the drywall in panic.",
+    "camera": "Push in on his terrified face",
+    "transition": "Quick zoom",
+    "mood": "Dread"
+   },
+   {
+    "narration": "It whispered a date one week from today. The exact moment my heart is scheduled to completely stop beating.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, inside the minimalist white smart apartment, looking down at his trembling hands.",
+    "camera": "Low angle looking up",
+    "transition": "Fade in",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "I tried to smash the speaker with a heavy iron lamp, but the wiring inside was entirely hollow.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, smashing a wall panel in the minimalist white smart apartment, revealing empty space.",
+    "camera": "Handheld frantic motion",
+    "transition": "Smash cut",
+    "mood": "Chaotic"
+   },
+   {
+    "narration": "No cables. No microchips. Just an endless tunnel of dark concrete stretching deep down inside the building.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, peering into a dark hole in the wall of the minimalist white smart apartment.",
+    "camera": "Over-the-shoulder gaze",
+    "transition": "Slow push",
+    "mood": "Claustrophobic"
+   },
+   {
+    "narration": "A handwritten note fluttered up from the dark abyss. My own handwriting, dated ten years in the future.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, holding a torn piece of paper inside the minimalist white smart apartment.",
+    "camera": "Insert shot of the paper",
+    "transition": "Quick pan",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "The note read: 'I built this room to warn you, but you spent all your time trying to fix the walls.'",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, reading the note in the bright minimalist white smart apartment with tearful eyes.",
+    "camera": "Tight focus on eyes",
+    "transition": "Slow zoom",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "Footsteps echoed from inside the dark tunnel beneath my feet. Heavy, dying footsteps that sounded exactly like mine.",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, staring down at the floor of the minimalist white smart apartment as shadows move.",
+    "camera": "High angle straight down",
+    "transition": "Match cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I am not talking to an algorithm. I am the echo. Who is going to warn you when your time runs out?",
+    "visual_prompt": "Leo, 28 years old, brown hair, black hoodie, looking directly into the camera inside the darkening minimalist white smart apartment.",
+    "camera": "Static medium close-up",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "The smart home speaks with your voice.",
+  "title": "The Echo Room",
+  "caption": "Every command you give is met with a terrifying warning from years ahead. But it isn't an algorithm trapped in the walls\u2014it's the architecture of your own regret.\n\nWould you listen, or build the cage yourself?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "cinematic",
+   "thriller",
+   "timeloop",
+   "smartrome",
+   "darkscifi",
+   "mindbend",
+   "existential",
+   "storytelling"
+  ]
+ }
+}

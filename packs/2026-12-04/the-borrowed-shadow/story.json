@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Borrowed Shadow",
+  "logline": "A lonely woman realizes her shadow belongs to someone else who is living her life.",
+  "theme": "Identity theft of the soul",
+  "twist": "She is the shadow projecting a real person who finally decided to step away.",
+  "ending": "Who is casting who into the dark now?",
+  "scenes": [
+   {
+    "narration": "My shadow just walked away from me down this narrow, rainy city alley without my permission.",
+    "visual_prompt": "Close-up of Maya, 25, messy dark hair, oversized beige trench coat, standing in a dim city alley as her dark silhouette detaches from her feet and steps forward.",
+    "camera": "Low angle, tracking shot following the moving shadow.",
+    "transition": "Hard cut",
+    "mood": "Eerie and shocking"
+   },
+   {
+    "narration": "I chased it past flickering streetlamps, desperate to catch my own silhouette before it vanished forever.",
+    "visual_prompt": "Maya, 25, messy dark hair, oversized beige trench coat, running frantically through a damp city alley chasing a darting human-shaped shadow.",
+    "camera": "Handheld, shaky camera behind Maya.",
+    "transition": "Fast whip pan",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "It stopped outside a crowded cafe window and pressed its dark hands against the warm glass.",
+    "visual_prompt": "Maya's shadow standing outside a bright, bustling cafe, touching the glass window, cast against a warm yellow interior in the city.",
+    "camera": "Medium shot facing the cafe window from the outside.",
+    "transition": "Smooth match cut",
+    "mood": "Curious"
+   },
+   {
+    "narration": "Inside sat a woman laughing with friends, wearing clothes I never owned and living a joyful life.",
+    "visual_prompt": "Inside the bright cafe, Maya, 25, messy dark hair, oversized beige trench coat, peers through the window at a vibrant woman laughing at a table.",
+    "camera": "Over-the-shoulder shot looking into the cafe.",
+    "transition": "Cross dissolve",
+    "mood": "Longing"
+   },
+   {
+    "narration": "My shadow slipped right under the front door and merged smoothly beneath the laughing stranger's feet.",
+    "visual_prompt": "Maya's dark silhouette sliding under the cafe door and attaching itself perfectly to the shoes of the laughing woman inside.",
+    "camera": "Extreme low angle floor shot.",
+    "transition": "Quick cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "I banged on the glass, screaming my lungs out, but nobody inside turned around to look.",
+    "visual_prompt": "Maya, 25, messy dark hair, oversized beige trench coat, pounding frantically on the cafe window while people inside ignore her completely.",
+    "camera": "Tight close-up on Maya's panicked face and hands on glass.",
+    "transition": "Jolting cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Then I looked down at my own feet standing firmly on the cold, wet pavement.",
+    "visual_prompt": "Maya, 25, messy dark hair, oversized beige trench coat, looking down at her own feet in the puddle where no shadow exists.",
+    "camera": "High angle looking straight down at her feet.",
+    "transition": "Slow zoom in",
+    "mood": "Dawning horror"
+   },
+   {
+    "narration": "There was no dark shape beneath me. Not a single trace of myself left behind.",
+    "visual_prompt": "Maya, 25, messy dark hair, oversized beige trench coat, standing under a glaring streetlamp with feet casting zero shadow on the ground.",
+    "camera": "Wide establishing shot of the empty pavement.",
+    "transition": "Match cut",
+    "mood": "Terrifying realization"
+   },
+   {
+    "narration": "The woman inside the cafe stood up, grabbed her coat, and smiled right at the glass.",
+    "visual_prompt": "The happy woman inside the cafe stands up, looks directly through the glass at Maya, and flashes a knowing, triumphant smile.",
+    "camera": "Medium close-up framing the smiling woman through the window.",
+    "transition": "Slow push in",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "She walked out into the light, leaving me trapped in the dark. Who is casting who now?",
+    "visual_prompt": "Maya, 25, messy dark hair, oversized beige trench coat, fading into a transparent silhouette against the brick wall as the other woman walks past.",
+    "camera": "Extreme close-up on Maya's eyes as they turn translucent.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Whose life are you actually living?",
+  "title": "The Borrowed Shadow",
+  "caption": "For years, she thought she was the one casting the silhouette on the wall. But when the light shifted, she realized she was only the projection\u2014and the real woman had finally walked away.\n\nAre you sure you're the one in control?",
+  "hashtags": [
+   "shortfilm",
+   "cinematic",
+   "psychologicalthriller",
+   "identity",
+   "darkfantasy",
+   "mindblown",
+   "shortstory",
+   "existential",
+   "plottwist",
+   "storytelling"
+  ]
+ }
+}
