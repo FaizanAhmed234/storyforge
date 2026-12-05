@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Truth App",
+  "logline": "A teenager downloads a viral app that instantly reveals people's hidden thoughts, only to scan her own mother and discover a terrifying reality.",
+  "theme": "Ignorance is often a vital shield.",
+  "twist": "The app doesn't read minds; it records the exact moment someone plans to kill you.",
+  "ending": "When the screen turns red, you realize the monster was holding your hand all along.",
+  "scenes": [
+   {
+    "narration": "My phone buzzed with the only app everyone at school was whispering about. It claimed to read hidden thoughts instantly.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, standing in a brightly lit suburban kitchen at night, looking at a glowing smartphone screen.",
+    "camera": "Extreme close-up on the glowing phone screen, push in fast",
+    "transition": "hard cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "I pointed the camera at my best friend laughing on the sofa. Words floated above her head. She hated my laugh.",
+    "visual_prompt": "17-year-old girl with shoulder-length brown hair and a black hoodie, holding a phone up in a cozy living room, pointing it at a couch.",
+    "camera": "Over-the-shoulder shot panning quickly",
+    "transition": "smash cut",
+    "mood": "shocked"
+   },
+   {
+    "narration": "My chest went cold. I scanned the guy who sat behind me in math. His text bubble said he wanted to ruin me.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, standing in the same living room, eyes wide with panic staring at her phone.",
+    "camera": "Medium handheld shot, shaky",
+    "transition": "fast whip pan",
+    "mood": "paranoid"
+   },
+   {
+    "narration": "Everyone was wearing a mask. Every single person walking this earth carried venom behind their sweet smiles and warm greetings.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, turning around slowly in the living room, looking terrified.",
+    "camera": "Circular dolly shot around the character",
+    "transition": "match cut",
+    "mood": "dread"
+   },
+   {
+    "narration": "Then I heard footsteps on the stairs. My mother walked in holding a warm cup of tea with a loving smile.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, watching an older woman enter the kitchen holding a mug.",
+    "camera": "Low angle tracking shot",
+    "transition": "slow fade",
+    "mood": "suspenseful"
+   },
+   {
+    "narration": "I raised the phone, my hands shaking violently. I needed to know if her gentle hugs were just a sick trap.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, raising her smartphone with trembling hands in the kitchen.",
+    "camera": "Close-up on trembling hands and phone lens",
+    "transition": "hard cut",
+    "mood": "terrified"
+   },
+   {
+    "narration": "The camera focused on her smiling face. The screen didn't show petty insults or hidden annoyance like the others.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, staring in disbelief at the phone screen in the kitchen.",
+    "camera": "Push in on her wide, tearful eyes",
+    "transition": "rapid zoom",
+    "mood": "icy"
+   },
+   {
+    "narration": "Bold crimson letters bled across the display. It wasn't a stray thought. It was a countdown timer for my murder.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, illuminated by a harsh red glow from her phone in the dark kitchen.",
+    "camera": "Extreme close-up on the red text reflecting in her eyes",
+    "transition": "hard cut",
+    "mood": "nightmarish"
+   },
+   {
+    "narration": "She set the tea down on the counter, her smile never fading as she stepped closer with a heavy knife.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, backing away from an older woman holding a kitchen knife.",
+    "camera": "Wide tracking shot from behind the counter",
+    "transition": "slow motion",
+    "mood": "horrific"
+   },
+   {
+    "narration": "The app didn't read what people thought. It showed you who was planning to kill you tonight. She smiled.",
+    "visual_prompt": "17-year-old girl, shoulder-length brown hair, black hoodie, trapped against the kitchen wall as a shadow looms over her.",
+    "camera": "Dutch angle, slow zoom to black",
+    "transition": "fade to black",
+    "mood": "haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Some secrets are meant to stay buried.",
+  "title": "The Truth App",
+  "caption": "She downloaded the viral app just to see what people really thought. But when she scanned her mother, the screen didn't show a thought\u2014it showed a countdown. Would you want to know if your own family was coming for you?",
+  "hashtags": [
+   "thriller",
+   "shortstory",
+   "scarystories",
+   "twistending",
+   "suspense",
+   "darkfiction",
+   "mindblown",
+   "creepypasta",
+   "cinematic",
+   "storytelling"
+  ]
+ }
+}

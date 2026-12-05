@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Applause Delay",
+  "logline": "A street performer realizes that every sound he makes takes exactly three minutes to reach the ears of his audience.",
+  "theme": "Perception and delay",
+  "twist": "The audience he is playing to left the square three minutes ago.",
+  "ending": "Who are they clapping for?",
+  "scenes": [
+   {
+    "narration": "My guitar strings snap with a loud metal crack, but the silent crowd just stands completely still.",
+    "visual_prompt": "Leo, 22, messy brown hair, wearing a worn denim jacket, standing in a historic European cobblestone plaza holding an acoustic guitar.",
+    "camera": "Medium close-up, sharp focus on Leo's tense face.",
+    "transition": "Hard cut",
+    "mood": "Confused"
+   },
+   {
+    "narration": "Three long minutes pass before a single person in the front row suddenly gasps and clutches their ears.",
+    "visual_prompt": "Leo in the same worn denim jacket, standing in the cobblestone plaza, watching the crowd react belatedly.",
+    "camera": "Wide shot, static angle.",
+    "transition": "Smooth match cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Sound doesn't travel instantly in this strange town. Every single note I play is trapped in time.",
+    "visual_prompt": "Leo in the denim jacket strumming his guitar furiously in the plaza.",
+    "camera": "Low angle, tracking push-in.",
+    "transition": "Quick pan",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "I strum a fast, joyful melody to cheer them up, knowing they won't hear my joy until later.",
+    "visual_prompt": "Leo in the denim jacket smiling broadly while aggressively playing guitar in the plaza.",
+    "camera": "Close-up on hands and guitar strings.",
+    "transition": "Whip pan",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "They start dancing and cheering wildly to the rhythm of a song I finished playing ages ago.",
+    "visual_prompt": "Leo in the denim jacket watching the distant crowd cheer in the plaza.",
+    "camera": "Over-the-shoulder shot.",
+    "transition": "Cross dissolve",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "I want to warn them about the storm rolling in behind the clock tower, but my voice is too slow.",
+    "visual_prompt": "Leo in the denim jacket looking up at dark storm clouds over the plaza clock tower.",
+    "camera": "Extreme wide shot.",
+    "transition": "Hard cut",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "I shout a desperate warning into the empty air, waiting for the delayed echo to finally reach them.",
+    "visual_prompt": "Leo in the denim jacket shouting with a strained face in the empty plaza.",
+    "camera": "Medium shot, shaky cam.",
+    "transition": "Fast zoom",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "The crowd reacts to my warning now, running for cover just as the heavy rain starts falling down.",
+    "visual_prompt": "Leo in the denim jacket standing in the rain as people scatter across the plaza.",
+    "camera": "High angle shot.",
+    "transition": "Match cut",
+    "mood": "Chaotic"
+   },
+   {
+    "narration": "I look down at my guitar case and realize the scattered coins inside were left by nobody at all.",
+    "visual_prompt": "Leo in the soaking wet denim jacket looking inside an empty guitar case in the rain.",
+    "camera": "Close-up on the open case.",
+    "transition": "Slow fade",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "The clapping echoes from empty streets. Who are they clapping for if no one is left here?",
+    "visual_prompt": "Leo in the drenched denim jacket standing entirely alone in the empty, dark plaza.",
+    "camera": "Wide overhead shot pulling up high.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "His music takes three minutes to travel.",
+  "title": "The Applause Delay",
+  "caption": "He plays his violin to a crowded square, completely unaware of the temporal gap. By the time his notes finally reach their ears, the benches are already empty.\n\nWould you keep playing if you knew nobody was listening?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "scifi",
+   "streetmusician",
+   "mindblown",
+   "storytelling",
+   "existential",
+   "mystery",
+   "creativewriting",
+   "time"
+  ]
+ }
+}

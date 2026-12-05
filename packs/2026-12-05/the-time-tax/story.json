@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Time Tax",
+  "logline": "A man discovers that every time he feels happy, a stranger's life shrinks by a minute, forcing him to choose between joy and empathy.",
+  "theme": "The hidden cost of personal happiness",
+  "twist": "The stranger whose life shrinks for every smile he makes is his own daughter.",
+  "ending": "He sits in absolute silence, terrified that his next smile will be her last.",
+  "scenes": [
+   {
+    "narration": "My smile just killed a man in Tokyo. I didn't touch him. I just laughed at a meme.",
+    "visual_prompt": "Close up of Leo, 25, messy dark hair, black hoodie, sitting in a dimly lit minimalist room, eyes wide with horror, looking at his glowing phone.",
+    "camera": "Extreme close up push in",
+    "transition": "Hard cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "The world runs on a strict balance. Every surge of joy in my chest drains a life meter somewhere else.",
+    "visual_prompt": "Medium shot of Leo, 25, messy dark hair, black hoodie, standing up abruptly in the dimly lit minimalist room, staring at his smart watch glowing red.",
+    "camera": "Handheld tracking shot",
+    "transition": "Match cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I tested it out. I forced a tiny grin, and across town, an old woman's heartbeat flatlined.",
+    "visual_prompt": "Close up of Leo, 25, messy dark hair, black hoodie, pressing his lips together tightly in the dimly lit minimalist room, sweat dripping down his face.",
+    "camera": "Low angle push in",
+    "transition": "Smash cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "Happiness is a lethal weapon. If I find joy, innocence pays the price. So I stopped feeling.",
+    "visual_prompt": "Medium shot of Leo, 25, messy dark hair, black hoodie, sitting completely expressionless on a grey couch in the dimly lit minimalist room.",
+    "camera": "Static wide shot",
+    "transition": "Slow fade",
+    "mood": "Numb"
+   },
+   {
+    "narration": "Days bled into grey weeks. No jokes, no warmth, no music. Just hollow survival to keep strangers alive.",
+    "visual_prompt": "Medium close up of Leo, 25, messy dark hair, black hoodie, staring blankly at a cold, gray wall in the dimly lit minimalist room.",
+    "camera": "Slow pan left",
+    "transition": "Dissolve",
+    "mood": "Desolate"
+   },
+   {
+    "narration": "Then she walked in. My six-year-old daughter, Lily, holding a clumsy drawing she made just for me.",
+    "visual_prompt": "Medium shot of Leo, 25, messy dark hair, black hoodie, in the dimly lit minimalist room as a small blonde girl enters holding a colorful paper.",
+    "camera": "Eye-level tracking",
+    "transition": "Quick cut",
+    "mood": "Tender"
+   },
+   {
+    "narration": "She looked up with hopeful eyes, waiting for daddy to smile. The hardest test of my entire life.",
+    "visual_prompt": "Close up of Leo, 25, messy dark hair, black hoodie, looking down with tear-filled eyes in the dimly lit minimalist room, biting his trembling lip.",
+    "camera": "Push in on face",
+    "transition": "Hard cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "I cracked. I couldn't break her heart. I smiled, a big, warm, fatherly smile of pure love.",
+    "visual_prompt": "Medium close up of Leo, 25, messy dark hair, black hoodie, smiling gently down in the dimly lit minimalist room, a single tear rolling down his cheek.",
+    "camera": "Slow zoom",
+    "transition": "Match cut",
+    "mood": "Bittersweet"
+   },
+   {
+    "narration": "Instantly, my smart watch flashed red. Not a stranger's meter. Lily's medical alert bracelet started to blink.",
+    "visual_prompt": "Close up of Leo, 25, messy dark hair, black hoodie, staring in absolute terror at a small blinking pink wristband on the floor of the dimly lit minimalist room.",
+    "camera": "Whip pan down",
+    "transition": "Flash cut",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "Now I sit in absolute silence. Terrified that my next smile will be her last.",
+    "visual_prompt": "Extreme close up of Leo, 25, messy dark hair, black hoodie, sitting frozen with a deadpan stare in the pitch black of the dimly lit minimalist room.",
+    "camera": "Slow pull back into darkness",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every smile steals a minute from her.",
+  "title": "The Time Tax",
+  "caption": "True joy was never meant to be free, but the price is too high to bear. How much happiness would you sacrifice for the ones you love?\n\nRead the full story.",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "emotional",
+   "plottwist",
+   "fiction",
+   "timetravel",
+   "dramastory",
+   "writing",
+   "mindblown"
+  ]
+ }
+}
