@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Glass Inheritance",
+  "logline": "A woman discovers her late father\u2019s fortune is not kept in a bank, but inside the very eyes of the people she meets.",
+  "theme": "The burden of inherited perception",
+  "twist": "She realizes that by taking the visions, she is permanently blinding the donors, becoming the thief of their memories.",
+  "ending": "She now sees everything, but she has absolutely nothing left to remember of her own.",
+  "scenes": [
+   {
+    "narration": "My father died rich, but he didn't leave me a single cent, only this small, cold, silver needle for my eye.",
+    "visual_prompt": "Elara, 22, messy dark hair, oversized vintage wool coat, standing in a dimly lit, dusty attic holding a tiny silver needle.",
+    "camera": "Extreme close-up on the needle, shifting to Elara's wide, nervous eyes.",
+    "transition": "Cut to",
+    "mood": "Ominous and cold"
+   },
+   {
+    "narration": "He told me the secret was hidden in the gaze of strangers, waiting for someone brave enough to take the sight.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, walking through a crowded, grey-toned city train station, looking at people's faces intensely.",
+    "camera": "Handheld tracking shot following Elara through the crowd.",
+    "transition": "Match cut",
+    "mood": "Urgent and frantic"
+   },
+   {
+    "narration": "I approached an old man on a bench, his eyes crinkled with decades of sunlight, and whispered the ancient, forbidden activation words.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, standing over an old man on a park bench, her hand hovering near his face.",
+    "camera": "Low angle looking up from the man's perspective toward Elara.",
+    "transition": "Dissolve",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "The needle pierced the air, and suddenly, his vision flooded into mine, a golden rush of fields I had never once visited.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, her eyes glowing with a faint golden light, the old man looking suddenly dazed and grey.",
+    "camera": "Extreme close-up on Elara's eye reflecting a field of wheat.",
+    "transition": "Quick snap",
+    "mood": "Surreal and ethereal"
+   },
+   {
+    "narration": "I blinked, and the golden field was mine, a perfect memory of a life I never lived, vibrant and warm and alive.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, standing alone in the park, clutching her head as images flicker behind her eyes.",
+    "camera": "Slow zoom into Elara's face as her expression shifts from shock to greed.",
+    "transition": "Fade in",
+    "mood": "Hypnotic"
+   },
+   {
+    "narration": "But when I turned back to the bench, the man was staring at nothing, his eyes dull, clouded over like frosted glass.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, looking back at the man who now has milky white, vacant eyes.",
+    "camera": "Over the shoulder shot showing the contrast between Elara's clear eyes and the man's blank stare.",
+    "transition": "Hard cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "The truth clawed at my chest: I hadn't inherited a fortune, I had inherited a hunger that devoured the sight of others.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, looking at her own reflection in a puddle, her hands trembling uncontrollably.",
+    "camera": "Reflective shot in the puddle showing her distorted, panicked face.",
+    "transition": "Wipe",
+    "mood": "Haunted"
+   },
+   {
+    "narration": "I tried to stop, but the ghosts of a thousand strangers whispered in my brain, begging me to see through them again.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, running through a dark alley, clutching the silver needle tight in her fist.",
+    "camera": "Shaky cam, high-speed movement following her path.",
+    "transition": "Cross dissolve",
+    "mood": "Chaotic"
+   },
+   {
+    "narration": "Now my own eyes are heavy, crowded with landscapes and faces that don't belong to me, drowning out my very own identity.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, sitting in a dark room, her face illuminated by hundreds of flickering projected memories.",
+    "camera": "Wide shot showing Elara surrounded by swirling light projections.",
+    "transition": "Slow fade",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "I have inherited the world, but I have forgotten my own name; my father died rich, but I died empty instead.",
+    "visual_prompt": "Elara, 22, messy dark hair, wool coat, staring directly into the lens, her eyes now completely blank and silver.",
+    "camera": "Extreme close-up, static shot, holding until the screen goes black.",
+    "transition": "Fade to black",
+    "mood": "Gut-punch"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "His wealth wasn't gold. It was sight.",
+  "title": "The Glass Inheritance",
+  "caption": "Inheriting a fortune sounds like a dream until you realize the currency is human vision. Every glance she takes leaves someone else forever in the dark.\n\nWould you steal a memory to see the world?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "darkfantasy",
+   "twistofthefate",
+   "scifithiller",
+   "writingcommunity",
+   "moraldilemma",
+   "visualstorytelling",
+   "fiction",
+   "suspense"
+  ]
+ }
+}

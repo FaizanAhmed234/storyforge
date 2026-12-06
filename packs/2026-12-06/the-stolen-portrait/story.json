@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Stolen Portrait",
+  "logline": "A sheltered teenager discovers a missing person poster of herself, unravelling the terrifying truth about the parents who raised her.",
+  "theme": "Identity, deception, and the illusion of safety.",
+  "twist": "She isn't the missing daughter returned home\u2014she was kidnapped to replace a child who never came back.",
+  "ending": "A chilling realization that her entire identity was fabricated to fix someone else's broken reality.",
+  "scenes": [
+   {
+    "narration": "I am currently staring at my own missing poster. It claims I vanished seven long years ago, back when I was ten.",
+    "visual_prompt": "Vertical format. A 17-year-old girl with a messy brown ponytail, wearing an oversized grey hoodie, dark jeans, and a star-shaped mark under her left eye, holds a yellowed missing poster in a dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Close-up on her shocked face, panning down to the faded flyer in her hands.",
+    "transition": "Cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "My parents always insisted I was homeschooled due to a rare blood disorder, keeping me locked in this dusty bedroom.",
+    "visual_prompt": "Vertical format. The 17-year-old girl with a messy brown ponytail and oversized grey hoodie looks out a locked window with iron bars in the dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Medium shot from behind her shoulder, framing the barred window.",
+    "transition": "Dissolve",
+    "mood": "Claustrophobic"
+   },
+   {
+    "narration": "The missing flyer shows a smiling kid with a distinct star-shaped birthmark drawn precisely beneath her left eye.",
+    "visual_prompt": "Vertical format. Macro shot of the missing poster showing a little girl's photo, held by the 17-year-old girl with a messy brown ponytail in her dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Extreme close-up on the printed photo and the matching mark on her real face.",
+    "transition": "Cut",
+    "mood": "Uncanny"
+   },
+   {
+    "narration": "Heavy footsteps creak along the hallway floorboards. Mom calls my name, asking if I am ready for my night medicine.",
+    "visual_prompt": "Vertical format. The 17-year-old girl in the oversized grey hoodie snaps her head toward the bedroom door in the dimly lit room with peeling yellow floral wallpaper.",
+    "camera": "Low angle tilt-up to capture her sudden panic.",
+    "transition": "Wipe",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I hastily hide the faded paper beneath my mattress, my fingers trembling violently as the heavy brass knob turns.",
+    "visual_prompt": "Vertical format. The 17-year-old girl with a brown ponytail shoves the poster under her mattress in the dimly lit bedroom with peeling yellow floral wallpaper as the door opens.",
+    "camera": "Over-the-shoulder shot focused on the slowly opening wooden door.",
+    "transition": "Cut",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "She glides inside carrying a tall glass of cloudy tap water and the same thick red capsule I swallow nightly.",
+    "visual_prompt": "Vertical format. A shadowy middle-aged woman offers a glass of water and a red pill to the 17-year-old girl wearing the grey hoodie in the dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Medium close-up on the hands holding the red medicine.",
+    "transition": "Dissolve",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "I pretend to drink, sneaking the pill beneath my tongue, watching her smile with a terrifying sense of relief.",
+    "visual_prompt": "Vertical format. Side profile of the 17-year-old girl with a brown ponytail pretending to drink water in the dimly lit bedroom with peeling yellow floral wallpaper while the mother watches cold-eyed.",
+    "camera": "Tight profile shot focusing on her mouth hiding the red pill.",
+    "transition": "Cut",
+    "mood": "Deceptive"
+   },
+   {
+    "narration": "By midnight, the quiet house settles, and without the sedatives, the heavy fog in my brain shatters completely.",
+    "visual_prompt": "Vertical format. The 17-year-old girl in the oversized grey hoodie sits upright on her bed, eyes sharp and clear, in the moonlit, dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Slow zoom in on her eyes widening with sudden clarity.",
+    "transition": "Fade",
+    "mood": "Revelation"
+   },
+   {
+    "narration": "I pick the locked closet door open, revealing six identical grey hoodies, brown hair dye, and dozens of missing flyers.",
+    "visual_prompt": "Vertical format. The 17-year-old girl with a brown ponytail stands before an open closet filled with identical grey hoodies and cosmetics in her dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Wide tracking shot revealing the contents of the hidden closet space.",
+    "transition": "Cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "I was never the missing girl from seven years ago; I am just the stranger forced to replace her.",
+    "visual_prompt": "Vertical format. The 17-year-old girl in the grey hoodie wipes off the fake drawn star under her left eye using a mirror in the dimly lit bedroom with peeling yellow floral wallpaper.",
+    "camera": "Extreme close-up on the mirror reflection as the drawn mark smears away.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "I was never their daughter.",
+  "title": "The Stolen Portrait",
+  "caption": "She thought she was just a sheltered teenager with overprotective parents. Then she found the missing person poster with her own face on it\u2014only to realize she was never the girl who came home, but the replacement. How do you mourn a life that was never yours?",
+  "hashtags": [
+   "thriller",
+   "shortstory",
+   "suspense",
+   "darksecrets",
+   "identity",
+   "cinematic",
+   "plottwist",
+   "psychological",
+   "storytelling",
+   "mystery"
+  ]
+ }
+}

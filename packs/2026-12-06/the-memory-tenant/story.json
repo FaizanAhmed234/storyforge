@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Memory Tenant",
+  "logline": "A man rents out his empty childhood memories to strangers, until he finds a room rented by his future self.",
+  "theme": "Identity ownership",
+  "twist": "The person renting the final memory is his own future self, paying to forget everything.",
+  "ending": "If he rents out tomorrow, who is living it today?",
+  "scenes": [
+   {
+    "narration": "I sold my first childhood memory for fifty bucks today. It felt surprisingly light leaving my head.",
+    "visual_prompt": "Close-up of Leo, a 25-year-old man with messy dark hair and a faded gray hoodie, inside a dimly lit concrete memory-brokerage office.",
+    "camera": "Extreme close-up to medium shot, vertical 9:16",
+    "transition": "Hard cut",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. The broker plugs a silver cable behind my ear and extracts the data.",
+    "visual_prompt": "Medium shot of Leo, 25, dark messy hair, gray hoodie, sitting in a metal chair as a technician attaches a glowing cable.",
+    "camera": "Eye-level tracking shot",
+    "transition": "Smooth dissolve",
+    "mood": "Clinical"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. A glowing blue drive holds my golden retriever's bark and the smell of rain.",
+    "visual_prompt": "Close-up of Leo, 25, dark messy hair, gray hoodie, staring at a small pulsing blue hard drive on a steel desk.",
+    "camera": "Macro shot",
+    "transition": "Quick pan",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. People line up around the block to rent nostalgia they never actually lived.",
+    "visual_prompt": "Wide shot of Leo, 25, dark messy hair, gray hoodie, looking out a dirty window at a restless queue of strangers.",
+    "camera": "High angle",
+    "transition": "Match cut",
+    "mood": "Bleak"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. I needed rent money, so I listed twenty more weekends of pure joy.",
+    "visual_prompt": "Medium shot of Leo, 25, dark messy hair, gray hoodie, signing a digital contract on a glowing glass tablet.",
+    "camera": "Over-the-shoulder",
+    "transition": "Whip pan",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. But tonight, a brand-new folder appeared in my vault. I didn't make it.",
+    "visual_prompt": "Close-up of Leo, 25, dark messy hair, gray hoodie, eyes wide as a holographic screen flashes an unauthorized file.",
+    "camera": "Push in",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. I clicked play and watched myself crying alone in a dark room.",
+    "visual_prompt": "Medium shot of Leo, 25, dark messy hair, gray hoodie, watching a projection of an older, broken version of himself.",
+    "camera": "Low angle",
+    "transition": "Slow zoom",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. The tenant who rented this memory left a note attached to the file.",
+    "visual_prompt": "Close-up of Leo, 25, dark messy hair, gray hoodie, touching a glowing digital sticky note on the air.",
+    "camera": "Shallow focus",
+    "transition": "Match cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. It read: 'Thanks for the childhood. I had to sell mine to afford yours.'",
+    "visual_prompt": "Medium shot of Leo, 25, dark messy hair, gray hoodie, reading the text with a sudden look of absolute horror.",
+    "camera": "Static wide",
+    "transition": "Slow push",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "Leo, 25, dark messy hair, gray hoodie. If he bought my past, whose memories am I living right now?",
+    "visual_prompt": "Close-up of Leo, 25, dark messy hair, gray hoodie, as his reflection in the screen begins to fade away.",
+    "camera": "Extreme close-up",
+    "transition": "Fade to black",
+    "mood": "Mind-bending"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "He rented his memories to strangers.",
+  "title": "The Memory Tenant",
+  "caption": "Selling your past seems harmless until you find a room reserved for tomorrow. Some moments are too heavy to keep carrying.\n\nWould you pay to forget your own future?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "cinematic",
+   "storytelling",
+   "mindblown",
+   "existential",
+   "identity",
+   "futuristic",
+   "plottwist",
+   "originalfiction",
+   "darkscifi"
+  ]
+ }
+}
