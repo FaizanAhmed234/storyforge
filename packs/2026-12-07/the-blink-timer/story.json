@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Blink Timer",
+  "logline": "A man discovers a digital counter floating in his vision counting down his remaining blinks, forcing him to decide when to stop seeing.",
+  "theme": "Mortality and perception",
+  "twist": "The counter is not measuring his biological life, but how many blinks are left before his partner stops loving him.",
+  "ending": "If I never blink again, will you still look at me?",
+  "scenes": [
+   {
+    "narration": "My eyes are ticking. A bright red number hovers in the air, dropping by one every single time I blink.",
+    "visual_prompt": "Close-up of Leo, 28, messy brown hair, wearing a gray hoodie, staring wide-eyed in a dimly lit modern apartment.",
+    "camera": "Extreme close-up on eye, tracking focus to floating red digits",
+    "transition": "Hard cut",
+    "mood": "Paranoid and tense"
+   },
+   {
+    "narration": "Three thousand left. I tried keeping my eyelids frozen open, but stinging tears forced the mechanical click to drop anyway.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, inside the dimly lit apartment, crying with dry, irritated eyes.",
+    "camera": "Medium shot, static, eye-level",
+    "transition": "Smash cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "Panic tightened my chest as I raced through the quiet city streets, searching for a doctor who could fix my vision.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, running frantically down a dark, neon-lit urban sidewalk.",
+    "camera": "Tracking shot, low angle, fast movement",
+    "transition": "Fast whip pan",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "The ophthalmologist laughed, running a bright penlight across my pupils. He saw nothing. The glowing red numbers were entirely mine.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, sitting in a sterile white doctor's office, looking betrayed and exhausted.",
+    "camera": "Over-the-shoulder shot focusing on doctor's blurred face",
+    "transition": "Dissolve",
+    "mood": "Isolated"
+   },
+   {
+    "narration": "Two thousand left. Every casual flutter of my eyelashes felt like throwing coins into a bottomless, burning wishing well.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, walking back into his dimly lit apartment living room.",
+    "camera": "Wide shot, slow push-in",
+    "transition": "Match cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "Then I noticed the pattern. The counter only fell when I looked away from the doorway where Maya stood waiting.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, looking across the apartment at Maya standing quietly in the kitchen doorway.",
+    "camera": "POV shot moving slowly toward the doorway",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "One thousand left. I ran to her, holding my eyelids apart with my fingers just to keep her in focus.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, desperately holding his own eyelids open with his fingers near Maya.",
+    "camera": "Medium close-up, shaky cam",
+    "transition": "Quick zoom",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "Maya reached out and gently brushed her warm thumb across my strained lashes, forcing them shut for a second.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, standing close to Maya as she touches his face in the apartment.",
+    "camera": "Tight two-shot, soft focus background",
+    "transition": "Slow fade",
+    "mood": "Tender"
+   },
+   {
+    "narration": "The counter plummeted to zero. The numbers didn't vanish. They locked into place right over her chest.",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, staring at Maya with zero numbers glowing steadily over her heart.",
+    "camera": "Push in on the glowing red digits",
+    "transition": "Hard cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "If I never blink again, will you still look at me?",
+    "visual_prompt": "Leo, 28, messy brown hair, gray hoodie, staring unblinkingly at Maya in the dim apartment with tears streaming down.",
+    "camera": "Extreme close-up on unblinking, tear-filled eyes",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "His vision started counting down every blink.",
+  "title": "The Blink Timer",
+  "caption": "He thought the floating numbers were tracking his remaining time on Earth. But when the truth finally clicked, every closing eyelid felt like the end of everything.\n\nHow many blinks would you waste?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "romance",
+   "morality",
+   "plottwist",
+   "existential",
+   "creativewriting",
+   "storytelling",
+   "microfiction"
+  ]
+ }
+}
