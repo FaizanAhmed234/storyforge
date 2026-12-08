@@ -1,0 +1,100 @@
+{
+ "story": {
+  "title": "The Static Below",
+  "logline": "A isolated radio DJ receives a distress call from a girl trapped beneath his station, only to discover a terrifying truth about himself.",
+  "theme": "Suppressed guilt and forgotten crimes",
+  "twist": "The caller trapped in the basement isn't hiding from a stranger; she is hiding from the DJ himself, who lost his memories of capturing her.",
+  "ending": "He speaks into the microphone, offering a hopeless apology before walking toward the basement door.",
+  "scenes": [
+   {
+    "narration": "She claimed she was hiding under my floorboards. I thought it was just a sick prank on my late-night station.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket sitting inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo leans toward an old studio microphone with a skeptical expression.",
+    "camera": "Extreme close-up on vintage microphone glowing under faint green dial light",
+    "transition": "Quick cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Her voice trembled through the static, whispering that a man in an olive jacket locked her in the dark below.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo freezes, listening intensely to sound waves bouncing on an oscilloscope screen.",
+    "camera": "Medium shot showing neon audio waveforms jumping on old green monitors",
+    "transition": "Fade to black",
+    "mood": "Suspicious"
+   },
+   {
+    "narration": "I looked down at my own worn olive jacket, my pulse spiking as cold sweat broke out across my forehead.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo looks down in shock at his own coat sleeves with trembling hands.",
+    "camera": "Over-the-shoulder shot down at trembling hands clutching olive jacket sleeves",
+    "transition": "Whip pan",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "She begged me to find the trapdoor key hidden inside the drawer right beside my left hand.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo hesitates with his left hand hovering above a dusty desk drawer with a brass handle.",
+    "camera": "Close-up on a dusty wooden desk drawer with a tarnished brass handle",
+    "transition": "Cut to",
+    "mood": "Urgent"
+   },
+   {
+    "narration": "My hand hovered over the drawer. I had lived in this remote tower alone for three years\u2014or so I thought.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo's face is illuminated by green light, eyes wide in sudden paranoia.",
+    "camera": "Slow zoom into pale face trembling with intense fear",
+    "transition": "Dissolve",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "I pulled the drawer open, finding a rusted iron key sitting right beside a stack of strange Polaroid photos.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo pulls open the wooden drawer revealing an old rusted key and instant photos.",
+    "camera": "High angle top-down view inside the open wooden drawer",
+    "transition": "Cut to",
+    "mood": "Disturbing"
+   },
+   {
+    "narration": "The top photo showed a girl tied to a chair down in the cellar, taken from my exact perspective.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo holds a glossy Polaroid photo in his shaking fingers, revealing a captive girl in a basement.",
+    "camera": "Tight close-up on the glossy Polaroid photo held in shaky fingers",
+    "transition": "Slow fade",
+    "mood": "Horrifying"
+   },
+   {
+    "narration": "Over the speaker, she sobbed, asking why I stopped talking, asking why I brought her here last week.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo stares at the audio speaker box in horror as static flickers.",
+    "camera": "Medium close-up of the vintage radio speaker grill vibrating with audio",
+    "transition": "Cut to",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "The realization shattered my mind: the monster she was trying to escape from wasn't coming... he was already listening.",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo clutches his head in horror as shadowy memories flood back.",
+    "camera": "Push-in shot on wide, terrified eyes reflecting green monitor glow",
+    "transition": "Quick cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "I slowly picked up the microphone and asked her: if I unlock that door now, will you ever forgive me?",
+    "visual_prompt": "Vertical 9:16 cinematic video of 19-year-old Leo with messy black hair, pale skin, and an oversized worn olive jacket inside a dark, atmospheric vintage radio tower room with glowing green monitors and a stormy night outside the window. Leo bringing the heavy vintage broadcast mic slowly to his lips in silhouette.",
+    "camera": "Low angle view of Leo holding the studio mic to his lips in shadow",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "The voice below isn't a stranger.",
+  "title": "The Static Below",
+  "caption": "A late-night broadcast takes a haunting turn when the DJ answers a desperate plea coming from his own basement. Some secrets are buried for a reason, and his memory is the deadliest cage of all. How far would you go to forget your own sins?",
+  "hashtags": [
+   "horror",
+   "thriller",
+   "shortstory",
+   "cinematic",
+   "psychologicalthriller",
+   "darkfiction",
+   "suspense",
+   "storytelling",
+   "twistending",
+   "radiodrama",
+   "mystery",
+   "writingcommunity"
+  ]
+ }
+}
