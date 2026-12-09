@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Replacement Record",
+  "logline": "After discovering his own death certificate from fourteen years ago, a young man confronts his parents, only to unravel a far more terrifying truth about his existence.",
+  "theme": "Identity and Grief",
+  "twist": "He isn't a replacement for a brother who died years ago; he is an artificial copy of himself, recreated after dying yesterday.",
+  "ending": "He realizes he died yesterday, leaving the viewer to wonder how many times he has been recreated.",
+  "scenes": [
+   {
+    "narration": "I found my own death certificate inside my father's locked safe this morning. It says I drowned fourteen years ago.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, holding an old yellowed death certificate in a dark suburban basement.",
+    "camera": "Extreme close-up",
+    "transition": "Cut to",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Upstairs, my parents were drinking coffee, laughing softly, like they hadn't spent two decades raising a boy who was dead.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, watching his middle-aged parents drink coffee in a sunlit kitchen from the shadow of the doorway.",
+    "camera": "Medium shot",
+    "transition": "Fade through black",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I marched up and slammed the paper onto the kitchen counter. My father didn't flinch; he just set down his cup.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, slamming a document onto a wooden kitchen counter in front of his calm father.",
+    "camera": "Low angle shot",
+    "transition": "Whip pan",
+    "mood": "Confrontational"
+   },
+   {
+    "narration": "He unlocked a wooden box, pulling out framed pictures of a kid with my exact face, wearing this exact hoodie.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, watching his father pull old photographs from a wooden box on the kitchen table.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Slow dissolve",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "'Your brother died in that lake,' Dad whispered, eyes hollow. 'We couldn't handle the grief, so we replaced him with you.'",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, listening to his sorrowful father sitting in the warm kitchen light.",
+    "camera": "Close-up",
+    "transition": "Cut to",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "They named me after him, forced his hobbies onto me, and buried his memory under twenty years of meticulous lies.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, staring at framed childhood photos lining a dimly lit hallway.",
+    "camera": "Tracking shot",
+    "transition": "Match cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "I realized my entire personality was a ghost costume. Every memory I possessed belonged to a child who ceased existing.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, standing isolated and distraught in a narrow suburban hallway.",
+    "camera": "Dutch angle shot",
+    "transition": "Quick cut",
+    "mood": "Paranoid"
+   },
+   {
+    "narration": "Terrified and angry, I rushed up to the dusty attic, tearing through old boxes to find any proof of my own identity.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, frantically rummaging through cardboard boxes in a dusty, sun-shafted attic.",
+    "camera": "High angle shot",
+    "transition": "Cut to",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "I found Julian's secret diary, but the final entry was dated yesterday\u2014written in my handwriting, describing how I\u2019d find the safe.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, holding an open handwritten diary under a beam of attic light with wide, terrified eyes.",
+    "camera": "Tight close-up",
+    "transition": "Slow zoom",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "Dad didn't replace Julian fourteen years ago. I died in that lake yesterday, and they just printed a fresh copy of me.",
+    "visual_prompt": "22-year-old Marcus with short messy black hair and pale skin, wearing an oversized olive-green hoodie, standing frozen in the dark attic as faint synthetic blue light glimmers beneath his skin.",
+    "camera": "Wide cinematic shot",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "I found my own death certificate from 2010.",
+  "title": "The Replacement Record",
+  "caption": "\u5341\u56db years of memories, love, and family\u2014all built on a terrifying lie. But the worst part isn't that I died fourteen years ago. It's that I only died yesterday.\n\nWhat makes us who we are?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "thriller",
+   "scifi",
+   "identity",
+   "grief",
+   "twistending",
+   "darksecrets",
+   "storytelling",
+   "existential"
+  ]
+ }
+}

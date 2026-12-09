@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Drafted Dead",
+  "logline": "An overnight obituary writer receives an auto-generated draft of his own death, only to discover the colleague coming to murder him died three years ago.",
+  "theme": "Identity and Fate",
+  "twist": "The killer knocking down the door is a manager whose obituary the main character wrote and published three years earlier.",
+  "ending": "The main character realizes he has been taking orders from a ghost story he created himself.",
+  "scenes": [
+   {
+    "narration": "My computer just auto-generated my obituary for tonight. It lists my exact time of death as 11:42 PM, right here at my desk.",
+    "visual_prompt": "Vertical 9:16 shot. Leo, a 22-year-old man with messy dark hair, pale skin, wearing a dark blue hooded sweatshirt and a silver ring on his index finger, staring wide-eyed at a glowing screen in a cluttered apartment at night with rain-streaked windows.",
+    "camera": "Slow extreme close-up on eye reflection",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "As an overnight obit writer for the local paper, I thought it was a sick prank from my manager, Mark.",
+    "visual_prompt": "Vertical 9:16 shot. Leo, 22, messy dark hair, dark blue hoodie, holding a smartphone to his ear while leaning over his cluttered desk surrounded by stacked papers in his dark rainy apartment.",
+    "camera": "Medium shot",
+    "transition": "Smooth whip pan",
+    "mood": "Suspicious"
+   },
+   {
+    "narration": "But the draft detailed things only I knew: the cold coffee beside me, and the exact grey jacket hanging on my chair.",
+    "visual_prompt": "Vertical 9:16 shot. Leo, 22, pale skin, blue hoodie, looking down in horror at a cold mug of coffee and a grey canvas jacket draped over his chair back in the dim lamp lighting.",
+    "camera": "High angle tilt down",
+    "transition": "Cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I tried deleting the file, but my screen froze. Then, a live timestamp started ticking down from twenty minutes.",
+    "visual_prompt": "Vertical 9:16 shot. Close-up on the glowing dual monitors displaying a bold red countdown timer, reflecting vibrant red light onto Leo's pale face in the dark apartment.",
+    "camera": "Tight rack focus",
+    "transition": "Fast zoom out",
+    "mood": "Panic"
+   },
+   {
+    "narration": "Terrified, I grabbed my coat to run outside. But when I unlocked my front door, Mark was already standing in the hallway.",
+    "visual_prompt": "Vertical 9:16 shot. Perspective from inside the apartment looking at the front door swinging open, showing Leo, 22, blue hoodie, backing away as a dark figure stands silent in the corridor.",
+    "camera": "Over-the-shoulder tracking shot",
+    "transition": "Cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "He held a heavy wrench, his face completely blank. 'The algorithm is never wrong, Leo,' he whispered, stepping closer into my room.",
+    "visual_prompt": "Vertical 9:16 shot. Low angle view of Mark, an older man with hollow eyes, holding a heavy iron wrench in a dimly lit apartment doorway as Leo shrinks back.",
+    "camera": "Low angle push-in",
+    "transition": "Match cut",
+    "mood": "Threatening"
+   },
+   {
+    "narration": "I slammed the door shut, locking it just in time as metal smashed against the wood, splintering the frame right near my face.",
+    "visual_prompt": "Vertical 9:16 shot. Close-up on Leo, 22, messy dark hair, blue hoodie, pressing his shoulder hard against the wooden front door as wood fragments shatter inward around him.",
+    "camera": "Handheld shaky cam",
+    "transition": "Cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "Back at my desk, I frantically typed into the system's search bar, desperate to find Mark\u2019s employee file to call his family.",
+    "visual_prompt": "Vertical 9:16 shot. Over-the-shoulder view of Leo, 22, blue hoodie, typing furiously on a glowing keyboard while the door behind him shakes violently from heavy blows.",
+    "camera": "Fast arc shot around character",
+    "transition": "Quick whip cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "That's when I found Mark's published obituary, officially filed three years ago\u2014signed by me, written in my own unmistakable formatting.",
+    "visual_prompt": "Vertical 9:16 shot. Close-up of the bright computer screen displaying a archived obituary article featuring Mark's portrait, casting stark white light on Leo's shocked face.",
+    "camera": "Slow zoom into screen text",
+    "transition": "Cut",
+    "mood": "Mind-bending"
+   },
+   {
+    "narration": "The door handle snaps off. If I wrote his death three years ago, who has been paying my salary this entire time?",
+    "visual_prompt": "Vertical 9:16 shot. Wide vertical shot of the apartment front door handle breaking off onto the floor as the door slowly creeps open, with Leo, 22, blue hoodie, turning in shock.",
+    "camera": "Slow retreat to low angle",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "His own obituary just wrote itself.",
+  "title": "The Drafted Dead",
+  "caption": "Working the graveyard shift gets terrifying when the system auto-drafts your own final notice. But the real dread sets in when you recognize the footsteps of the manager you buried three years ago.",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "thriller",
+   "ghoststory",
+   "darkfiction",
+   "suspense",
+   "creativewriting",
+   "microfiction",
+   "mystery",
+   "plottwist"
+  ]
+ }
+}
