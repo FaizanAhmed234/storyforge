@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Time Tax",
+  "logline": "A woman who buys extra hours with her dying father realizes the borrowed time is being shaved from her own reflection.",
+  "theme": "The true cost of cheating mortality.",
+  "twist": "The hours she bought did not come from a bank, but from her own remaining lifespan, aging her rapidly.",
+  "ending": "If every second stolen is a second surrendered, how much of yourself is left to love?",
+  "scenes": [
+   {
+    "narration": "My father died at midnight, yet I bought him forty-eight more hours using my credit card.",
+    "visual_prompt": "Close-up of Clara, 28, with tired brown eyes, messy dark bun, wearing a grey hoodie, standing in a dimly lit hospital room holding a glowing smartphone.",
+    "camera": "Extreme close-up on the phone screen, rapid push-in.",
+    "transition": "Hard cut",
+    "ims-mood": "Desperate",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "The kiosk in the sterile lobby promised extensions. One tap, ten thousand dollars, two days of breath.",
+    "visual_prompt": "Clara, 28, dark hair in a messy bun, wearing a grey hoodie, standing in front of a sleek black payment kiosk inside the sterile hospital lobby.",
+    "camera": "Medium tracking shot following her movement.",
+    "transition": "Smash cut",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "He woke up coughing, confused, but alive. We had forty-eight hours to say everything we never did.",
+    "visual_prompt": "Clara, 28, dark hair in a messy bun, grey hoodie, sitting on a hospital chair holding her father's frail hand as he blinks awake in bed.",
+    "camera": "Over-the-shoulder medium shot.",
+    "transition": "Dissolve",
+    "mood": "Relieved"
+   },
+   {
+    "narration": "We laughed until dawn. We ate his favorite lemon cake. Every ticking second felt like a stolen victory.",
+    "visual_prompt": "Clara, 28, dark hair in a messy bun, grey hoodie, smiling brightly while sharing a small white plate of cake with her recovering father in the room.",
+    "camera": "Handheld two-shot, warm lighting.",
+    "transition": "Wipe",
+    "mood": "Joyful"
+   },
+   {
+    "narration": "By hour thirty, a strange stiffness locked my joints. I dismissed it as lack of sleep and endless stress.",
+    "visual_prompt": "Clara, 28, dark hair in a messy bun, grey hoodie, wincing and rubbing her stiff fingers while standing by the hospital window.",
+    "camera": "Medium shot, shallow depth of field.",
+    "transition": "Match cut",
+    "mood": "Uneasy"
+   },
+   {
+    "narration": "When I washed my face in the bathroom mirror, silver threads glistened through my dark hair.",
+    "visual_prompt": "Clara, 28, grey hoodie, staring in horror at the bathroom mirror as sudden streaks of silver appear in her messy dark hair.",
+    "camera": "Tight frontal close-up on her reflection.",
+    "transition": "Jump cut",
+    "mood": "Terrified"
+   },
+   {
+    "narration": "Fine wrinkles webbed across my cheeks. The receipt from the kiosk flashed in my mind with sudden clarity.",
+    "visual_prompt": "Clara, 28, grey hoodie, touching her rapidly aging skin under harsh fluorescent bathroom lights, panic in her wide eyes.",
+    "camera": "Push-in on her terrified eyes.",
+    "transition": "Fast zoom",
+    "mood": "Dreading"
+   },
+   {
+    "narration": "The extension did not come from a bank. It was carved directly out of my own future years.",
+    "visual_prompt": "Clara, 28, now showing faint age lines, grey hoodie, rushing back into the hospital room with shaking hands.",
+    "camera": "Dynamic tracking shot running down the hospital corridor.",
+    "transition": "Hard cut",
+    "mood": "Shocked"
+   },
+   {
+    "narration": "My father sat smiling, completely healthy, unaware that his daughter was trading her life away breath for breath.",
+    "visual_prompt": "Clara, 28, visibly older with grey-streaked hair, grey hoodie, forcing a brave smile as her father embraces her warmly.",
+    "camera": "Wide emotional static shot.",
+    "transition": "Slow fade",
+    "mood": "Heartbroken"
+   },
+   {
+    "narration": "If every second stolen is a second surrendered, how much of yourself is left to love?",
+    "visual_prompt": "Clara, 28, looking aged and fragile, grey hoodie, staring directly into the camera lens as the hospital lights flicker off.",
+    "camera": "Extreme close-up, unblinking hold.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every extra hour cost a year of hers.",
+  "title": "The Time Tax",
+  "caption": "She thought she was buying more time to say goodbye to her father. But as the wrinkles deepened on her hands, she realized the devastating currency she had used.",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "timetravel",
+   "darkfantasy",
+   "fiction",
+   "writer",
+   "storytelling",
+   "moraldilemma",
+   "plottwist",
+   "emotional"
+  ]
+ }
+}

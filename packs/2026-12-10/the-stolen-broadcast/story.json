@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Stolen Broadcast",
+  "logline": "A teenager watching a mysterious live stream of her own apartment hall discovers she isn't fleeing a stalker, but chasing her past self through a endless temporal nightmare.",
+  "theme": "Fate and Self-Deception",
+  "twist": "The protagonist isn't the victim trying to escape the killer on the phone screen; she is the person holding the camera, endlessly hunting her previous self in a loop.",
+  "ending": "She looks at her own hands holding the camera, forced to question how many times she has repeated her own tragic mistake.",
+  "scenes": [
+   {
+    "narration": "I just found a video of myself dying. It was posted twenty minutes ago by an anonymous, untraceable account.",
+    "visual_prompt": "Vertical view of Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, staring terrified at her glowing smartphone screen in a narrow, dimly lit apartment hallway with peeling green wallpaper.",
+    "camera": "Close-up shot of her face illuminated by the phone screen light.",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "At first I thought it was a cruel deepfake, until I noticed my own red flannel jacket in the video.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, holding her phone closer to examine the video playback in the dim hallway with green wallpaper.",
+    "camera": "Over-the-shoulder shot focusing on the phone screen detail.",
+    "transition": "Dissolve",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "The clip shows me standing right here in this dim green hallway, seconds before someone shatters the quiet and pushes me.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, looking nervously down the narrow hallway with peeling green wallpaper and flickering overhead lights.",
+    "camera": "Medium shot tracking her slow movement down the corridor.",
+    "transition": "Cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "A sudden phone notification cuts through the dark. A live stream just started, broadcasting from directly behind my back.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, freezing in place in the dimly lit green hallway as a banner notification pops up on screen.",
+    "camera": "Extreme close-up on her eye widening in shock.",
+    "transition": "Cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I spin around, but the narrow hallway is completely hollow and empty. Yet on screen, a dark figure steps closer.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, turning quickly to look down the empty green hallway, phone held out in front of her.",
+    "camera": "Whip-pan 180 degrees to reveal the empty corridor.",
+    "transition": "Cut",
+    "mood": "Paranoid"
+   },
+   {
+    "narration": "Panic hits. I sprint down the concrete stairs, my heart pounding as relentless footsteps echo right behind my heels.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, running frantically down a dark industrial concrete stairwell.",
+    "camera": "High-angle tracking shot following her downward movement.",
+    "transition": "Match Cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "I slam into the basement storage room and lock the metal door, staring at the screen to see the killer.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, backing away from a heavy steel door inside a dark basement storage room.",
+    "camera": "Low-angle shot looking up at her pressed against the door.",
+    "transition": "Cut",
+    "mood": "Claustrophobic"
+   },
+   {
+    "narration": "On the live stream, the camera operator reaches for the handle. Their pale wrist has my exact black star tattoo.",
+    "visual_prompt": "Point-of-view phone screen perspective showing a hand with a distinct black star tattoo reaching out toward a basement door handle, wearing a red flannel sleeve.",
+    "camera": "First-person perspective shot looking at the phone screen.",
+    "transition": "Cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "The truth hits like a physical blow. I am not the victim running away; I am the hunter trapped inside.",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, looking down at her own wrist featuring a black star tattoo in the dimly lit basement.",
+    "camera": "Slow zoom into her trembling hands.",
+    "transition": "Dissolve",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "I look down and realize my hands are holding the phone. How long have you been repeating your worst mistake?",
+    "visual_prompt": "Maya, an 18-year-old girl with a sharp black bob haircut wearing a bright red flannel jacket and dark jeans, standing in the doorway looking directly into the camera lens with a hollow expression.",
+    "camera": "Static medium close-up shot fading slowly to black.",
+    "transition": "Fade to Black",
+    "mood": "Chilling"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Who is really watching you right now?",
+  "title": "The Stolen Broadcast",
+  "caption": "She thought she was escaping a monster hiding in the hallway. But the camera angle never lied\u2014she was the hunter all along. How many times have you run from yourself?",
+  "hashtags": [
+   "scarystories",
+   "cinematic",
+   "timeloop",
+   "psychologicalthriller",
+   "shortstory",
+   "mindblown",
+   "horrorfiction",
+   "creepy",
+   "suspense",
+   "darkmystery"
+  ]
+ }
+}
