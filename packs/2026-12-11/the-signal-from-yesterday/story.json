@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Signal From Yesterday",
+  "logline": "A teenage girl receives a panicked phone call from her long-dead mother, leading her through a dangerous night toward a harrowing revelation.",
+  "theme": "The haunting weight of lost identity and parental desperation.",
+  "twist": "The warnings were not from a dead mother or the future, but a synthesized lure created by her living father to find the daughter who vanished decades ago.",
+  "ending": "She learns her memory of her family was inverted: she was the one lost to time.",
+  "scenes": [
+   {
+    "narration": "Your mother\u2019s voice just called your cell phone from a landline that was disconnected twenty years ago. You answer, frozen in place.",
+    "visual_prompt": "Vertical shot of Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket over dark jeans, staring wide-eyed at her glowing smartphone in a dimly lit apartment with peeling wallpaper.",
+    "camera": "Slow zoom in on face",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "She whispers your secret childhood nickname, begging you to hide before the tall man in the navy wool coat breaks in.",
+    "visual_prompt": "Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket over dark jeans, backing away in terror toward her apartment front door in the dimly lit apartment.",
+    "camera": "Handheld tracking shot",
+    "transition": "Pan right",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Heavy boots thunder down your hallway. You peek through the peephole and spot the exact navy coat stepping toward your apartment.",
+    "visual_prompt": "Peephole POV shot showing a tall mysterious man in a heavy dark navy wool coat approaching down a dim, concrete apartment hallway.",
+    "camera": "Fisheye peephole view",
+    "transition": "Wipe left",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "You shatter the window, fleeing down the icy fire escape while clutching the yellow tape player your late father left behind.",
+    "visual_prompt": "Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket over dark jeans, climbing down a metal fire escape during rain, clutching a retro yellow cassette player.",
+    "camera": "High angle shot looking down",
+    "transition": "Quick whip pan",
+    "mood": "Urgent"
+   },
+   {
+    "narration": "The phone buzzes again. Her trembling voice warns that the abandoned subway station beneath the avenue is no longer a safehouse.",
+    "visual_prompt": "Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket over dark jeans, running through a rain-slicked city alley illuminated by neon streetlights.",
+    "camera": "Low angle tracking run",
+    "transition": "Cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "You duck into an alley, prying open the cassette recorder to check the ink stamp printed on the magnetic ribbon.",
+    "visual_prompt": "Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket over dark jeans, crouched under a warm streetlight in a dark alley, opening the yellow tape deck.",
+    "camera": "Close-up on hands and object",
+    "transition": "Dissolve",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "The date stamped inside reads tomorrow morning. You aren't listening to an old memory\u2014this call is broadcasting from the future.",
+    "visual_prompt": "Extreme close-up of Maya's hands holding the micro-cassette tape, showing glowing digital ink stamped on the ribbon, with Maya, a 19-year-old girl with auburn hair, visible in soft blur.",
+    "camera": "Macro lens lock-on",
+    "transition": "Cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "You sprint into the hollow subway station, but find only an empty platform with a vintage speaker blaring her recorded panic.",
+    "visual_prompt": "Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket over dark jeans, standing alone on a dark, tiled subway platform under flickering neon lights.",
+    "camera": "Wide static shot",
+    "transition": "Slow zoom in",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "The man in the navy coat steps from the shadows holding a transmitter. He isn't a stalker\u2014he is your actual father.",
+    "visual_prompt": "An older man in a navy wool coat stepping into light on the subway platform holding an audio device, while Maya, a 19-year-old girl with a messy auburn ponytail in a yellow rain jacket, watches in disbelief.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Cut",
+    "mood": "Emotional"
+   },
+   {
+    "narration": "He synthesized her voice to track you down, because you were the child who vanished twenty years ago, not her.",
+    "visual_prompt": "Maya, a 19-year-old girl with a messy auburn ponytail, wearing an oversized faded yellow rain jacket, tearing up as tears reflect the subway lights, staring back at the older man in the navy coat.",
+    "camera": "Extreme close-up face",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her dead mom just called. Or so she thought.",
+  "title": "The Signal From Yesterday",
+  "caption": "A desperate plea from a familiar voice pulls her into a terrifying labyrinth of the past. But when the truth finally surfaces, she realizes the monster wasn't in the grave.\n\nWho are you really when everyone you trust is a stranger?",
+  "hashtags": [
+   "shortfilm",
+   "cinematic",
+   "thriller",
+   "mystery",
+   "mindbend",
+   "storytelling",
+   "darksecret",
+   "scifi",
+   "familysecrets",
+   "indiefilm"
+  ]
+ }
+}

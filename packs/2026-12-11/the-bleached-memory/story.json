@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Bleached Memory",
+  "logline": "A late-night crime scene cleaner discovers her latest assignment is to erase the evidence of her own past.",
+  "theme": "Identity, trauma, and cycles of deception.",
+  "twist": "The protagonist isn't just a cleaner hiding crimes; she is a re-cloned victim repeatedly hired to clean up her own previous murders.",
+  "ending": "Her boss enters to wipe her memory again, leaving the audience horrified by the inescapable loop.",
+  "scenes": [
+   {
+    "narration": "I clean up murder scenes before the police arrive. My boss pays cash, no questions asked, to erase every trace.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket and bright neon gloves, stands in a dark brutalist concrete hallway holding a heavy black duffel bag.",
+    "camera": "Close-up tracking shot moving backwards in front of Maya",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Tonight\u2019s job is unit 404 in an old concrete complex. The door sits unlocked, bleeding cold air into the hallway.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket and bright neon gloves, pushes open a heavy wooden door labeled 404 in a dark brutalist concrete apartment.",
+    "camera": "Medium shot over her shoulder into the dark apartment",
+    "transition": "Dissolve",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I step inside and ignite my UV light. Spattered bleach glows under the beam, tracing a chaotic struggle across the floor.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket and bright neon gloves, shines a purple UV flashlight on the dark wood floor of a bleak concrete apartment.",
+    "camera": "High-angle POV shot showing glowing fluorescent splashes on floor",
+    "transition": "Cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Near the couch lies a shattered picture frame. I flip it over, expecting a stranger, but my heart freezes solid.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket and bright neon gloves, crouches down in a dimly lit concrete apartment to pick up broken glass.",
+    "camera": "Slow zoom-in on her shock-filled eyes",
+    "transition": "Cut",
+    "mood": "Alarming"
+   },
+   {
+    "narration": "The girl smiling in the photograph is wearing my coat, my hair, my face. It is unmistakably me.",
+    "visual_prompt": "Close-up of Maya's hand in a neon glove holding a framed photo of Maya, a 19-year-old girl with a dark ponytail in an oversized yellow rain jacket, smiling with a man in shadow inside the dark concrete apartment.",
+    "camera": "Extreme close-up on the photograph",
+    "transition": "Dissolve",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "Panicked, I tear through the drawers, looking for answers. I find a worn journal written entirely in my own handwriting.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket and bright neon gloves, frantically searches a wooden desk inside the shadowy concrete apartment.",
+    "camera": "Whip pan following her hands opening drawers",
+    "transition": "Cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "The last entry reads: 'If you are reading this, he made you forget again. Run before the cleaner arrives.'",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket, reads a handwritten notebook illuminated by ultraviolet light inside the dark concrete apartment.",
+    "camera": "Tight close-up on handwritten words in the notebook",
+    "transition": "Cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "Heavy footsteps echo down the corridor outside. My boss\u2019s familiar heavy boots stop directly outside the open apartment door.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket, spins around toward the doorway of the dark brutalist concrete apartment building.",
+    "camera": "Low-angle wide shot looking toward the dimly lit entryway",
+    "transition": "Cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "I realize the truth. I am not the cleaner hired to erase a stranger. I am the victim who keeps coming back.",
+    "visual_prompt": "Maya, a 19-year-old girl with a tight dark ponytail, wearing an oversized yellow rain jacket, backs away toward a concrete wall inside the apartment, her eyes wide with terror.",
+    "camera": "Dutch angle medium shot tracking her backward movement",
+    "transition": "Dissolve",
+    "mood": "Mind-bending"
+   },
+   {
+    "narration": "He smiles from the doorway, holding a fresh syringe. Tell me, how many times can you erase yourself?",
+    "visual_prompt": "A tall man silhouette stands in the doorway of the dark concrete apartment holding a syringe, while Maya, a 19-year-old girl in a yellow rain jacket, shrinks back into the shadows.",
+    "camera": "Slow pull-back to full shot framing both characters in silhouette",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "I was hired to clean my own murder.",
+  "title": "The Bleached Memory",
+  "caption": "Some stains go deeper than bleach, lingering in the very marrow of a manufactured past. When the crime scene belongs to the life you don't remember living, who do you trust?\n\nHow do you escape a trap when you are both the victim and the cleaner?",
+  "hashtags": [
+   "scifi",
+   "cyberpunk",
+   "darkthriller",
+   "cloning",
+   "identity",
+   "shortstory",
+   "cinematics",
+   "psychologicalthriller",
+   "creativestorytelling",
+   "mindbend"
+  ]
+ }
+}
