@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Memory Tenant",
+  "logline": "A woman rents out her happy childhood memories to strangers, until she realizes the renter forgot to give them back.",
+  "theme": "The cost of selling your own joy.",
+  "twist": "She didn't rent the memory out; she had unknowingly sold the only proof she ever had a family.",
+  "ending": "If my childhood was just a rental, who was paying the bill?",
+  "scenes": [
+   {
+    "narration": "My mother's laugh is no longer mine; I just sold it for forty dollars to a lonely stranger.",
+    "visual_prompt": "Maya, 24 with messy blonde hair and a worn denim jacket, sitting in a stark white office with harsh neon lights.",
+    "camera": "Close-up on face, shallow depth of field.",
+    "transition": "hard cut",
+    "mood": "clinical"
+   },
+   {
+    "narration": "The extraction needle glows cold against my temple, pulling the golden warmth of Sunday picnics straight from my brain.",
+    "visual_prompt": "Maya, 24, blonde hair, denim jacket, sitting in the white office with a glowing silver neural tether attached to her head.",
+    "camera": "Medium tracking shot orbiting Maya.",
+    "transition": "smooth dissolve",
+    "mood": "eerie"
+   },
+   {
+    "narration": "The machine hums a dying tune as the file transfers, leaving a gray, hollow void where my favorite memory lived.",
+    "visual_prompt": "Maya, 24, blonde hair, denim jacket, wincing as the neural tether flashes and goes dark in the white office.",
+    "camera": "Extreme close-up on her twitching eye.",
+    "transition": "quick cut",
+    "mood": "painful"
+   },
+   {
+    "narration": "I walk out onto the rainy city street, clutching the cash, but my head feels too light, almost floating away.",
+    "visual_prompt": "Maya, 24, blonde hair, denim jacket, stepping out of a sleek glass building into a gray, drizzling downtown street.",
+    "camera": "Wide establishing shot of the gloomy city.",
+    "transition": "match cut",
+    "mood": "melancholic"
+   },
+   {
+    "narration": "I stop by the old oak park where Dad used to teach me bike riding, needing to feel some leftover echo.",
+    "visual_prompt": "Maya, 24, blonde hair, wet denim jacket, standing alone in a misty park before a massive, barren oak tree.",
+    "camera": "Slow push-in on Maya from behind.",
+    "transition": "fade to black",
+    "mood": "desolate"
+   },
+   {
+    "narration": "Except the park gate is locked, and the tree is gone, replaced by a towering wall of gray concrete.",
+    "visual_prompt": "Maya, 24, blonde hair, wet denim jacket, staring blankly at a newly built concrete wall blocking the park.",
+    "camera": "Low angle looking up at the imposing wall.",
+    "transition": "hard cut",
+    "mood": "shocking"
+   },
+   {
+    "narration": "Panic spikes. I dig into my coat pocket for the receipt, needing proof that I ever had a dad at all.",
+    "visual_prompt": "Maya, 24, blonde hair, wet denim jacket, frantically searching her pockets with trembling, pale hands under streetlamps.",
+    "camera": "Handheld jittery close-up on hands.",
+    "transition": "fast pan",
+    "mood": "panicked"
+   },
+   {
+    "narration": "My fingers brush against a cold metal drive left behind in my pocket, pulsing with a faint, stolen blue light.",
+    "visual_prompt": "Maya, 24, blonde hair, wet denim jacket, holding a glowing blue micro-drive in her palm under a flickering streetlamp.",
+    "camera": "Macro shot focusing on the glowing drive.",
+    "transition": "slow zoom",
+    "mood": "mysterious"
+   },
+   {
+    "narration": "I plug it into my phone. A stranger's face smiles back at me from a family dinner I never attended.",
+    "visual_prompt": "Maya, 24, blonde hair, wet denim jacket, staring in horror at her phone screen reflecting a stranger's happy family.",
+    "camera": "POV shot looking down at the illuminated phone screen.",
+    "transition": "dissolve",
+    "mood": "devastating"
+   },
+   {
+    "narration": "They didn't just rent my childhood. They swapped it for theirs, and now I am nobody's daughter.",
+    "visual_prompt": "Maya, 24, blonde hair, wet denim jacket, fading slightly at the edges as the phone screen goes completely black.",
+    "camera": "Extreme close-up on her terrified, tearful eyes.",
+    "transition": "fade out",
+    "mood": "haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "She rented her happiest childhood memory.",
+  "title": "The Memory Tenant",
+  "caption": "Selling your past seems harmless when the present is empty. But some things aren't meant to be returned once they're borrowed.\n\nWhat would you do if your only proof of happiness vanished?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "fiction",
+   "memory",
+   "psychological",
+   "drama",
+   "storytelling",
+   "plottwist",
+   "writersofig",
+   "mystery"
+  ]
+ }
+}

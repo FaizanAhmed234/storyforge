@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Last Silence",
+  "logline": "A woman who buys stolen quiet moments discovers her own silence has already been sold.",
+  "theme": "The true cost of peace",
+  "twist": "She is not buying silence; she is the one whose dying breaths are being consumed by someone else.",
+  "ending": "Whose peace are you funding with your breath?",
+  "scenes": [
+   {
+    "narration": "My entire life is paid for by selling my silence to the highest bidder on the dark web.",
+    "visual_prompt": "Close-up of Elena, 25, pale skin, messy dark hair in a messy bun, wearing a black hoodie, sitting in a dimly lit neon-blue room.",
+    "camera": "Extreme close-up pushing in rapidly to her intense eyes",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Every minute I don't speak, don't scream, and don't breathe too loud hits my digital bank account instantly.",
+    "visual_prompt": "Medium shot of Elena, 25, pale skin, messy dark hair, black hoodie, staring at a glowing laptop screen showing a rising cash counter.",
+    "camera": "Low angle tracking shot",
+    "transition": "Smooth match cut",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "Tonight, the rate spiked to a million credits. A record high. All I have to do is stay completely mute.",
+    "visual_prompt": "Close-up of Elena, 25, pale skin, messy dark hair, black hoodie, biting her lip, watching a timer tick down from sixty seconds.",
+    "camera": "Static tight frame",
+    "transition": "Quick snap cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "I press record, sealing my lips tight. The room goes dead still. Not a single sound escapes my throat.",
+    "visual_prompt": "Medium shot of Elena, 25, pale skin, messy dark hair, black hoodie, holding two fingers over her lips in a quiet gesture.",
+    "camera": "Slower push-in",
+    "transition": "Dissolve",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Ten seconds left. The money floods in. My account balance explodes. I am finally going to be rich.",
+    "visual_prompt": "Close-up of Elena, 25, pale skin, messy dark hair, black hoodie, smiling widely with a glint of greed in her tired eyes.",
+    "camera": "Rapid zoom in on her eyes",
+    "transition": "Jump cut",
+    "mood": "Greedy"
+   },
+   {
+    "narration": "Then my chest seizes. Air refuses to enter my lungs. My mouth opens wide, but absolutely no sound comes out.",
+    "visual_prompt": "Medium shot of Elena, 25, pale skin, messy dark hair, black hoodie, clutching her throat in sudden silent panic.",
+    "camera": "Jittery handheld framing",
+    "transition": "Crash zoom",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I stumble to the mirror. My reflection isn't breathing either. It is standing frozen while my body collapses.",
+    "visual_prompt": "Medium shot of Elena, 25, pale skin, messy dark hair, black hoodie, sliding down a wall next to a cracked mirror.",
+    "camera": "Dutch angle panning down",
+    "transition": "Glitch cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "The laptop screen flashes a bright alert: 'Host body fully harvested. Silence transfer complete.'",
+    "visual_prompt": "Close-up of the glowing laptop screen reflecting off Elena's, 25, pale skin, messy dark hair, black hoodie, motionless face.",
+    "camera": "Slow orbit around the screen",
+    "transition": "Fast fade to black",
+    "mood": "Dread"
+   },
+   {
+    "narration": "I wasn't the seller working from home. I was the silent commodity being streamed from a hospital bed.",
+    "visual_prompt": "Extreme close-up of Elena's, 25, pale skin, messy dark hair, eyes wide and unblinking, with medical tape near her mouth in a sterile room.",
+    "camera": "Slow pull back revealing hospital monitors",
+    "transition": "Slow fade",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "And right now, someone else is paying for the very last breath I am about to take.",
+    "visual_prompt": "Close-up of a flatline heart monitor glowing in the dark, casting a red light on Elena's, 25, pale skin, motionless face.",
+    "camera": "Static hold on the flatline",
+    "transition": "Fade to black",
+    "mood": "Chilling"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Peace was never free to buy.",
+  "title": "The Last Silence",
+  "caption": "She thought she was paying for quiet moments in a noisy world. But every purchased breath drew from her own fading life.\n\nWhat is your tranquility really costing you?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "dystopian",
+   "twistending",
+   "cinematic",
+   "darkfiction",
+   "thriller",
+   "mindblown",
+   "writing",
+   "existential"
+  ]
+ }
+}
