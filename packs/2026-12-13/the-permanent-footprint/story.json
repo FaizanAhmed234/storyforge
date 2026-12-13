@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Permanent Footprint",
+  "logline": "A man discovers an app that permanently records every lie he tells as visible weight on his shoulders.",
+  "theme": "Honesty has a physical toll",
+  "twist": "The app was never measuring his lies, but the weight of the truths he refused to accept.",
+  "ending": "Are you light enough to fly, or are you sinking under what you refuse to admit?",
+  "scenes": [
+   {
+    "narration": "My phone buzzed with an app called Burden. It whispered a terrifying rule: every lie you speak becomes heavy stone.",
+    "visual_prompt": "Close-up of a 25-year-old man with messy dark hair wearing a gray hoodie, staring at a glowing phone screen in a dark bedroom.",
+    "camera": "Extreme close-up pushing into the phone screen, then pulling back to the man's terrified face.",
+    "transition": "Hard cut",
+    "mood": "Tense and unsettling"
+   },
+   {
+    "narration": "I laughed it off to my boss, saying I loved the new project. Instantly, my left shoulder dropped.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie in a brightly lit modern office, looking shocked as his shoulder slumps.",
+    "camera": "Medium shot, eye-level, tracking the sudden physical drop.",
+    "transition": "Quick whip pan",
+    "mood": "Surprised and alarming"
+   },
+   {
+    "narration": "A gray pebble materialized on my collarbone. It weighed nothing yet, but the panic in my chest grew instantly.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie touching a small gray stone appearing on his shirt.",
+    "camera": "Tight macro shot on the growing stone.",
+    "transition": "Smooth match cut",
+    "mood": "Anxious and eerie"
+   },
+   {
+    "narration": "At lunch, I told my girlfriend I was fine. A second stone formed, sharper and heavier than the first one.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie sitting across from a blurred person at a cafe table.",
+    "camera": "Over-the-shoulder shot focusing on the new stone forming.",
+    "transition": "Fast cross dissolve",
+    "mood": "Dreadful"
+   },
+   {
+    "narration": "By evening, my posture curved. Little white lies piled up into jagged rocks dragging my spine toward the floor.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie walking down a dim city sidewalk, visibly hunched under heavy gray stones.",
+    "camera": "Low angle tracking shot walking backward in front of him.",
+    "transition": "Jolting cut",
+    "mood": "Oppressive"
+   },
+   {
+    "narration": "Desperate, I tried to confess everything to an empty room. I shouted absolute truths into the dark night air.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie shouting in an empty alleyway, surrounded by flickering streetlights.",
+    "camera": "Wide cinematic shot circling rapidly around him.",
+    "transition": "Fast zoom in",
+    "mood": "Frenzied"
+   },
+   {
+    "narration": "The stones didn't vanish. They only shifted, locking tighter around my ribs like a cold, unforgiving cage of jagged granite.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie gasping for air as jagged stones encase his upper body.",
+    "camera": "Medium close-up focusing on his strained breathing.",
+    "transition": "Slow fade",
+    "mood": "Claustrophobic"
+   },
+   {
+    "narration": "Then the app flashed a final message: You lied about why you stopped loving her. That was the big one.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie staring wide-eyed at his phone screen illuminating his tear-stained face.",
+    "camera": "Push-in extreme close-up on the phone text.",
+    "transition": "Quick snap cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "The stones suddenly turned to dust. Not because I was honest, but because the app realized I finally believed my own lie.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie watching gray stones crumble into fine powder on his chest.",
+    "camera": "High angle looking straight down at the crumbling debris.",
+    "transition": "Slow motion dissolve",
+    "mood": "Eerie calm"
+   },
+   {
+    "narration": "Are you light enough to fly, or are you sinking under what you refuse to admit?",
+    "visual_prompt": "The same 25-year-old man with messy dark hair and a gray hoodie standing completely still, staring directly into the camera lens in total darkness.",
+    "camera": "Static locked-off shot holding dead center.",
+    "transition": "Fade to black",
+    "mood": "Haunting and philosophical"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every lie you tell has physical weight.",
+  "title": "The Permanent Footprint",
+  "caption": "He thought the app was punishing him for deceit, tracking every untruth across his shoulders like lead. But when the scale finally broke, he realized the unbearable weight wasn't his lies at all\u2014it was the truth he was too cowardly to accept.\n\nWhat are you refusing to face?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "thriller",
+   "mindblown",
+   "darkfiction",
+   "plottwist",
+   "storytelling",
+   "existential",
+   "originalfiction",
+   "mystery"
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Stolen Shadow",
+  "logline": "A lonely archivist discovers her missing shadow has been living a vibrant life without her in the city streets.",
+  "theme": "True vitality cannot be locked away in a dark room.",
+  "twist": "The shadow didn't escape; the archivist was the projection all along.",
+  "ending": "If I am the shadow, who is left behind the glass?",
+  "scenes": [
+   {
+    "narration": "My shadow walked right off the brick wall and left me standing alone in the freezing alleyway.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy dark hair and a gray wool coat, standing in a dark brick alley with a blank wall. Vertical 9:16.",
+    "camera": "Static low angle",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I chased it down neon streets, watching my silhouette laugh, dance, and drink coffee with strangers.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, running through a neon-lit city street chasing a moving shadow. Vertical 9:16.",
+    "camera": "Tracking shot",
+    "transition": "Match cut",
+    "mood": "Frenetic"
+   },
+   {
+    "narration": "For twenty years, I locked myself in the archives cataloging dead books while it tasted the world.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, standing inside a dusty, book-filled archive room. Vertical 9:16.",
+    "camera": "Slow pan",
+    "transition": "Dissolve",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "Tonight, I finally cornered my rebellious double inside a crowded underground jazz club downtown.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, pushing through a packed smoky jazz club. Vertical 9:16.",
+    "camera": "Over-the-shoulder",
+    "transition": "Fast whip pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "It turned around, smiled a brilliant, warm smile, and reached out a hand to touch my face.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, facing a glowing silhouette that reaches out. Vertical 9:16.",
+    "camera": "Close-up",
+    "transition": "Hard cut",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "When its fingers met my skin, a blinding flash of golden light completely shattered the dark room.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, bathed in intense blinding golden light. Vertical 9:16.",
+    "camera": "Push in",
+    "transition": "Flash cut",
+    "mood": "Dazzling"
+   },
+   {
+    "narration": "I blinked, expecting to feel cold brick, but instead, warm rain washed over my open palms.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, standing outside in a gentle rainstorm. Vertical 9:16.",
+    "camera": "Medium shot",
+    "transition": "Slow fade",
+    "mood": "Peaceful"
+   },
+   {
+    "narration": "I looked down at the sidewalk pavement, searching frantically for the dark outline that used to bind me.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, looking down at her empty feet on the pavement. Vertical 9:16.",
+    "camera": "High angle down",
+    "transition": "Hard cut",
+    "mood": "Uneasy"
+   },
+   {
+    "narration": "There was no shadow beneath my boots, yet every streetlamp cast a bright glow straight through my chest.",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, standing under a streetlamp with a transparent body. Vertical 9:16.",
+    "camera": "Static medium",
+    "transition": "Slow zoom",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "If I am the shadow, who is left behind the glass?",
+    "visual_prompt": "25-year-old Mia with messy dark hair and a gray wool coat, looking directly into a camera lens like a mirror. Vertical 9:16.",
+    "camera": "Extreme close-up",
+    "transition": "Fade to black",
+    "mood": "Mind-bending"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her shadow was living her best life.",
+  "title": "The Stolen Shadow",
+  "caption": "She spent decades hiding in the quiet archives, watching the city through a glass pane. But when her shadow finally broke free, it didn't run away\u2014it started living the life she was too afraid to touch. Would you recognize your true self if you saw it walking without you?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "darkfantasy",
+   "plottwist",
+   "existential",
+   "storytelling",
+   "magicalrealism",
+   "fiction",
+   "mystery",
+   "writerscommunity"
+  ]
+ }
+}
