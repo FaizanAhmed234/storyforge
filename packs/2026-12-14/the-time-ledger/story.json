@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Time Ledger",
+  "logline": "A man discovers he can buy extra hours of life from strangers, but the price destroys his own history.",
+  "theme": "The true cost of trading time for experience.",
+  "twist": "The hours he bought belonged to his own future self, causing him to age instantly.",
+  "ending": "He ran out of moments to buy before he even realized he had nothing left.",
+  "scenes": [
+   {
+    "narration": "My watch shows zero hours left to live, yet here I stand, buying ten more years right now.",
+    "visual_prompt": "Close-up of Leo, a 28-year-old man with messy brown hair and a worn black hoodie, holding a glowing golden pocket watch inside a dark, dusty pawnshop.",
+    "camera": "Extreme macro shot on the ticking dial, then rapid push-in to Leo's panicked eyes.",
+    "transition": "hard cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "The broker smiles and hands me a glass vial of liquid seconds. Someone else just lost their Friday.",
+    "visual_prompt": "Leo, 28 years old, messy brown hair, worn black hoodie, inside the dark pawnshop, staring at a glowing amber vial in his trembling palm.",
+    "camera": "Medium close-up, rack focus from the glowing glass to Leo's sweating forehead.",
+    "transition": "match cut",
+    "mood": "ominous"
+   },
+   {
+    "narration": "I drink it down. Instantly, my lungs expand and a heavy fatigue vanishes from my bones like smoke.",
+    "visual_prompt": "Leo, 28 years old, messy brown hair, worn black hoodie, throwing his head back to swallow the glowing golden liquid in the dim pawnshop.",
+    "camera": "Low angle tracking shot looking up at Leo as he gasps for air.",
+    "transition": "smash cut",
+    "mood": "euphoric"
+   },
+   {
+    "narration": "More time means more power. I buy a Tuesday from a tired baker and a quiet Sunday from a clerk.",
+    "visual_prompt": "Leo, 28 years old, messy brown hair, worn black hoodie, walking fast down a neon-lit city street at midnight, clutching multiple glowing vials.",
+    "camera": "Fast tracking shot moving backward in front of Leo as he navigates the crowded sidewalk.",
+    "transition": "quick pan",
+    "mood": "addictive"
+   },
+   {
+    "narration": "Except, when I check my reflection in a store window, the corners of my eyes are suddenly lined with deep wrinkles.",
+    "visual_prompt": "Leo, looking older with faint gray streaks in his brown hair, wearing the same worn black hoodie, stopping abruptly in front of a dark reflective glass window.",
+    "camera": "Over-the-shoulder shot showing his aging reflection looking back with shock.",
+    "transition": "slow fade",
+    "mood": "dread"
+   },
+   {
+    "narration": "I rush back to the pawnshop to demand answers, but the heavy iron door is completely rusted shut.",
+    "visual_prompt": "Leo, now looking noticeably older with graying hair and deeper wrinkles, still in the worn black hoodie, pounding his fists against a brick wall where a door used to be.",
+    "camera": "Wide static shot emphasizing the empty, bricked-up alleyway.",
+    "transition": "hard cut",
+    "mood": "panicked"
+   },
+   {
+    "narration": "The ledger opens in my mind automatically. It reveals the cruel truth about every single hour I purchased.",
+    "visual_prompt": "Leo, older with graying hair, worn black hoodie, clutching his head in an empty alley, eyes wide with sudden realization.",
+    "camera": "Extreme close-up on Leo's terrified face as blue light reflects in his pupils.",
+    "transition": "match cut",
+    "mood": "surreal"
+   },
+   {
+    "narration": "I didn't steal time from strangers. I was buying back the moments I had already spent in my own future.",
+    "visual_prompt": "Leo, aging rapidly into an old man with white hair, the worn black hoodie hanging loosely off his shrinking shoulders in the alley.",
+    "camera": "Slow motion profile shot as fine dust begins to flake off his hands.",
+    "transition": "slow zoom",
+    "mood": "tragic"
+   },
+   {
+    "narration": "My entire life flashed backward, consumed in advance, leaving my present body entirely hollow and frail.",
+    "visual_prompt": "Leo, now an elderly, frail man with pure white hair and the tattered black hoodie, sinking slowly onto the cold concrete.",
+    "camera": "High angle bird-eye view looking straight down at him folding into the shadows.",
+    "transition": "fade to black",
+    "mood": "haunting"
+   },
+   {
+    "narration": "If your watch hits zero right now, whose years would you be brave enough to steal?",
+    "visual_prompt": "A pristine golden pocket watch lying alone on cold concrete, its glass cracked, showing the exact time stopped at zero.",
+    "camera": "Static macro shot on the cracked glass reflecting an empty, dark sky.",
+    "transition": "fade out",
+    "mood": "profound"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "He bought time. He lost his past.",
+  "title": "The Time Ledger",
+  "caption": "Every extra hour purchased came with a devastating hidden cost, erasing the memories that made life worth living. Would you trade your history just to live a little longer?",
+  "hashtags": [
+   "timetravel",
+   "scifi",
+   "shortstory",
+   "existentialism",
+   "cinematic",
+   "mindblown",
+   "thriller",
+   "darkfantasy",
+   "storytime",
+   "twistofthecentury"
+  ]
+ }
+}

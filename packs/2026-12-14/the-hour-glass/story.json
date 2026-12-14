@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Hour Glass",
+  "logline": "A man discovers an antique watch that measures human time not in hours, but in spoken words, leading to a devastating realization about his daily conversations.",
+  "theme": "The hidden cost of small talk",
+  "twist": "The watch isn't counting down his life; it's counting down the life of the person listening to him speak.",
+  "ending": "How many words do you have left to give?",
+  "scenes": [
+   {
+    "narration": "My watch doesn't tick. It eats my words. Every single sentence I speak literally shortens my remaining life.",
+    "visual_prompt": "Close up of Leo, 25, messy dark hair, wearing a gray hoodie, staring at a brass pocket watch in a dimly lit kitchen.",
+    "camera": "Extreme close up on watch face, slowly zooming out",
+    "transition": "Hard cut",
+    "mood": "Tense and alarming"
+   },
+   {
+    "narration": "I found the antique timepiece at a dusty estate sale. The dial didn't show numbers. It showed word counts.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, standing in a cluttered vintage shop holding a heavy brass pocket watch.",
+    "camera": "Medium tracking shot",
+    "transition": "Smash cut",
+    "mood": "Curious and eerie"
+   },
+   {
+    "narration": "At first, I thought it was a sick joke. A prank built by some clever engineer with too much time.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, shaking the brass pocket watch near his ear in his messy apartment kitchen.",
+    "camera": "Handheld medium close up",
+    "transition": "Quick pan",
+    "mood": "Skeptical"
+   },
+   {
+    "narration": "Then I spoke to my roommate about rent. The digital numbers on the brass face plummeted by five hundred.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, watching the watch glow red as his roommate walks away in the hallway.",
+    "camera": "Over the shoulder shot",
+    "transition": "Match cut",
+    "mood": "Shocked"
+   },
+   {
+    "narration": "Five hundred words. Five hundred seconds? No. Five hundred breaths vanished from my personal total instantly.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, staring wide-eyed at the glowing red numbers on the brass pocket watch.",
+    "camera": "Push in on terrified face",
+    "transition": "Fast zoom",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "I stopped talking. I ordered coffee with a nod. I texted instead of calling. The numbers stayed frozen.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, sitting silently in a busy cafe, holding the silent brass watch.",
+    "camera": "Wide establishing shot to tight on watch",
+    "transition": "Dissolve",
+    "mood": "Relieved yet isolated"
+   },
+   {
+    "narration": "Survival is easy when you lock your mouth. But then my crying mother knocked on my apartment door.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, opening his apartment door to reveal his worried mother in a blue coat.",
+    "camera": "Two shot, eye level",
+    "transition": "Hard cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "She hugged me tightly and asked if I was okay. I had to answer. I whispered that I loved her.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, embracing his mother in the doorway, his eyes darting down to his hand.",
+    "camera": "Close up on embrace, panning to the watch",
+    "transition": "Slow motion",
+    "mood": "Tender yet terrifying"
+   },
+   {
+    "narration": "The watch didn't drain my numbers. Instead, my mother gasped, collapsing softly against my shoulder without a single sound.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, catching his mother as she falls in the hallway, looking down at the watch.",
+    "camera": "Low angle tracking down",
+    "transition": "Fast zoom in",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "It wasn't counting down my life at all. Every word I spend actually steals it from someone else.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a gray hoodie, kneeling on the floor holding the glowing brass watch as the screen fades to black.",
+    "camera": "Extreme close up on the glowing zero on the watch",
+    "transition": "Fade to black",
+    "mood": "Haunting and desolate"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every word you speak steals their time.",
+  "title": "The Hour Glass",
+  "caption": "He thought the antique watch measured his own life. Then he watched her years drain away with every idle complaint, realizing small talk has a terrible price.\n\nHow many words do you waste on people you love?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "twist",
+   "drama",
+   "writing",
+   "fiction",
+   "timetravel",
+   "thoughtprovoking",
+   "storytelling",
+   "relationships",
+   "scifi"
+  ]
+ }
+}
