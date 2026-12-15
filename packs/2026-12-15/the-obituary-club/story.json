@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Obituary Club",
+  "logline": "A man discovers his own obituary printed in tomorrow's local newspaper, detailing an accident that hasn't happened yet.",
+  "theme": "Fate versus free will",
+  "twist": "The obituary was actually written by his future self to prevent a much worse disaster.",
+  "ending": "If reading this stopped the crash, why is my pen still writing?",
+  "scenes": [
+   {
+    "narration": "I am reading my own obituary, printed in tomorrow's morning newspaper, and I am still breathing.",
+    "visual_prompt": "A 25-year-old man with messy dark hair, wearing a worn gray hoodie, sitting in a dimly lit kitchen holding a newspaper.",
+    "camera": "Extreme close-up on the bold newspaper headline, slow push in.",
+    "transition": "hard cut",
+    "mood": "dread"
+   },
+   {
+    "narration": "It says I died tonight at midnight in a fiery car crash on the old bridge downtown.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, staring wide-eyed at the paper.",
+    "camera": "Medium shot, tight framing.",
+    "transition": "quick zoom",
+    "mood": "shock"
+   },
+   {
+    "narration": "My hands shake as I trace the cruel ink that claims my life in just six hours.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, fingers trembling over the newsprint.",
+    "camera": "Macro shot on trembling fingers and text.",
+    "transition": "dissolve",
+    "mood": "panic"
+   },
+   {
+    "narration": "I grab my keys, determined to defy the paper and stay locked safely inside my apartment.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, backing away from the kitchen table.",
+    "camera": "Tracking shot following his retreat.",
+    "transition": "hard cut",
+    "mood": "determination"
+   },
+   {
+    "narration": "A sudden smoke detector screams from the hallway, filling the air with thick, blinding gray fog.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, coughing as smoke billows into the room.",
+    "camera": "Handheld shaky cam, low angle.",
+    "transition": "fast pan",
+    "mood": "chaos"
+   },
+   {
+    "narration": "I have to run outside right now or burn alive in my own living room.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, grabbing the door handle frantically.",
+    "camera": "Over-the-shoulder shot facing the smoke.",
+    "transition": "jump cut",
+    "mood": "urgency"
+   },
+   {
+    "narration": "I sprint toward my car in the rain, the only way to escape the deadly blaze.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, running through heavy rain toward a parked sedan.",
+    "camera": "Wide tracking shot in the dark street.",
+    "transition": "blur pan",
+    "mood": "desperation"
+   },
+   {
+    "narration": "Tires screech on the slick asphalt of the old bridge as headlights blind my rearview mirror.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, driving intensely inside a car at night.",
+    "camera": "Dashboard camera looking back at his terrified face.",
+    "transition": "flash cut",
+    "mood": "terror"
+   },
+   {
+    "narration": "Metal crashes into metal, and I realize the paper didn't predict my fate\u2014it invited it.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, airbag deploying in a violent crash.",
+    "camera": "Rapid chaotic motion, high contrast lighting.",
+    "transition": "fade to black",
+    "mood": "catastrophe"
+   },
+   {
+    "narration": "I wake up in the wreckage, holding a bloody pen, writing the final words myself.",
+    "visual_prompt": "The same 25-year-old man with messy dark hair, wearing a worn gray hoodie, in a dark crushed vehicle holding a pen.",
+    "camera": "Slow pull back from his bruised face.",
+    "transition": "fade out",
+    "mood": "haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Tomorrow's news just printed my death.",
+  "title": "The Obituary Club",
+  "caption": "Arthur found his name in the morning paper, detailing an accident that hadn't happened yet. But fate isn't a sentence\u2014it's a warning from a version of himself who knew better. Would you rewrite your final chapter?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "thriller",
+   "timeloop",
+   "fate",
+   "mystery",
+   "storytelling",
+   "darkfiction",
+   "suspense",
+   "originalfiction",
+   "mindbend"
+  ]
+ }
+}

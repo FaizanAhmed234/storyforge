@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Purge Protocol",
+  "logline": "A night-shift operator erasing glitched citizens from a simulated city discovers he is the final glitch on the list.",
+  "theme": "The illusion of control and fabricated reality",
+  "twist": "The operator was never a human worker, but an automated program designed to purge glitches until it erases itself.",
+  "ending": "A chilling warning directly to the viewer to check if their own reality is glitching.",
+  "scenes": [
+   {
+    "narration": "I just deleted my own mother from existence. My monitor screen went cold the second I pressed erase.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man with dark tired eyes wearing a navy tactical jumpsuit, stares in horror at a glowing monitor in a dark subterranean bunker filled with blue screens.",
+    "camera": "Close-up tracking slow zoom onto Leo's shocked eyes",
+    "transition": "Quick cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "For five years, I worked the graveyard shift deep beneath the city, hunting digital glitches in real human beings.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man with dark tired eyes wearing a navy tactical jumpsuit, types frantically at a glowing workstation in a dark subterranean bunker filled with blue screens.",
+    "camera": "Medium shot panning down from overhead monitor arrays",
+    "transition": "Smooth whip pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "When citizens notice impossible things\u2014like static in the sky\u2014my job is to wipe their code before panic spreads.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man with dark tired eyes wearing a navy tactical jumpsuit, watches live camera footage on screen showing a sky full of digital static, in a subterranean dark blue bunker.",
+    "camera": "Over-the-shoulder shot looking at glowing screens",
+    "transition": "Dissolve",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "I believed I was a savior, keeping the simulated world above safe, warm, and blissfully ignorant of the truth.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man with dark tired eyes wearing a navy tactical jumpsuit, rests his forehead against his hands, surrounded by flickering blue monitors in a subterranean bunker.",
+    "camera": "Low-angle medium close-up",
+    "transition": "Fade to black",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "My mother saw a wall glitch into neon green gridlines this morning. Protocol required her immediate and total deletion.",
+    "visual_prompt": "Vertical video format. A monitor in the dark subterranean bunker shows an elderly woman dissolving into digital noise, watched by Leo, a weary 28-year-old man in a navy tactical jumpsuit.",
+    "camera": "Tight close-up on monitor screen reflection in Leo's eyes",
+    "transition": "Glitch cut",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "Her photo dissolved into glowing pixels. But then, a sharp red alarm shattered the quiet of my windowless terminal.",
+    "visual_prompt": "Vertical video format. Red warning lights flash violently across Leo, a weary 28-year-old man in a navy tactical jumpsuit, in his dark subterranean bunker as blue screens turn bright crimson.",
+    "camera": "Fast pull-back wide shot",
+    "transition": "Quick cut",
+    "mood": "Alarming"
+   },
+   {
+    "narration": "My own face flashed on the screen, accompanied by a terrifying system message: Primary Operator Is Also A Simulation.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man in a navy tactical jumpsuit, stares in terror at his own ID photo flashing red on the main terminal screen in the subterranean bunker.",
+    "camera": "Extreme close-up on screen text",
+    "transition": "Snap zoom",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I was never a real worker. I was just the final safety protocol designed to delete itself when finished.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man in a navy tactical jumpsuit, stumbles back from his workstation in the red-lit subterranean bunker as his hands begin to turn into white pixelated static.",
+    "camera": "Handheld tracking shot backward",
+    "transition": "Dissolve",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "My fingers begin to turn into white static as another cursor, controlled from somewhere higher up, hovers over me.",
+    "visual_prompt": "Vertical video format. Close-up of Leo's hand in a navy tactical jumpsuit turning into transparent digital voxels inside the glowing red subterranean control room.",
+    "camera": "Macro shot on hand disintegrating",
+    "transition": "Glitch wipe",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "If your world glitches for even a second today, don't look up. You might be the next one deleted.",
+    "visual_prompt": "Vertical video format. Leo, a weary 28-year-old man in a navy tactical jumpsuit, looks directly into the camera as his face begins to dissolve into bright digital static in the dark subterranean bunker.",
+    "camera": "Direct head-on close-up slowly freezing",
+    "transition": "Fade to static",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "The final purge order belongs to me.",
+  "title": "The Purge Protocol",
+  "caption": "For years I deleted the glitches in our perfect simulated world. Tonight, my terminal flashed my own employee ID. Am I the savior, or the final error?",
+  "hashtags": [
+   "sci-fi",
+   "cyberpunk",
+   "simulation",
+   "shortstory",
+   "ai",
+   "dystopian",
+   "twistending",
+   "philosophical",
+   "cinematic",
+   "glitch"
+  ]
+ }
+}

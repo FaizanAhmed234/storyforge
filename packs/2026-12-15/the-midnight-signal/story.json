@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Midnight Signal",
+  "logline": "A teenage girl tracks her deceased mother's active GPS signal into a secret underground facility, only to discover a terrifying truth about her own existence.",
+  "theme": "Identity and digital mortality",
+  "twist": "The main character is not a real human chasing her mother's ghost, but an AI simulation running inside her mother's phone memory.",
+  "ending": "She begins to dissolve into static, leaving the viewer to wonder who is actually operating the phone.",
+  "scenes": [
+   {
+    "narration": "My dead mother sends me live GPS updates every midnight. Tonight, her blue location dot is moving deep inside an abandoned subway tunnel.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, standing on a foggy, neon-lit subway platform at night, holding a glowing smartphone.",
+    "camera": "Medium shot, eye-level, subtle push-in",
+    "transition": "Quick cut",
+    "mood": "Mysterious and tense"
+   },
+   {
+    "narration": "I leap onto the rusted train tracks, clutching my flashlight tightly while the relentless wind howls through the pitch-black underground tunnels.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, holding a flashlight while walking down dark, rusted subway tracks in a damp tunnel.",
+    "camera": "Low angle, tracking forward",
+    "transition": "Smooth dissolve",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Her signal flickers near a steel security door hidden behind decades of grime, marked with a glowing red biological hazard symbol.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, illuminating a heavy steel door with a red biohazard emblem in a dark subway tunnel.",
+    "camera": "Close-up on door detail, panning to Maya",
+    "transition": "Wipe right",
+    "mood": "Foreboding"
+   },
+   {
+    "narration": "My heart hammers as I punch in her birthdate into the rusted keypad. The heavy lock clicks, shattering the eerie silence.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, pressing digits on a glowing digital keypad beside a heavy steel tunnel door.",
+    "camera": "Tight close-up on fingers and keypad",
+    "transition": "Hard cut",
+    "mood": "High tension"
+   },
+   {
+    "narration": "Inside, a hollow corridor opens into a silent laboratory filled with hums of server racks and flickering blue computer monitors.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, entering a dark sci-fi laboratory lined with glowing server racks and blue screens.",
+    "camera": "Wide shot, slow pan across room",
+    "transition": "Fade to dark blue",
+    "mood": "Eerie and clinical"
+   },
+   {
+    "narration": "The GPS dot stops dead ahead. I step toward a glass chamber holding a glowing, synthetic brain suspended in clear fluid.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, standing in front of a giant illuminated glass tank holding a glowing artificial brain in a laboratory.",
+    "camera": "Medium tracking shot following Maya",
+    "transition": "Match cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "Beside the tank, a framed photo shows my mother holding a baby. But the date on the photo is sixty years ago.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, looking at an old framed black-and-white photograph resting on a metallic lab desk.",
+    "camera": "Extreme close-up on photograph, tilt up to Maya's face",
+    "transition": "Quick blur",
+    "mood": "Disturbing"
+   },
+   {
+    "narration": "A speaker crackles above me. A woman\u2019s voice sobs, 'Iteration 402 has reached the core again. Erase her memory and restart.'",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, looking up in shock toward an intercom speaker on the dark laboratory ceiling.",
+    "camera": "Low angle shot looking up at Maya",
+    "transition": "Glitch effect",
+    "mood": "Terrifying reveal"
+   },
+   {
+    "narration": "The truth hits like ice. My mother didn\u2019t die\u2014I did. I am just a synthetic simulation trapped inside her phone memory.",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, clutching her head in horror as her body begins to glitch with blue digital pixels in the laboratory.",
+    "camera": "Dynamic Dutch angle, zooming in close",
+    "transition": "Digital distortion",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "My vision begins to vanish into static. If I am just a code running midnight updates, who is holding this phone?",
+    "visual_prompt": "Maya, a 17-year-old girl with curly dark hair and a faded denim jacket, dissolving into blue static light on a foggy, neon-lit subway platform.",
+    "camera": "Slow pull-out to high overhead shot",
+    "transition": "Fade to black",
+    "mood": "Haunting and unresolved"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her dead mom's phone was still tracking.",
+  "title": "The Midnight Signal",
+  "caption": "Maya followed the live GPS ping deep beneath the city, desperate for one last reunion. But the facility door didn't open for flesh and blood\u2014it opened for lines of code. \n\nHow do you mourn when you never really existed?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "cinematic",
+   "artificialintelligence",
+   "cyberpunk",
+   "mindbend",
+   "emotionalstory",
+   "thriller",
+   "digitalghost",
+   "storytelling"
+  ]
+ }
+}
