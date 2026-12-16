@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Glass Inheritance",
+  "logline": "A girl discovers her grandmother's collection of jars contains not memories, but the stolen moments of her own life.",
+  "theme": "The theft of presence.",
+  "twist": "The protagonist isn't just watching her memories; she is currently being harvested for them by her own ancestor.",
+  "ending": "If you remember your childhood, you've already lost it.",
+  "scenes": [
+   {
+    "narration": "My grandmother was a thief who stole every single golden afternoon I ever spent in her dusty, sunlight-filled attic.",
+    "visual_prompt": "Elara, 17, with messy auburn hair and a oversized denim jacket, standing in a dim attic filled with hundreds of glowing glass jars.",
+    "camera": "Close-up on Elara's face, wide-eyed and terrified.",
+    "transition": "Cut to",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I picked up a jar labeled 'Seven Years Old'. Inside, a tiny, swirling cloud of golden light hummed with distant laughter.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, holding a glowing jar in the attic.",
+    "camera": "Macro shot of the glass, fingers trembling.",
+    "transition": "Fade in",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "I popped the lid. The sound of a bicycle bell and my mother\u2019s voice erupted into the stale air, perfectly sharp.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, looking at the light escaping the jar in the attic.",
+    "camera": "Over-the-shoulder perspective.",
+    "transition": "Match cut",
+    "mood": "Nostalgic"
+   },
+   {
+    "narration": "The memory tasted like strawberry ice cream, but as it faded, my own tongue felt numb and completely devoid of taste.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, touching her lips in the attic.",
+    "camera": "Close-up on her face, transitioning to confusion.",
+    "transition": "Wipe",
+    "mood": "Disorienting"
+   },
+   {
+    "narration": "I grabbed another jar marked 'First Kiss'. It was empty. The glass felt cold, like a grave waiting to be filled.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, holding a dark, empty jar in the attic.",
+    "camera": "Medium shot panning across rows of jars.",
+    "transition": "Dissolve",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Footsteps creaked on the stairs. She wasn't dead. She was standing there, holding an empty mason jar and a sinister smile.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, looking toward the attic door as an old woman\u2019s shadow appears.",
+    "camera": "Low angle, focus on the shadow.",
+    "transition": "Jump cut",
+    "mood": "Horror"
+   },
+   {
+    "narration": "She whispered that age is just a hollow shell, and youth is a fuel that must be burned to keep existing.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, backing away from the elderly grandmother in the attic.",
+    "camera": "Handheld, shaky movement.",
+    "transition": "Cross-fade",
+    "mood": "Threatening"
+   },
+   {
+    "narration": "The attic floor beneath me began to dissolve into thin air, my grip on the present slipping like dry, desert sand.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, looking down as her feet become translucent in the attic.",
+    "camera": "Tracking shot from feet up to head.",
+    "transition": "Slow zoom",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "I realized then that I wasn't the granddaughter. I was the harvest, trapped in a cycle I could no longer ever escape.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, fading into light inside the attic.",
+    "camera": "High angle looking down.",
+    "transition": "Blur",
+    "mood": "Tragic"
+   },
+   {
+    "narration": "If you remember your childhood, you've already lost it. The jars are full, and the attic is finally, perfectly silent once again.",
+    "visual_prompt": "Elara, 17, messy auburn hair, denim jacket, gone; only an empty jar remains on the attic floor.",
+    "camera": "Static shot of the empty floor.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Where did my stolen years actually go?",
+  "title": "The Glass Inheritance",
+  "caption": "Grandma's antique jars didn't hold memories of the past\u2014they held the moments I was living right now. And she was the one holding the spoon.\n\nAre you sure the person you love is letting you keep your own life?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "darkfantasy",
+   "creepy",
+   "mindblown",
+   "writing",
+   "scifi",
+   "fiction",
+   "thriller",
+   "storytime"
+  ]
+ }
+}

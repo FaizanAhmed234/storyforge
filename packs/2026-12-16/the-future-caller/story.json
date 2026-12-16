@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Future Caller",
+  "logline": "A young man on a stormy cliff receives a frantic call from his own future self, only to uncover a terrifying cycle of reset memories.",
+  "theme": "The trauma of self-preservation and inescapable cycles.",
+  "twist": "The shadowy warden enforcing the memory reset is Noah's older self, who built the loop to keep his past self from discovering a fatal truth.",
+  "ending": "Noah's memory is wiped once more, locking him back into the infinite cycle as his phone rings again.",
+  "scenes": [
+   {
+    "narration": "My dead voice just called me from the future. Five minutes from now, I am screaming for someone to run.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, staring in terror at his glowing phone screen on a dark foggy cliff edge with a lighthouse behind him.",
+    "camera": "Close-up handheld with slow push-in on face",
+    "transition": "Cut to black sound swell",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I stand on this foggy cliff edge, holding my trembling phone while static crackles against the howling, relentless coastal wind.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, standing near the rocky edge on a dark foggy cliff while heavy rain falls.",
+    "camera": "Wide tracking shot moving backward",
+    "transition": "Match cut",
+    "mood": "Atmospheric"
+   },
+   {
+    "narration": "A heavy metallic thud echoes behind me. I turn around and spot a shattered glass pod buried inside the mud.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, kneeling beside a shattered glass capsule embedded in wet mud on the dark foggy cliff.",
+    "camera": "High-angle whip pan downward",
+    "transition": "Fast dissolve",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "Inside the broken pod lies a pristine black box, blinking with a relentless red pulse that matches my fast heart rate.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, reaching into the mud toward a blinking black container on the dark foggy cliff.",
+    "camera": "Extreme close-up macro shot",
+    "transition": "Hard cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "I pry the box open with my bare fingers, revealing dozens of identical memory drives labeled with my exact birth date.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, holding an open metallic box filled with labelled glowing micro-drives on the dark foggy cliff.",
+    "camera": "Over-the-shoulder medium shot",
+    "transition": "Glitch effect transition",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "I plug one drive into my handheld screen. Video footage plays of me dying on this very cliff, fifty different times.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, looking down at a small monitor displaying video clips on the dark foggy cliff.",
+    "camera": "Low angle slow tilt up to eyes",
+    "transition": "Flash cut",
+    "mood": "Disturbing"
+   },
+   {
+    "narration": "Every recording ends the same way: a shadowy lighthouse warden resets my memory and pushes me back into the endless storm.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, illumination from the screen hitting his face as dark stormy waves crash against the foggy cliff.",
+    "camera": "Slow orbit around character",
+    "transition": "Wipe to left",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Footsteps crunch behind me in the wet gravel. I turn around and face the warden holding a glowing silver reset rod.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, looking back in fear at a tall hooded figure standing on the dark foggy cliff.",
+    "camera": "Dutch angle medium tracking shot",
+    "transition": "Quick cross-fade",
+    "mood": "Threatening"
+   },
+   {
+    "narration": "He pulls off his mask, revealing my own face, older and scarred, whispering that I created this loop to protect myself.",
+    "visual_prompt": "Vertical shot of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, staring at an older man with identical curly hair and a scarred face on the dark foggy cliff.",
+    "camera": "Rack focus from older self to young Noah",
+    "transition": "Soft blur dissolve",
+    "mood": "Mind-bending"
+   },
+   {
+    "narration": "He presses the silver button. As the bright flash takes my memories, my phone rings again with my own dead voice.",
+    "visual_prompt": "Vertical close-up of Noah, a 19-year-old young man with messy brown curly hair, wearing a bright yellow raincoat with a faint birthmark on his left cheek, illuminated by a blinding white flash of light on the dark foggy cliff.",
+    "camera": "Extreme close-up zooming rapidly into eyes",
+    "transition": "Fade to white",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Answering your own call changes everything.",
+  "title": "The Future Caller",
+  "caption": "Noah answers a frantic warning from the edge of a stormy cliff, only to realize the voice belongs to him. But the shadowy warden enforcing the memory reset isn't an enemy\u2014it's the version of him protecting a fatal truth. How many times have you lived this exact moment?",
+  "hashtags": [
+   "scifi",
+   "shortfilm",
+   "timeloop",
+   "cinematic",
+   "mystery",
+   "thriller",
+   "mindblown",
+   "existential",
+   "storytelling",
+   "darkscifi"
+  ]
+ }
+}
