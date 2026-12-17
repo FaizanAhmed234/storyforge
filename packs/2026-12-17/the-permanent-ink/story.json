@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Permanent Ink",
+  "logline": "A tattoo artist discovers that every design she inks on clients instantly erases a real memory from their actual lives.",
+  "theme": "The cost of permanently fixing a fleeting moment.",
+  "twist": "The memories aren't vanishing into the ether; they are all transferring directly into the artist's own mind.",
+  "ending": "Are you ready to forget your past so someone else can wear it?",
+  "scenes": [
+   {
+    "narration": "Your skin remembers what your mind tries desperately to forget. Every single line I trace steals a piece of you.",
+    "visual_prompt": "Close up of Mia, a 24-year-old woman with messy dark hair and a faded denim jacket, holding a tattoo machine in a dim, neon-lit studio.",
+    "camera": "Extreme close up, rack focus on the vibrating needle.",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Leo sat in my leather chair, smiling as he asked for a simple compass pointing north on his wrist.",
+    "visual_prompt": "Medium shot of Mia and Leo, a 25-year-old man with curly blond hair and a green hoodie, sitting together in the dimly lit studio.",
+    "camera": "Eye-level tracking shot",
+    "transition": "Quick dissolve",
+    "mood": "Uneasy"
+   },
+   {
+    "narration": "The moment the black ink pierced his skin, his smile vanished. His eyes went completely blank and hollow.",
+    "visual_prompt": "Close up of Mia in the same denim jacket watching Leo's sudden expression change in the studio mirror.",
+    "camera": "Push in on Mia's watchful eyes",
+    "transition": "Fast pan",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "He looked down at his arm and whispered, 'Where was I going?' He had completely forgotten his own journey.",
+    "visual_prompt": "Medium shot of Leo in the green hoodie staring blankly at his newly inked wrist inside the studio.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Smash cut",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "Panic struck him, but a strange warmth flooded my own veins. A rush of a road trip I never took.",
+    "visual_prompt": "Close up of Mia in her denim jacket touching her own head, eyes wide with sudden realization in the dim studio.",
+    "camera": "Handheld jittery shot",
+    "transition": "Quick zoom",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "I didn't erase his past. I stole it. Every custom piece I've ever inked lives inside my head.",
+    "visual_prompt": "Medium shot of Mia surrounded by sketches of tattoos glowing faintly on the studio walls, wearing the same denim jacket.",
+    "camera": "Wide angle rotating shot",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "My walls are covered in art, but my mind is a museum of strangers' stolen lives and secrets.",
+    "visual_prompt": "Close up of Mia in her denim jacket looking up at dozens of framed tattoo designs covering the studio wall.",
+    "camera": "Slow tilt up",
+    "transition": "Match cut",
+    "mood": "Melancholy"
+   },
+   {
+    "narration": "Leo walked out into the night, free and empty, while I stood drowning in memories that aren't mine.",
+    "visual_prompt": "Medium shot of Mia in the dim studio watching an empty doorway, wearing her messy dark hair and denim jacket.",
+    "camera": "Static wide shot",
+    "transition": "Slow fade",
+    "mood": "Lonely"
+   },
+   {
+    "narration": "The bell above the shop door chimes again. Another stranger steps inside, eager to lose their history.",
+    "visual_prompt": "Medium shot of Mia in her denim jacket turning toward the studio entrance as a new client walks in under neon lights.",
+    "camera": "Push in slowly",
+    "transition": "Hard cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Who do you want to forget today? Hand me your skin, and I will keep what you leave behind.",
+    "visual_prompt": "Close up of Mia in the dim studio holding up the tattoo machine directly to the camera, wearing her signature denim jacket.",
+    "camera": "Direct address, shaky cam",
+    "transition": "Fade out",
+    "mood": "Intense"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her tattoos steal the memories away.",
+  "title": "The Permanent Ink",
+  "caption": "She thought she was giving them permanent art. But every stroke of the needle was actually erasing a piece of their past\u2014and storing it inside her own mind.\n\nWould you trade your favorite memory for a masterpiece?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "tattooartist",
+   "darkfantasy",
+   "plottwist",
+   "creativewriting",
+   "storytelling",
+   "memory",
+   "thriller",
+   "fiction"
+  ]
+ }
+}

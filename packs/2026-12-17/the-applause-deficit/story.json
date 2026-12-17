@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Applause Deficit",
+  "logline": "A man discovers that every time someone claps for him, he physically shrinks in height.",
+  "theme": "The hidden cost of public validation.",
+  "twist": "His soaring career as a motivational speaker is literally erasing his existence.",
+  "ending": "When will you stop cheering for a ghost?",
+  "scenes": [
+   {
+    "narration": "Every single time people applaud my speeches, I lose half an inch of my actual height.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, wearing a grey fitted suit, standing on a bright stage. Photorealistic.",
+    "camera": "Medium shot, locked down",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "They think it is a magic trick. They roar with approval, and my shoes suddenly feel loose.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, grey fitted suit, looking down at his dangling shoes on stage.",
+    "camera": "Low angle close-up",
+    "transition": "Quick pan",
+    "mood": "Uneasy"
+   },
+   {
+    "narration": "I built a massive career telling crowds how to grow. Yet here I am, shrinking daily.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, grey fitted suit, standing next to a towering podium.",
+    "camera": "Wide shot",
+    "transition": "Smooth zoom",
+    "mood": "Ironic"
+   },
+   {
+    "narration": "My manager smiles from the wings, handing me a microphone for our biggest stadium gig yet.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, grey fitted suit, taking a heavy mic in a dark backstage corridor.",
+    "camera": "Over-the-shoulder",
+    "transition": "Hard cut",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "Ten thousand fans scream my name. The walls literally shake with their thunderous approval and excitement.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, grey fitted suit, walking out into blinding stadium lights.",
+    "camera": "Tracking shot",
+    "transition": "Fast zoom",
+    "mood": "Overwhelming"
+   },
+   {
+    "narration": "I step onto the stage, and the deafening applause hits me like a physical wave of force.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, grey fitted suit, standing center stage beneath giant screens.",
+    "camera": "Wide establishing shot",
+    "transition": "Hard cut",
+    "mood": "Electric"
+   },
+   {
+    "narration": "My knees buckle. My trousers pool around my ankles as thousands cheer louder for my resilience.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, grey fitted suit, now knee-high on the vast stage floor.",
+    "camera": "High angle shot",
+    "transition": "Slow zoom",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "They love the suffering. They clap harder, mistaking my terrified collapse for profound performance art.",
+    "visual_prompt": "Vertical framing. Leo, 25, short dark curly hair, oversized grey suit, shrinking down to the size of a doll.",
+    "camera": "Extreme close-up",
+    "transition": "Hard cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Now I vanish completely inside my own oversized jacket while the stadium gives a standing ovation.",
+    "visual_prompt": "Vertical framing. An empty oversized grey suit lying abandoned on a glowing stage under heavy spotlights.",
+    "camera": "Static wide shot",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "The applause finally stops. When will you stop cheering for a ghost?",
+    "visual_prompt": "Vertical framing. An empty grey suit on a dark stage, dust motes floating in a single beam of light.",
+    "camera": "Locked down close-up",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every ovation made him smaller.",
+  "title": "The Applause Deficit",
+  "caption": "Arthur built an empire on inspiration, unaware that every standing ovation was slowly erasing him from the world. How much of yourself would you trade to be heard?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "darkfables",
+   "publicspeaking",
+   "existential",
+   "plottwist",
+   "creativewriting",
+   "drama",
+   "storytelling",
+   "thriller"
+  ]
+ }
+}
