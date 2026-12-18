@@ -1,0 +1,100 @@
+{
+ "story": {
+  "title": "The Memory Tenant",
+  "logline": "A woman rents out her happiest memories to pay rent, only to realize she can no longer remember why she loved.",
+  "theme": "The true cost of trading joy for survival",
+  "twist": "The person renting her memories is her older self, trying to save her from a future of total regret.",
+  "ending": "If I sell today, will I remember how to love tomorrow?",
+  "scenes": [
+   {
+    "narration": "My brain is worth more than my body, so I rent out my best memories just to pay rent.",
+    "visual_prompt": "A 25-year-old woman with messy dark hair and a worn denim jacket sits in a glowing neon-lit clinic, looking anxious.",
+    "camera": "Extreme close-up on her eye, pulling back fast",
+    "transition": "Hard cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "The broker pays top dollar for first kisses and childhood laughter, leaving behind a cold, blank space inside my head.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket watches a glowing blue disk extract from her temple.",
+    "camera": "Medium shot, tracking sideways",
+    "transition": "Smash cut",
+    "mood": "cold"
+   },
+   {
+    "narration": "At first, it was just bad days. Then I started forgetting the smell of my mother's kitchen on rainy afternoons.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket stands alone in a dim, sterile apartment, staring at her empty hands.",
+    "camera": "Close-up on her trembling hands",
+    "transition": "Dissolve",
+    "mood": "melancholic"
+   },
+   {
+    "narration": "Tonight, a VIP client booked my absolute core memory. The day I decided to finally live without fear.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket signs a glowing digital contract on a glass desk.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Quick zoom",
+    "mood": "urgent"
+   },
+   {
+    "narration": "The machine whirs to life, pulling the golden thread of courage straight out of my chest while I lie paralyzed.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket lies back in a chrome reclining chair with wires attached to her head.",
+    "camera": "High angle looking straight down",
+    "transition": "Whip pan",
+    "mood": "surreal"
+   },
+   {
+    "narration": "Before the screen goes completely dark, I catch a glimpse of the anonymous buyer watching from the private viewing booth.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket squints toward a dark glass observation window across the room.",
+    "camera": "POV shot looking through glass",
+    "transition": "Match cut",
+    "mood": "mysterious"
+   },
+   {
+    "narration": "It is an older woman with my exact face, crying tears of desperate relief as she absorbs my lost bravery.",
+    "visual_prompt": "An older woman with matching dark hair streaked with gray, wearing a similar denim jacket, touches the glass from the inside of the booth.",
+    "camera": "Close-up on the older woman's tear-stained face",
+    "transition": "Slow push-in",
+    "mood": "heartbreaking"
+   },
+   {
+    "narration": "She needed my courage today because her future self gave up on everything I am desperately trying to hold onto.",
+    "visual_prompt": "The older woman presses her hand against the glass, aligning it with the younger woman's hand on the opposite side.",
+    "camera": "Two-shot split by the glass reflection",
+    "transition": "Dissolve",
+    "mood": "revelatory"
+   },
+   {
+    "narration": "The extraction finishes, and I wake up completely empty, unable to remember why my own reflection looks so terribly familiar.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket stands blankly before a cracked mirror in the clinic lobby.",
+    "camera": "Medium shot facing the mirror",
+    "transition": "Fade to black",
+    "mood": "haunting"
+   },
+   {
+    "narration": "If I sell today, will I remember how to love tomorrow, or am I just starving my own future?",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair and a worn denim jacket walks alone into a dark, endless city street.",
+    "camera": "Wide shot pulling backwards as she shrinks away",
+    "transition": "Final fade",
+    "mood": "chilling"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Selling my joy just to survive.",
+  "title": "The Memory Tenant",
+  "caption": "She thought trading her happiest moments was a harmless way to pay the bills. Until she realized the stranger buying them was trying to warn her. What is a life worth if you can't remember how to love?",
+  "hashtags": [
+   "shortfilm",
+   "cinematic",
+   "scifi",
+   "dramatiktok",
+   "emotional",
+   "storytime",
+   "mindblown",
+   "existential",
+   "shortstory",
+   "twistending",
+   "creativewriting",
+   "cinema"
+  ]
+ }
+}

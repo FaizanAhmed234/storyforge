@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Palette Thief",
+  "logline": "An artist discovers that the colors she paints on canvas are literally draining from the world around her.",
+  "theme": "The hidden cost of creation.",
+  "twist": "The world isn't losing its color naturally; every brilliant hue she paints leaves a real object completely gray and lifeless.",
+  "ending": "She stares at her vibrant self-portrait, then looks down to watch her own hands slowly fade into ash.",
+  "scenes": [
+   {
+    "narration": "My paintings always looked too real, like breathing windows into another world. But then the trees outside my window turned completely gray.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, standing in her cluttered bright attic art studio.",
+    "camera": "Extreme close-up on her frantic eyes, tracking back to reveal a dead gray oak tree outside the window.",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I grabbed my titanium white brush and touched the canvas, watching the vibrant reds vanish from my favorite ceramic coffee mug on the desk.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, in her cluttered attic art studio holding a brush.",
+    "camera": "Medium shot panning down from her face to her desk where a red mug turns stark chalk white.",
+    "transition": "Smooth pan",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Panic seized my chest as I raced across the room, touching the stark white mug. It felt like cold, brittle ash.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, in her cluttered attic art studio.",
+    "camera": "Close-up on her trembling fingers brushing the colorless ceramic surface as tiny flakes drift off.",
+    "transition": "Quick zoom",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I tested my theory again, stroking deep Prussian blue onto the canvas while staring hard at my vintage blue velvet armchair.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, in her cluttered attic art studio.",
+    "camera": "Tracking shot moving from the canvas to the chair in the corner.",
+    "transition": "Fast pan",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Before my eyes, the rich velvet fabric shriveled and turned into a dull, lifeless slate of colorless dust.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, watching the armchair.",
+    "camera": "Medium shot focusing on the chair losing its blue pigment in real-time.",
+    "transition": "Jump cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "Every masterstroke required a victim. Every breathtaking masterpiece demanded the execution of reality itself. I was stealing the world's soul.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, looking horrified at her own hands.",
+    "camera": "Low angle looking up at her face, shadowed and guilt-ridden.",
+    "transition": "Slow push-in",
+    "mood": "Dismal"
+   },
+   {
+    "narration": "My fingers refused to stop. The artistic hunger inside me screamed louder than my conscience, demanding one final, glorious creation.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, gripping her paintbrush tightly.",
+    "camera": "Close-up on her knuckles turning white as she grips the brush handle.",
+    "transition": "Match cut",
+    "mood": "Frenzied"
+   },
+   {
+    "narration": "I swept strokes of rich crimson and vibrant gold across the empty canvas, pouring every last ounce of my remaining passion into it.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, painting wildly on a massive canvas.",
+    "camera": "Over-the-shoulder shot showing an explosion of color on the white canvas.",
+    "transition": "Rapid montage",
+    "mood": "Intense"
+   },
+   {
+    "narration": "The canvas glowed with blinding perfection, a masterpiece born from theft. But the silence in the room suddenly felt entirely different.",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, dropping her brush in the studio.",
+    "camera": "Wide shot of the studio where every single object is now entirely gray and devoid of life.",
+    "transition": "Slow pull-back",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "I looked down at my own hands, watching the warm skin tone dissolve into gray dust. Who painted me?",
+    "visual_prompt": "Maya, 20-year-old with messy dark curls wearing a paint-stained oversized yellow hoodie, staring at her fading gray hands.",
+    "camera": "Extreme close-up on her hands turning to dust, then fading to black.",
+    "transition": "Fade to black",
+    "mood": "Chilling"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every masterpiece has a terrifying hidden cost.",
+  "title": "The Palette Thief",
+  "caption": "She thought she was capturing the world's beauty on canvas. But every vivid stroke left a piece of reality completely drained, cold, and gray. Would you stop painting to save the world?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "darkfantasy",
+   "writing",
+   "art",
+   "twist",
+   "creative",
+   "fiction",
+   "storytelling",
+   "suspense"
+  ]
+ }
+}
