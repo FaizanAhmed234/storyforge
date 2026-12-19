@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Price of Air",
+  "logline": "A woman discovers her suffocating city charges people by the breath, until she finds out who is really paying.",
+  "theme": "Surviving in a world that commodifies basic existence.",
+  "twist": "She realizes the meters are not measuring her consumption, but her remaining lifespan.",
+  "ending": "Whose lungs are you renting right now?",
+  "scenes": [
+   {
+    "narration": "My lungs are currently sinking into massive debt because every single breath in this concrete hellscape costs real money.",
+    "visual_prompt": "Maya, 25, dark messy bob, wearing a worn gray hoodie, standing in a smog-choked futuristic alley.",
+    "camera": "Extreme close-up on her face, shaky cam.",
+    "transition": "Hard cut",
+    "mood": "Oppressive"
+   },
+   {
+    "narration": "The neon meter on my collar flashes red, ticking down relentlessly as toxic air fills my desperate chest.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, looking down at a glowing red meter on her collar.",
+    "camera": "Medium shot, tracking her gaze.",
+    "transition": "Quick zoom",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I only wanted one clean gulp of oxygen, but the machine spits out a harsh payment declined error.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, tapping frantically at a public air dispenser.",
+    "camera": "Over-the-shoulder shot.",
+    "transition": "Whip pan",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "A street guard steps from the shadows, his polished gas mask reflecting my tear-streaked and terrified face.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, facing a towering guard in a sleek chrome gas mask.",
+    "camera": "Low angle, imposing.",
+    "transition": "Match cut",
+    "mood": "Threatening"
+   },
+   {
+    "narration": "He doesn't fine me credits. Instead, he reaches out and plugs a thick data cable into my collar.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, as a masked guard attaches a glowing wire to her collar.",
+    "camera": "Close-up on the glowing cable.",
+    "transition": "Slow push in",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "A sharp jolt shoots through my spine, and my personal breath counter suddenly jumps back up to full.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, gasping as her meter turns a bright, safe blue.",
+    "camera": "Medium close-up, disoriented.",
+    "transition": "Fast cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "He taps his own mask and whispers that someone else just paid my entire oxygen bill today.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, staring blankly at the guard in confusion.",
+    "camera": "Two shot, eye level.",
+    "transition": "Smooth pan",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "I demand to know who, but he points straight up at the towering luxury skyscrapers above us.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, looking up toward towering glass skyscrapers piercing the smog.",
+    "camera": "Tilting up rapidly.",
+    "transition": "Tilt down",
+    "mood": "Dawning realization"
+   },
+   {
+    "narration": "They aren't buying clean air for themselves. They are actually farming my exhales to fuel their youth.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, noticing tubes running from the alley into the upper-class towers.",
+    "camera": "Wide establishing shot.",
+    "transition": "Zoom in",
+    "mood": "Horrifying"
+   },
+   {
+    "narration": "Every breath I take makes them live longer, while my own final expiration date slowly approaches.",
+    "visual_prompt": "Maya, 25, dark messy bob, gray hoodie, staring at her blue meter as it quietly begins to drain.",
+    "camera": "Extreme close-up on her terrified eyes.",
+    "dissolve": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every single breath comes with an invoice.",
+  "title": "The Price of Air",
+  "caption": "In a city where survival is metered by the lungful, she thought she was paying for oxygen. Then she read the fine print and realized it was charging her time.",
+  "hashtags": [
+   "shortstory",
+   "dystopian",
+   "scifi",
+   "fiction",
+   "mindblown",
+   "reading",
+   "creativewriting",
+   "suspense",
+   "shortfilm",
+   "storytelling"
+  ]
+ }
+}

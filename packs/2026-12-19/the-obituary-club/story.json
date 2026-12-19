@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Obituary Club",
+  "logline": "A woman reads her own obituary in the morning paper, only to realize the death date is set for precisely noon today.",
+  "theme": "Fate versus free will",
+  "twist": "She discovers she didn't write the obituary to predict her death, but to cause it.",
+  "ending": "If the pen wrote the end, who is holding the hand right now?",
+  "scenes": [
+   {
+    "narration": "My obituary was printed right above the crossword puzzle, and I am still holding the warm coffee cup.",
+    "visual_prompt": "Close up of 28-year-old Maya with messy brown hair and a oversized yellow sweater, sitting in a messy sunlit kitchen, staring in horror at a newspaper.",
+    "camera": "Extreme close up on the newspaper print, snapping to Maya's terrified face.",
+    "transition": "hard cut",
+    "mood": "shocking"
+   },
+   {
+    "narration": "It listed my exact birthmark, my mother's maiden name, and the time of my sudden demise as noon today.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, pointing trembling fingers at the newsprint in her sunlit kitchen.",
+    "camera": "Medium shot, eye-level, tracking her shaking hand.",
+    "transition": "quick zoom",
+    "mood": "panicked"
+   },
+   {
+    "narration": "I laughed it off at first, thinking it was a sick prank by a coworker who knew me too well.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, forcing a nervous laugh while standing in her sunlit kitchen.",
+    "camera": "Medium panning shot following her pacing.",
+    "transition": "smooth pan",
+    "mood": "denial"
+   },
+   {
+    "narration": "Then my phone rang with a condolence text from my boss, who never reads the early morning paper.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, staring at a glowing phone screen flashing a text message in the sunlit kitchen.",
+    "camera": "Insert shot of phone screen, then pull focus to her wide eyes.",
+    "transition": "rapid cut",
+    "mood": "dread"
+   },
+   {
+    "narration": "Panic took over my limbs, driving me out the front door and down the quiet suburban sidewalk.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, sprinting desperately down a quiet suburban street under bright morning sun.",
+    "camera": "Tracking shot moving backward in front of her running.",
+    "transition": "fast whip pan",
+    "mood": "frantic"
+   },
+   {
+    "narration": "Every clock I passed ticked louder, counting down the minutes like heavy stones dropping into a dark well.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, rushing past a traditional brick wall public clock showing 11:45.",
+    "camera": "Low angle tilt up capturing her running past the clock face.",
+    "transition": "jump cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "At eleven fifty-five, I tripped over my own racing feet and fell hard against the cold concrete steps.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, tumbling onto hard concrete steps outside an old municipal building.",
+    "camera": "High angle wide shot emphasizing her smallness against the stairs.",
+    "transition": "slow motion",
+    "mood": "painful"
+   },
+   {
+    "narration": "As I gasped for air, I saw the wet ink on my fingers matching the smudge on the printed page.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, lying on concrete, holding up her black-stained fingertips to the blinding sunlight.",
+    "camera": "Close up on stained fingertips, shallow depth of field.",
+    "transition": "match cut",
+    "mood": "realization"
+   },
+   {
+    "narration": "The church bells chimed twelve times, and I remembered I wrote every single word of it last night.",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, eyes going blank as a distant church steeple looms against the sky.",
+    "camera": "Slow push in on her face as expression shifts from fear to understanding.",
+    "transition": "fade to black",
+    "mood": "haunting"
+   },
+   {
+    "narration": "If the pen wrote the end, who is holding the hand right now?",
+    "visual_prompt": "Maya with messy brown hair in her oversized yellow sweater, sitting completely still in the dark, staring directly into the camera lens.",
+    "camera": "Locked off static medium shot, holding unbroken.",
+    "transition": "fade out",
+    "mood": "chilling"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Reading your own obituary at breakfast.",
+  "title": "The Obituary Club",
+  "caption": "Hours left to live, penned by your own hand. Is fate sealed, or is the ink still wet?\n\nWould you fight the countdown?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "thriller",
+   "fate",
+   "freewill",
+   "mystery",
+   "writing",
+   "suspense",
+   "darkfiction",
+   "plottwist"
+  ]
+ }
+}
