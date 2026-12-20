@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Lie Detector Heart",
+  "logline": "A man implanted with a biological truth detector discovers his own organs are hiding the biggest secret of all.",
+  "theme": "Self-deception",
+  "twist": "His body isn't detecting his lies; it is rewriting his memories to protect a crime he committed.",
+  "ending": "If your own chest won't tell you the truth, how do you know you are even alive?",
+  "scenes": [
+   {
+    "narration": "My heart literally stops beating every single time I tell a lie.",
+    "visual_prompt": "Close up of 25-year-old Leo with messy brown hair and a black hoodie, pressing his hand against his bare chest in a dimly lit concrete room.",
+    "camera": "Extreme close up, handheld, vertical framing",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Doctors installed this biological truth filter after the accident so I could never deceive anyone again.",
+    "visual_prompt": "Medium shot of Leo in the same black hoodie inside the concrete room, staring down at a glowing digital monitor on a steel desk.",
+    "camera": "Medium eye-level shot",
+    "transition": "Whip pan",
+    "mood": "Clinical"
+   },
+   {
+    "narration": "I tested it with simple things. My name is Leo. Beat steady. I love the rain. Beat steady.",
+    "visual_prompt": "Close up of Leo in the black hoodie, looking directly into the camera lens with beads of sweat on his forehead, breathing heavily.",
+    "camera": "Push in, vertical",
+    "transition": "Match cut",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "Then I asked the ultimate test question. Did I cause the car crash that killed my wife?",
+    "visual_prompt": "Medium close up of Leo in the black hoodie, his fingers trembling as he grips the edges of the cold steel desk.",
+    "camera": "Slow zoom in",
+    "transition": "Fade to black",
+    "mood": "Dread"
+   },
+   {
+    "narration": "My chest went completely silent. No pulse. Total stillness. The ultimate proof of my absolute innocence.",
+    "visual_prompt": "Close up of Leo in the black hoodie, eyes wide with relief as he presses his palm flat against his motionless chest.",
+    "camera": "Static shot",
+    "transition": "Quick flash",
+    "mood": "Relieved"
+   },
+   {
+    "narration": "Except the medical manual on the desk opened by itself to page four hundred and twelve.",
+    "visual_prompt": "Extreme close up of a heavy medical book on the steel desk, illuminated by blue light, showing bold warning text.",
+    "camera": "Downward angle",
+    "transition": "Hard cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "It explained the truth filter doesn't catch lies. It manufactures them to keep the host sane.",
+    "visual_prompt": "Medium shot of Leo in the black hoodie backing away from the desk in horror, hands gripping his head.",
+    "camera": "Pull back fast",
+    "transition": "Quick zoom",
+    "mood": "Horrified"
+   },
+   {
+    "narration": "My heart stopped not because I was innocent. It stopped because my brain refused the guilt.",
+    "visual_prompt": "Close up of Leo in the black hoodie sliding down the concrete wall, tears spilling from his eyes in the blue light.",
+    "camera": "Low angle tilt",
+    "transition": "Slow fade",
+    "mood": "Tragic"
+   },
+   {
+    "narration": "The crash wasn't an accident. I killed her on purpose, and my own body locked the memory away.",
+    "visual_prompt": "Flashback glimpse of headstones through a rain-streaked windshield, framed by 25-year-old Leo's silhouette in the black hoodie.",
+    "camera": "Jumpy archival style",
+    "transition": "Smash cut",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "If your own chest won't tell you the truth, how do you know you are even alive?",
+    "visual_prompt": "Extreme close up of Leo in the black hoodie staring blankly into the camera lens as a single red warning light blinks on his chest.",
+    "camera": "Locked off, terrifyingly steady",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Your heart never lies. Or does it?",
+  "title": "The Lie Detector Heart",
+  "caption": "He trusted the bio-monitor in his chest to keep him honest. But every pulse wasn't catching his lies\u2014it was burying the truth.\n\nHow well do you really know your own mind?",
+  "hashtags": [
+   "scifi",
+   "psychologicalthriller",
+   "shortstory",
+   "cinematic",
+   "darkmystery",
+   "twistofthefate",
+   "mindgames",
+   "artificialintelligence",
+   "storytelling",
+   "thrillerbooks"
+  ]
+ }
+}

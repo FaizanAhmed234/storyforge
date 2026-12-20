@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Ghost Clock",
+  "logline": "A clockmaker realizes his own death is ticking backward, forcing him to live his final day in reverse.",
+  "theme": "mortality and the illusion of time",
+  "twist": "The time running out isn't his life, but the memory of him inside the minds of others.",
+  "ending": "Whose clock will you stop when your time finally runs backward?",
+  "scenes": [
+   {
+    "narration": "My death happened three hours ago, yet here I am, sweeping the dust off my antique workshop floor.",
+    "visual_prompt": "Close up of Leo, a 30-year-old man with messy dark hair and a gray flannel shirt, sweeping a dusty clock shop.",
+    "camera": "Extreme close up tracking down to the broom, fast push in.",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "The grandfather clocks on the wall are ticking backward, their heavy brass pendulums swinging against the laws of physics.",
+    "visual_prompt": "Medium shot of Leo in the same gray flannel shirt and messy dark hair, staring at dozens of wall clocks moving backward inside the dusty shop.",
+    "camera": "Static medium shot",
+    "transition": "Match cut",
+    "mood": "Disoriented"
+   },
+   {
+    "narration": "A shattered porcelain cup leaps up from the wooden floorboards, reassembling itself piece by unbroken piece in my palm.",
+    "visual_prompt": "Insert shot of Leo's hands in the dusty clock shop catching flying ceramic shards that form a whole cup.",
+    "camera": "Macro shot, slow motion",
+    "transition": "Smooth whip pan",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "I step outside into the street, where people walk backward, laughing at jokes they haven't told yet.",
+    "visual_prompt": "Wide shot of Leo in his gray flannel shirt stepping out onto a sunlit city street, watching pedestrians walk backward.",
+    "camera": "Wide angle, tracking backwards",
+    "transition": "Fade through black",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "My daughter runs toward me, unspouting words of absolute fury before she turns and walks away as a stranger.",
+    "visual_prompt": "Medium shot of Leo in the city street as a young girl backs away from him, her face full of sudden anger.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Quick zoom",
+    "mood": "Heartbroken"
+   },
+   {
+    "narration": "The townspeople avoid my eyes, not because I am a ghost, but because I am a memory fading into reverse.",
+    "visual_prompt": "Close up of Leo, messy hair and gray shirt, looking at passing strangers who actively look away from him.",
+    "camera": "Push in on face",
+    "transition": "Dissolve",
+    "mood": "Melancholy"
+   },
+   {
+    "narration": "I rush back to my workshop, desperately trying to hold the ticking gears still with my bare, trembling hands.",
+    "visual_prompt": "Medium close up of Leo in the dusty shop grabbing a massive clock gear, his hands shaking intensely.",
+    "camera": "Handheld shaky cam",
+    "transition": "Fast cut",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "Every second I claw back gives me less of tomorrow, dragging me closer to the first breath I ever took.",
+    "visual_prompt": "Close up of Leo's eyes wide with realization inside the dim shop, reflecting backward spinning dials.",
+    "camera": "Extreme close up",
+    "transition": "Match cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The heavy brass gears finally lock, plunging the entire world into a heavy, suffocating, absolute and permanent silence.",
+    "visual_prompt": "Wide shot of Leo standing frozen in the dark clock shop as all the clocks simultaneously stop dead.",
+    "camera": "Locked-off wide shot",
+    "transition": "Slow fade",
+    "mood": "Cold"
+   },
+   {
+    "narration": "My eyes close on a blank page, wondering whose clock will stop when your time finally runs backward.",
+    "visual_prompt": "Extreme close up of Leo's eyes closing slowly in total darkness inside the silent workshop.",
+    "camera": "Slow pull back",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "What if your last day ran backward?",
+  "title": "The Ghost Clock",
+  "caption": "He thought the reverse ticking was buying him more time. But every second erased meant one more person forgetting he ever existed. When time flows backward, who holds onto your memory?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "timetravel",
+   "scifi",
+   "existential",
+   "mortality",
+   "storytelling",
+   "thoughtprovoking",
+   "writing",
+   "drama"
+  ]
+ }
+}

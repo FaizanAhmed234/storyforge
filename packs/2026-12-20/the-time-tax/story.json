@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Time Tax",
+  "logline": "A woman discovers her smartwatch is not tracking her fitness, but auctioning off her remaining lifespan to the highest bidder.",
+  "theme": "The commodification of human existence",
+  "twist": "The negative balance on her screen does not mean debt; it means someone else bought her tomorrow.",
+  "ending": "If your life is currently on sale, who just added you to their cart?",
+  "scenes": [
+   {
+    "narration": "My watch just said I have three hours left to live. And no, this is not a fitness app glitch.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy brown hair and a worn denim jacket, staring in sheer terror at a glowing red countdown on her black smartwatch, standing in a dimly lit subway station.",
+    "camera": "Extreme close-up on the wrist, quick push-in",
+    "transition": "Hard cut",
+    "mood": "Panic"
+   },
+   {
+    "narration": "I tried to take it off, but the steel band locked tight into my skin. A digital auction started.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket desperately pulling at the locked black smartwatch on her wrist in the dimly lit subway station.",
+    "camera": "Medium shaky shot, handheld",
+    "transition": "Smash cut",
+    "mood": "Desperation"
+   },
+   {
+    "narration": "Anonymous bids flickered across the glass. Someone just bought ten minutes of my youth for forty bucks.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket watching green dollar numbers tick up next to a shrinking timer on her wrist, subway lights flashing overhead.",
+    "camera": "Over-the-shoulder tracking shot",
+    "transition": "Fast zoom",
+    "mood": "Incredulity"
+   },
+   {
+    "narration": "A sudden hollow ache hollowed out my chest. I felt my twenty-fifth birthday instantly drain right out of me.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket stumbling backward against a tiled subway pillar, clutching her chest in pain.",
+    "camera": "Low angle, tilting up",
+    "transition": "Whip pan",
+    "mood": "Pain"
+   },
+   {
+    "narration": "People on the platform walked past me, staring down at their own glowing wrists. Everyone is trading time.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket looking around at commuter crowds in the dimly lit subway station, all frantically staring at glowing watches.",
+    "camera": "Wide panning shot",
+    "transition": "Dissolve",
+    "mood": "Alienation"
+   },
+   {
+    "narration": "I am the product. My future mornings, my unlived dreams, sold off to the highest bidder on some sick market.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket looking down at her reflection in a dirty subway window, seeing faint lines of age appear on her face.",
+    "camera": "Medium reflection shot",
+    "transition": "Hard cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "With only five minutes left on the clock, I tapped the screen and hit the emergency buyout button.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket frantically tapping the glowing interface of the black smartwatch in the dimly lit subway station.",
+    "camera": "Tight macro shot on fingers",
+    "transition": "Quick zoom",
+    "mood": "Urgency"
+   },
+   {
+    "narration": "My bank account was empty. I had nothing left to pay with. The timer hit zero, and the auction closed.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket staring in horror as a red ZERO flashes on her wrist, surrounded by the dimly lit subway station.",
+    "camera": "Push in on terrified eyes",
+    "transition": "Match cut",
+    "mood": "Defeat"
+   },
+   {
+    "narration": "My breathing stopped. But I did not die. Instead, my watch flashed a bold new message across the glass.",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket standing frozen and rigid in the dimly lit subway station, illuminated by a harsh white screen glow.",
+    "camera": "Static wide shot",
+    "transition": "Slow fade",
+    "mood": "Chilling stillness"
+   },
+   {
+    "narration": "Account transferred. You now belong to User Four Thousand. If your life is currently on sale, who just added you to their cart?",
+    "visual_prompt": "25-year-old Mia with messy brown hair and a worn denim jacket turning her head slowly to look directly into the camera lens in the dimly lit subway station.",
+    "camera": "Slow dolly forward into her eyes",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Your fitness tracker is selling your tomorrow.",
+  "title": "The Time Tax",
+  "caption": "She thought she was tracking her daily steps and heart rate. Instead, every notification was an auctioneer selling off her remaining years to the highest bidder. When the screen flashes negative, it isn't debt\u2014someone just bought your tomorrow.\n\nHow much is your life worth on the open market?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "scifi",
+   "dystopia",
+   "thriller",
+   "smartwatch",
+   "timetravel",
+   "blackmirror",
+   "darkfiction",
+   "future"
+  ]
+ }
+}
