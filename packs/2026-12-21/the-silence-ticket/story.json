@@ -1,0 +1,100 @@
+{
+ "story": {
+  "title": "The Silence Ticket",
+  "logline": "A teenager boards a train where passengers pay for their journey in spoken words, only to realize the final stop demands her name.",
+  "theme": "The hidden cost of what we choose to say and withhold.",
+  "twist": "The ticket collector isn't taking her words as payment; he's erasing her from everyone's memory back home.",
+  "ending": "If nobody remembers you ever existed, did you ever really board the train?",
+  "scenes": [
+   {
+    "narration": "My tongue felt heavy, like lead. I whispered my secret, and the ticket puncher smiled wide.",
+    "visual_prompt": "Close-up of Maya, an 18-year-old girl with dark curly hair and a green oversized hoodie, inside a dimly lit vintage train car.",
+    "camera": "Extreme close-up to medium push-in",
+    "transition": "Hard cut",
+    "mood": "Eerie and suspenseful"
+   },
+   {
+    "narration": "He handed me a cardboard stub. It didn't cost money. It cost the very first word I ever spoke.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, sitting alone on a velvet train seat, staring at a blank ticket stub.",
+    "camera": "Eye-level medium shot",
+    "transition": "Smooth match cut",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "Around me, passengers sat in absolute quiet. No phones, no chatter, just the rhythmic click of the tracks.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, looking at silent passengers whose mouths are faintly blurred.",
+    "camera": "Slow panning wide shot",
+    "transition": "Dissolve",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "An elderly woman across the aisle reached out. She mouthed a desperate warning, but no sound came out.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, watching an older woman panic across the narrow train aisle.",
+    "camera": "Over-the-shoulder medium shot",
+    "transition": "Quick snap cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I touched my throat. My voice was gone, traded away for a ride to nowhere. Or so I thought.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, touching her neck nervously with frosted train windows behind her.",
+    "camera": "Tight close-up",
+    "transition": "Slow fade",
+    "mood": "Dread"
+   },
+   {
+    "narration": "The train halted at a station covered in thick, creeping fog. The sign outside read: Oblivion.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, looking out the foggy train window at a desolate platform.",
+    "camera": "POV shot through glass",
+    "transition": "Quick cut",
+    "mood": "Cold and desolate"
+   },
+   {
+    "narration": "The ticket collector walked past my row again. His uniform badge glittered with stolen syllables.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, watching a shadowy conductor walk down the narrow aisle.",
+    "camera": "Low angle tracking shot",
+    "transition": "Pan right",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "He didn't want my secrets. He stopped at my seat and pointed at the name tag on my backpack.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, shrinking back as a gloved hand points to her embroidered backpack name.",
+    "camera": "Tight focus on hands and backpack",
+    "transition": "Fast zoom",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "My phone buzzed in my pocket. I pulled it out. Every single text message from my mother vanished.",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, staring at a blank smartphone screen with wide, panicked eyes.",
+    "camera": "Extreme close-up on phone screen",
+    "transition": "Match cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "If nobody remembers you ever existed, did you ever really board the train?",
+    "visual_prompt": "Maya, 18 years old, dark curly hair, green hoodie, fading slowly into the foggy reflection of the empty train window.",
+    "camera": "Slow pull-back wide shot",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every word you speak has a price.",
+  "title": "The Silence Ticket",
+  "caption": "She thought she was just paying for a train ride with her voice. But when the collector asked for her name, she realized the final stop meant disappearing from everyone she loved back home. What is your voice really worth?",
+  "hashtags": [
+   "darkfantasy",
+   "shortstory",
+   "cinematic",
+   "storytime",
+   "thriller",
+   "creativewriting",
+   "mystery",
+   "train",
+   "fiction",
+   "suspense",
+   "wordplay",
+   "fantasy"
+  ]
+ }
+}

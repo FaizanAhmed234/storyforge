@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Silence Tax",
+  "logline": "A woman discovers her government charges citizens by the decibel for every spoken word, forcing her to choose between bankruptcy and silence.",
+  "theme": "The commodification of human expression.",
+  "twist": "The massive daily bill isn't for speaking aloud, but for the unspoken thoughts the state reads from her brain.",
+  "ending": "If thoughts have a tariff, are we ever truly alone in our own heads?",
+  "scenes": [
+   {
+    "narration": "My government charges me five dollars every single time I say I love you.",
+    "visual_prompt": "Close-up of Clara, a 25-year-old woman with messy shoulder-length brown hair wearing a faded gray hoodie, standing in a sterile, dimly lit apartment staring at a glowing red digital bill.",
+    "camera": "Extreme close-up on her eyes, panning down to the glowing meter.",
+    "transition": "Hard cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "The Acoustic Meter on my wall blinks green, hungry for my next sentence, ready to drain my bank account.",
+    "visual_prompt": "Clara, with messy brown hair and a gray hoodie, inside her small, cluttered apartment, staring frantically at a glowing wall-mounted meter pulsing with green light.",
+    "camera": "Medium tracking shot following Clara as she backs away from the wall.",
+    "transition": "Match cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "A whisper costs a dime. A shout costs a fortune. Most people here live entirely mute lives.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, walking down a modern, silent concrete city street where masked pedestrians communicate only through awkward hand gestures.",
+    "camera": "Wide angle, static, capturing the eerie, silent crowd moving past her.",
+    "transition": "Smooth pan",
+    "mood": "Oppressive"
+   },
+   {
+    "narration": "I saved up for months just to call my dying mother and tell her goodbye before she passed.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, sitting alone in a drab hospital room holding an old phone, tears tracking silently down her pale cheeks.",
+    "camera": "Tight medium shot on Clara's face, focusing on her wet eyes and trembling lips.",
+    "transition": "Dissolve",
+    "mood": "Heartbroken"
+   },
+   {
+    "narration": "When I hung up, the meter didn't stop ticking. It started spinning wildly out of control.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, back in her apartment as the wall meter flashes a blinding crimson and emits a rapid, frantic clicking sound.",
+    "camera": "Rapid zoom-in on the numbers climbing impossibly high on the digital display.",
+    "transition": "Fast cut",
+    "mood": "Panic"
+   },
+   {
+    "narration": "I haven't spoken a single word in three days, yet my debt just doubled to ten thousand dollars.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, sitting frozen on her kitchen floor with her hands clamped tightly over her sealed lips in utter disbelief.",
+    "camera": "High angle looking down, emphasizing her trapped, small posture in the room.",
+    "transition": "Hard cut",
+    "mood": "Despair"
+   },
+   {
+    "narration": "I called the compliance office to report an error, terrified the system was finally breaking down.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, pressing a flashing red button on a sleek, ominous desktop terminal in her living room.",
+    "camera": "Over-the-shoulder shot framing the glowing terminal screen and her tense fingers.",
+    "transition": "Quick pan",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "The automated agent didn't care about my calls. It calmly explained the fine print I missed.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, staring blankly at the terminal screen as cold blue text reflects in her wide, terrified eyes.",
+    "camera": "Medium close-up focusing on the eerie blue light reflecting off her face.",
+    "transition": "Slow zoom",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "The billing isn't for spoken words at all. It charges for the thoughts I try to hide.",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, touching her temples as faint, glowing data lines pulse beneath her skin, syncing with the wall meter.",
+    "camera": "Extreme close-up on her trembling fingers pressing against her temples.",
+    "transition": "Jolting cut",
+    "mood": "Revealing"
+   },
+   {
+    "narration": "If my inner voice costs a fortune to keep, how long until I can no longer afford to think?",
+    "visual_prompt": "Clara, messy brown hair, gray hoodie, staring directly into the camera lens in total darkness, the red glow of the meter fading to absolute black.",
+    "camera": "Slow, creeping push-in until her face fills the frame in pitch blackness.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Words cost money. Thoughts cost more.",
+  "title": "The Silence Tax",
+  "caption": "In a world where every spoken word drains your bank account, silence becomes the ultimate luxury. But the meter doesn't stop when your lips close. How much of your mind are you willing to give away?",
+  "hashtags": [
+   "scifi",
+   "dystopia",
+   "shortstory",
+   "cinematic",
+   "mindcontrol",
+   "cyberpunk",
+   "thoughtprovoking",
+   "speculativefiction",
+   "surveillance",
+   "future"
+  ]
+ }
+}
