@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Compliance Scent",
+  "logline": "A man buys a perfume that forces everyone to agree with him, only to discover it traps him in his own worst echo chamber.",
+  "theme": "The terrifying cost of absolute agreement",
+  "twist": "The perfume didn't alter people's minds; it erased his ability to hear disagreement.",
+  "ending": "Are you truly speaking your mind, or just breathing in my ghost?",
+  "scenes": [
+   {
+    "narration": "My wife smiled and agreed that our burnt dinner was a culinary masterpiece worth framing on the wall.",
+    "visual_prompt": "Close-up of Leo, 30, short dark curly hair, wearing a worn gray hoodie, in a messy apartment kitchen, holding a burnt pan.",
+    "camera": "Tight macro shot, shallow depth of field",
+    "transition": "Hard cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "That terrifying compliance was bottled in this sleek glass vial labeled absolute harmony, my passport to total control.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, holding a glowing amber perfume bottle in the dim apartment kitchen.",
+    "camera": "Slow push-in on the bottle",
+    "transition": "Smooth match cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I sprayed the liquid mist across my collarbone, stepping out into the city ready to conquer every single doubt.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, spraying mist onto his neck in the small apartment hallway mirror.",
+    "camera": "Medium profile shot",
+    "transition": "Quick pan",
+    "mood": "Anticipatory"
+   },
+   {
+    "narration": "At the crowded coffee shop, my harshest critic boss bowed his head and praised my worst business pitch instantly.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, sitting in a bright modern cafe, watching a sweating boss nod furiously.",
+    "camera": "Over-the-shoulder medium shot",
+    "transition": "Fast whip cut",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "Complete power rushed through my veins as strangers on the sidewalk applauded my shoes, my jacket, my existence.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, walking down a busy city street where pedestrians clap and smile blankly at him.",
+    "camera": "Tracking wide angle, low angle",
+    "transition": "Continuous sweep",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Nobody dared to frown, nobody dared to question, turning the entire bustling metropolis into a chorus of obedient echoes.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, standing in the center of a silent city square of staring, smiling people.",
+    "camera": "360-degree rotation",
+    "transition": "Slow fade",
+    "mood": "Dystopian"
+   },
+   {
+    "narration": "Yet a heavy, suffocating silence crept beneath their endless praise, feeling less like victory and more like a tomb.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, looking panicked as smiling faces press in close around him.",
+    "camera": "Dolly back, claustrophobic framing",
+    "transition": "Jump cut",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "I grabbed a screaming toddler just to test the limits, waiting for a single tear, a single sign of human friction.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, crouching near a toddler who instantly stops crying and smiles lifelessly.",
+    "camera": "Close-up on Leo's anxious face",
+    "transition": "Rapid push-in",
+    "mood": "Horrifying"
+   },
+   {
+    "narration": "The terrifying truth shattered over me when I realized their lips moved in chaos, but my ears heard only yes.",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, clutching his bleeding ears in the silent city square.",
+    "camera": "Extreme close-up on eyes and hands",
+    "transition": "Fast blur",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Are you truly speaking your mind, or just breathing in my ghost?",
+    "visual_prompt": "Leo, 30, short dark curly hair, gray hoodie, staring blankly into the camera lens as the background fades to total black.",
+    "camera": "Static locked-off macro shot",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Everyone agreed with him. That was the trap.",
+  "title": "The Compliance Scent",
+  "caption": "He bought a fragrance that commanded total agreement from everyone in the room. But absolute harmony quickly turned into a terrifying cage of his own making.\n\nWhat if getting what you wanted cost you the truth forever?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "psychologicalthriller",
+   "echochamber",
+   "darkfiction",
+   "mindbend",
+   "storytelling",
+   "fiction",
+   "twistedendings"
+  ]
+ }
+}

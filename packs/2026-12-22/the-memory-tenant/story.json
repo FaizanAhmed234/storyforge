@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Memory Tenant",
+  "logline": "A woman discovers her landlord is charging her rent not in cash, but in her happiest childhood memories.",
+  "theme": "The true cost of nostalgia.",
+  "twist": "She realizes she doesn't actually own any of the happy memories she thought she was paying with.",
+  "ending": "If the past wasn't mine, whose life did I just pay to live?",
+  "scenes": [
+   {
+    "narration": "My landlord doesn't want my money. He wants my childhood summers, and he takes them tonight.",
+    "visual_prompt": "A 22-year-old woman with shoulder-length dark hair wearing an oversized grey hoodie stands in a dimly lit, narrow apartment hallway.",
+    "camera": "Vertical medium close-up, static, sharp focus on her anxious face.",
+    "transition": "Hard cut",
+    "mood": "Uneasy"
+   },
+   {
+    "narration": "Tenants in this building pay rent in feelings. Happy ones fetch the highest price on the market.",
+    "visual_prompt": "The same 22-year-old woman with shoulder-length dark hair wearing a grey hoodie looks at a glowing digital meter on her apartment door.",
+    "camera": "Vertical tracking shot following her hand.",
+    "transition": "Quick pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "I press my palm against the glass scanner. It hums, drinking the warmth of my seventh birthday.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie presses her glowing hand against a sleek black wall panel in the hallway.",
+    "camera": "Vertical close-up, low angle.",
+    "transition": "Whip pan",
+    "mood": "Cold"
+   },
+   {
+    "narration": "The laughter of kids on a swing set vanishes from my mind. The scanner turns a greedy green.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie flinches as her eyes go blank for a second, hallway lights flickering.",
+    "camera": "Vertical push-in on her face.",
+    "transition": "Dissolve",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "My account balance shows zero. But my head feels hollow, stripped of every golden afternoon I ever knew.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie clutches her temples inside her cramped, sparse apartment.",
+    "camera": "Vertical medium shot, shaky cam.",
+    "transition": "Hard cut",
+    "mood": "Melancholy"
+   },
+   {
+    "narration": "A digital receipt prints out instantly. I read the fine print at the bottom and my breath catches.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie picks up a glowing slip of paper from a slot on her desk.",
+    "camera": "Vertical close-up on the paper.",
+    "transition": "Quick zoom",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "Source of memory: unregistered. Original owner: unknown. It was never mine to give away.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie stares wide-eyed at the glowing text reflecting in her pupils.",
+    "camera": "Vertical extreme close-up on her eyes.",
+    "transition": "Slow fade",
+    "mood": "Dread"
+   },
+   {
+    "narration": "I never had a happy childhood. Someone else lived it, and I just bought the ticket.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie drops the glowing paper, trembling in the center of her dark room.",
+    "camera": "Vertical wide shot, pulling back.",
+    "transition": "Hard cut",
+    "mood": "Tragic"
+   },
+   {
+    "narration": "Footsteps echo outside my door. The landlord is coming back to collect next month's installment.",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie looks terror-stricken toward the front door as shadows stretch underneath.",
+    "camera": "Vertical tracking shot down to the floor.",
+    "transition": "Fast zoom",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "If the past wasn't mine, whose life did I just pay to live?",
+    "visual_prompt": "The same 22-year-old woman with dark hair in a grey hoodie stares directly into the camera as the apartment lights cut off completely.",
+    "camera": "Vertical close-up, holding still in pitch black.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Memories are the most expensive rent.",
+  "title": "The Memory Tenant",
+  "caption": "She thought she was trading childhood joys for a cheap apartment. But when the ledger opened, the terrifying truth emerged: none of those golden moments were ever hers to spend.\n\nWould you give up your past for a roof over your head?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "psychologicalthriller",
+   "nostalgia",
+   "mindbend",
+   "darkfantasy",
+   "storytelling",
+   "creativewriting",
+   "mystery",
+   "thriller",
+   "suspense"
+  ]
+ }
+}

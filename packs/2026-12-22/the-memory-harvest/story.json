@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Memory Harvest",
+  "logline": "A man sells his most painful memories to pay his rent, only to realize he is deleting the person he loves most.",
+  "theme": "The cost of forgetting.",
+  "twist": "The person he thinks he is forgetting never existed in his real life, he was buying the memories from someone else.",
+  "ending": "He is left with a life he never lived, mourning someone who never knew his name.",
+  "scenes": [
+   {
+    "narration": "My memories are worth more than my soul, so I\u2019m selling them to the highest bidder tonight.",
+    "visual_prompt": "Close-up of Leo, 25, dark messy hair, wearing a worn gray hoodie, standing in a sterile neon-lit clinic.",
+    "camera": "Extreme close-up",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The machine hums, a cold vibration against my temple, waiting for me to select a trauma to extract.",
+    "visual_prompt": "Leo, 25, dark messy hair, gray hoodie, sitting in a reclining medical chair, glowing wires attached to his head.",
+    "camera": "Medium shot",
+    "transition": "Dissolve",
+    "mood": "Clinical"
+   },
+   {
+    "narration": "I click on the image of Sarah, her laugh, the way she smelled like rain and old paper.",
+    "visual_prompt": "A holographic projection of a smiling woman, Sarah, appearing in front of Leo, 25, dark hair, gray hoodie.",
+    "camera": "Over the shoulder",
+    "transition": "Cut",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "It\u2019s not just a memory anymore; it\u2019s a transaction. Five thousand dollars for a decade of pure heartbreak.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, watching the hologram flicker and turn into lines of binary code.",
+    "camera": "Close-up",
+    "transition": "Fade to black",
+    "mood": "Cold"
+   },
+   {
+    "narration": "The extraction is painless, yet I feel a massive, hollow space opening up right inside my own chest.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, clutching his chest as his eyes lose focus in the sterile white room.",
+    "camera": "Medium shot",
+    "transition": "Cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I step out into the rain, feeling suddenly lighter, though I have no idea why I\u2019m crying anymore.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, walking out onto a dark city street, rain falling, looking confused.",
+    "camera": "Low angle tracking",
+    "transition": "Cut",
+    "mood": "Lonely"
+   },
+   {
+    "narration": "I reach for my phone to call her, but her name is missing from my contact list entirely.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, standing under a streetlamp, staring at an empty smartphone screen.",
+    "camera": "Close-up of screen",
+    "transition": "Dissolve",
+    "mood": "Dread"
+   },
+   {
+    "narration": "Then I check the clinic receipt, and the truth shatters my reality like a dropped piece of thin glass.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, holding a digital receipt that says 'Importing memory from User 402'.",
+    "camera": "Extreme close-up",
+    "transition": "Cut",
+    "mood": "Shock"
+   },
+   {
+    "narration": "These memories weren't mine to sell; I was just a storage drive for a stranger\u2019s stolen, perfect life.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, looking into a store window reflection, his face blending with a shadow.",
+    "camera": "Medium shot",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "I sold a ghost I never owned, and now my own life is worth less than nothing.",
+    "visual_prompt": "Leo, 25, dark hair, gray hoodie, walking into the dark, vanishing into the crowded city street.",
+    "camera": "Wide shot",
+    "transition": "Fade out",
+    "mood": "Final"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Selling his pain cost him her.",
+  "title": "The Memory Harvest",
+  "caption": "He traded his agony just to afford another month. But every memory he sold made the woman in his arms fade a little more\u2014until he discovered the terrifying truth about who he really was.",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "emotional",
+   "plottwist",
+   "writing",
+   "storytelling",
+   "mindblown",
+   "existential",
+   "darkfiction"
+  ]
+ }
+}
