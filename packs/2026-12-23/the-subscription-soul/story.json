@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Subscription Soul",
+  "logline": "A man discovers that his personality traits are being billed to his bank account every month.",
+  "theme": "The commodification of self",
+  "twist": "He realizes he hasn't been paying for his traits; he has been paying to rent them from the real person whose life he stole.",
+  "ending": "He isn't a person, he is a trial version that just expired.",
+  "scenes": [
+   {
+    "narration": "My personality costs exactly forty dollars a month, and today, my subscription finally ran out of time.",
+    "visual_prompt": "Close up of Elias, 25, messy dark hair, wearing a grey hoodie, staring at a digital bank app on his phone.",
+    "camera": "Extreme close-up",
+    "transition": "Cut",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "I click refresh, but the balance stays red. My wit, my charm, my ability to smile\u2014all vanishing.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, sitting in a dim, sparse apartment, looking at his reflection in a dark mirror.",
+    "camera": "Medium shot",
+    "transition": "Dissolve",
+    "mood": "Confused"
+   },
+   {
+    "narration": "I try to crack a joke to clear the air, but my mouth won't move. My voice is gone.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, face frozen in a neutral, lifeless expression, standing in his living room.",
+    "camera": "Close-up",
+    "transition": "Hard cut",
+    "mood": "Panic"
+   },
+   {
+    "narration": "The app sends a notification. 'Upgrade to Premium for Empathy and Ambition.' I can\u2019t even feel scared anymore.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, looking at the glowing screen of his phone, eyes completely blank and unblinking.",
+    "camera": "Point of view",
+    "transition": "Fade to black",
+    "mood": "Cold"
+   },
+   {
+    "narration": "I stumble to my desk to check the contract. The fine print is glowing with a strange, gold light.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, hands shaking as he opens a heavy, leather-bound folder on a cluttered wooden desk.",
+    "camera": "Over the shoulder",
+    "transition": "Zoom in",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "It says I am not the owner of this identity. I am merely a lessee. A temporary guest actor.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, tracing a finger over shifting, glowing digital text on a paper document.",
+    "camera": "Macro shot",
+    "transition": "Wipe",
+    "mood": "Dread"
+   },
+   {
+    "narration": "The real Elias is in a room somewhere else. He is the one getting my monthly service fee payments.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, staring at a grainy photograph inside the folder of a man who looks exactly like him.",
+    "camera": "Close-up",
+    "transition": "Match cut",
+    "mood": "Shock"
+   },
+   {
+    "narration": "He lives. He breathes. He thrives while I sit here, a hollow shell waiting for the next automated payment.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, clutching the document tightly, the room beginning to lose its color and detail around him.",
+    "camera": "Wide shot",
+    "transition": "Slow motion",
+    "mood": "Despair"
+   },
+   {
+    "narration": "My hands start to dissolve into static. The apartment walls flicker like a dying light bulb. I am shutting down.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, his edges blurring into digital noise, standing in the middle of a collapsing room.",
+    "camera": "Tracking shot",
+    "transition": "Fast cuts",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "There is no more 'me' left to save. My personality costs forty dollars, and I have nothing left to pay.",
+    "visual_prompt": "Elias, 25, dark hair, grey hoodie, vanishing completely into a bright white screen that reads: SUBSCRIPTION EXPIRED.",
+    "camera": "Static wide",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Your personality is just a monthly fee.",
+  "title": "The Subscription Soul",
+  "caption": "First came the charge for confidence, then the bill for wit. But when the subscription fails, he discovers whose life he is actually wearing.\n\nWho are you when the auto-pay finally declines?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "scifi",
+   "psychologicalthriller",
+   "darkhumor",
+   "identity",
+   "twist",
+   "storytelling",
+   "dystopian",
+   "fiction"
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Loyalty Score",
+  "logline": "A teenager discovers her community measures human worth through forced affection, and her own score is about to drop to zero.",
+  "theme": "Conditional love",
+  "twist": "The loving community she defends is actually a prison warden system harvesting compliance.",
+  "ending": "Can love ever be real when the score dictates every single heartbeat?",
+  "scenes": [
+   {
+    "narration": "My mother smiles, but the glowing green number above her head drops two digits. Why?",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, standing in a sleek futuristic kitchen with glowing green floating numbers.",
+    "camera": "Close up on Mia's anxious face, vertical 9:16",
+    "transition": "hard cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "In our city, your social rank depends entirely on how often you hug. Genuine warmth feeds the grid.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, in a sterile futuristic street filled with people hugging digital totems.",
+    "camera": "Medium shot tracking forward, vertical 9:16",
+    "transition": "smooth pan",
+    "mood": "cold"
+   },
+   {
+    "narration": "I always score in the top tier because I smile at everyone and never break the rules.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, looking proudly at a floating 98 percent loyalty metric.",
+    "camera": "Over the shoulder, vertical 9:16",
+    "transition": "quick cut",
+    "mood": "proud"
+   },
+   {
+    "narration": "Today, my best friend Leo whispered a dark secret that shattered my perfect world completely apart.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, leaning against a metallic locker while Leo looks terrified.",
+    "camera": "Tight two-shot, vertical 9:16",
+    "transition": "fast zoom",
+    "mood": "shocked"
+   },
+   {
+    "narration": "He said the embrace meters do not measure love at all. They measure pure submission instead.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, staring wide-eyed at Leo in a dim school hallway.",
+    "camera": "Close up on Mia's eyes, vertical 9:16",
+    "transition": "match cut",
+    "mood": "fearful"
+   },
+   {
+    "narration": "I laughed it off, stepping forward to hug him tight to push my failing score back up.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, wrapping arms around a reluctant Leo near a glowing sensor.",
+    "camera": "Low angle shot, vertical 9:16",
+    "transition": "slow pan",
+    "mood": "suspicious"
+   },
+   {
+    "narration": "Instead of green, the sensor flashed a violent red. My score plummeted to absolute zero instantly.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, illuminated by harsh crimson alarm light in the hallway.",
+    "camera": "Wide shot pulling back, vertical 9:16",
+    "transition": "flash cut",
+    "mood": "dramatic"
+   },
+   {
+    "narration": "Guards swarmed the hallway, not to protect us, but to haul Leo away for questioning.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, watching armored guards drag Leo through heavy steel doors.",
+    "camera": "Tracking shot, vertical 9:16",
+    "transition": "fast cut",
+    "mood": "chaotic"
+   },
+   {
+    "narration": "That is when I realized my mother's smile was never happiness. It was sheer survival fear.",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, standing alone in a dark corridor reflecting on her mother's face.",
+    "camera": "Extreme close up, vertical 9:16",
+    "transition": "slow dissolve",
+    "mood": "haunting"
+   },
+   {
+    "narration": "Can love ever be real when a digital score dictates every single heartbeat we make?",
+    "visual_prompt": "17-year-old Mia, messy brown hair, oversized grey hoodie, staring blankly at her own reflection fading into a black screen.",
+    "camera": "Static medium close-up, vertical 9:16",
+    "transition": "fade to black",
+    "mood": "sorrowful"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her hugs kept her alive. Until today.",
+  "title": "The Loyalty Score",
+  "caption": "In a world where affection is currency, a zero balance is a death sentence. But what happens when the warmth you've defended turns out to be ice?\n\nHow much of yourself would you fake to survive?",
+  "hashtags": [
+   "dystopian",
+   "scifi",
+   "shortstory",
+   "conditionalove",
+   "cinematic",
+   "thriller",
+   "darksci",
+   "storytime",
+   "plottwist",
+   "fiction"
+  ]
+ }
+}
