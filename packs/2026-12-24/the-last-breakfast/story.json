@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Last Breakfast",
+  "logline": "A man eats his morning meal while watching the world outside completely vanish into absolute white.",
+  "theme": "Perception versus reality",
+  "twist": "The world isn't disappearing; his consciousness is being deleted from a simulation.",
+  "ending": "Are you sure you are the one reading this sentence, or just the thought of someone who is?",
+  "scenes": [
+   {
+    "narration": "My coffee cup cracked right down the middle, spilling black liquid across the wooden table without making a single sound.",
+    "visual_prompt": "A 30-year-old man with messy brown hair and a gray t-shirt sits at a wooden kitchen table, staring down at a cracked ceramic mug in a bright apartment.",
+    "camera": "Extreme close-up on the cracking mug, tracking up to his startled face.",
+    "transition": "Hard cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "I reached for a napkin, but my hand passed straight through the paper like it was made of thin gray smoke.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt in the bright apartment, looking in horror as his hand phases through a paper napkin.",
+    "camera": "Medium shot, side angle, focusing on his transparent fingertips.",
+    "transition": "Smash cut",
+    "mood": "Panic"
+   },
+   {
+    "narration": "Outside my fifth-floor window, the bustling city street completely vanished into a solid, blinding wall of pure white light.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt looking out a large apartment window where the city view is replaced by glowing white void.",
+    "camera": "Wide shot from behind him, emphasizing the massive blinding window.",
+    "transition": "Match cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "There were no car horns, no distant sirens, and no footsteps in the hallway. The entire universe hit mute.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt standing alone in the silent, sunlit apartment kitchen.",
+    "camera": "Slow push-in on his anxious face, shallow depth of field.",
+    "transition": "Dissolve",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I walked to the kitchen door and tried to turn the brass knob, but it felt freezing cold and completely immovable.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt gripping a frosty metal door handle in the bright apartment.",
+    "camera": "Close-up on his sweating hand gripping the white-frosted doorknob.",
+    "transition": "Hard cut",
+    "mood": "Claustrophobic"
+   },
+   {
+    "narration": "A sharp digital beep echoed inside my own skull, followed by a blue loading bar flashing across my vision.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt closing his eyes tightly as a faint blue geometric light reflects on his skin.",
+    "camera": "Extreme close-up on his eyes, digital glitch overlay.",
+    "transition": "Glitch cut",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "My kitchen walls began to peel away in giant squares, revealing endless rows of humming server racks behind them.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt watching apartment walls shed like wallpaper to show massive glowing server towers.",
+    "camera": "Wide panning shot revealing the massive artificial server room.",
+    "transition": "Fast pan",
+    "mood": "Cold"
+   },
+   {
+    "narration": "The breakfast table, the coffee, and my own arms started dissolving into tiny floating pixels drifting upward into nothing.",
+    "visual_prompt": "The same 30-year-old man with messy brown hair and a gray t-shirt dissolving into tiny glowing blue pixels from the fingertips up.",
+    "camera": "Medium shot tilting up as his shoulders turn to digital dust.",
+    "transition": "Fade to white",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "A calm, robotic voice whispered in the dark: Memory deletion complete. Subject has finally stopped believing the illusion.",
+    "visual_prompt": "Pure black screen with faint vertical lines of code slowly fading out.",
+    "camera": "Static wide shot of absolute darkness.",
+    "transition": "Slow fade",
+    "mood": "Haunting"
+   },
+   {
+    "narration": "Are you sure you are the one reading this sentence, or just the thought of someone who is?",
+    "visual_prompt": "A single flashing white cursor blinking in the center of a pitch-black screen.",
+    "camera": "Static extreme close-up on the blinking cursor.",
+    "transition": "Cut to black",
+    "mood": "Mind-bending"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "His morning coffee was fading into nothing.",
+  "title": "The Last Breakfast",
+  "caption": "Every bite felt heavier as the morning light dissolved into an endless, blinding white. He thought the world was ending, but the reality was much colder.\n\nAre you sure you are reading this right now?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "simulation",
+   "mindblown",
+   "existential",
+   "cinematic",
+   "thriller",
+   "twistending",
+   "writing",
+   "originalfiction"
+  ]
+ }
+}

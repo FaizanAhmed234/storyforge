@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Echo Lease",
+  "logline": "A man who rents out his unlived happy memories discovers his renter never returned them.",
+  "theme": "The true cost of borrowing joy",
+  "twist": "The renter wasn't using the memories to feel happy, but to overwrite his own terminal diagnosis.",
+  "ending": "If I sold my joy to save a stranger, whose life am I living right now?",
+  "scenes": [
+   {
+    "narration": "I sold my happiest childhood memory yesterday for five hundred bucks cash. You do desperate things when rent is due.",
+    "visual_prompt": "Close up of 25-year-old Leo with messy brown hair and a worn blue hoodie in a dim pawnshop.",
+    "camera": "Static close up",
+    "transition": "Hard cut",
+    "mood": "Melancholic"
+   },
+   {
+    "narration": "The broker slid a glowing glass marble across the wooden counter, completely draining the golden warmth from my mind.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, staring at an empty glass marble on a dark counter.",
+    "camera": "Macro shot",
+    "transition": "Smooth pan",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Suddenly, I couldn't remember building that giant treehouse with my grandfather. The afternoon sun simply vanished into gray fog.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, looking confused in a shadowy, narrow hallway.",
+    "camera": "Slow zoom in",
+    "transition": "Whip pan",
+    "mood": "Empty"
+   },
+   {
+    "narration": "It felt efficient at first. No baggage, no nostalgia dragging me down. Just clean, empty space inside my own head.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, walking down a bleak city street under gray skies.",
+    "camera": "Tracking shot",
+    "transition": "Match cut",
+    "mood": "Numb"
+   },
+   {
+    "narration": "Then the broker called back tonight. He said the buyer refused to return the memory after his time expired.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, holding a buzzing phone in a dark, messy apartment.",
+    "camera": "Medium shot",
+    "transition": "Quick zoom",
+    "mood": "Tense"
+   },
+   {
+    "narration": "That shouldn't be possible. You only rent the feeling, you never keep the root. Unless the buyer needed it to survive.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, frowning at the glowing phone screen in the dark.",
+    "camera": "Over the shoulder",
+    "transition": "Hard cut",
+    "mood": "Suspicious"
+   },
+   {
+    "narration": "I tracked the buyer to a sterile hospital room downtown, clutching the glass marble like a fragile, stolen heart.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, standing in a sterile white hospital doorway.",
+    "camera": "Wide angle",
+    "transition": "Slow push in",
+    "mood": "Clinical"
+   },
+   {
+    "narration": "An old man lay in the bed, smiling softly while reliving the exact afternoon I spent building my grandfather's treehouse.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, watching a frail elderly patient smile peacefully in bed.",
+    "camera": "Dolly shot",
+    "transition": "Cross dissolve",
+    "mood": "Bittersweet"
+   },
+   {
+    "narration": "He opened his eyes and whispered my grandfather's name, thanking me for finally giving him a childhood he never had.",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, standing close to the old man's hospital bed.",
+    "camera": "Tight focus on faces",
+    "transition": "Slow fade",
+    "mood": "Revealing"
+   },
+   {
+    "narration": "If I sold my joy to save a stranger, whose life am I actually living right now in this room?",
+    "visual_prompt": "Leo, 25, messy brown hair, worn blue hoodie, looking at his own transparent hands in the hospital light.",
+    "camera": "Extreme close up",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "He rented his happiest memories for a price.",
+  "title": "The Echo Lease",
+  "caption": "I thought I was just sharing the warmth of my best years. But when he vanished with my golden days, I realized he wasn't looking for joy\u2014he was rewriting his final goodbye.\n\nWould you trade your past to save someone's end?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "emotional",
+   "scifi",
+   "memory",
+   "drama",
+   "storytime",
+   "narrative",
+   "plottwist",
+   "existential"
+  ]
+ }
+}

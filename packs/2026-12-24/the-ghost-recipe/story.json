@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Ghost Recipe",
+  "logline": "A young chef discovers her grandmother's famous restaurant dishes taste identical because every customer is eating the exact same fabricated memory.",
+  "theme": "Nostalgia as a manufactured product",
+  "twist": "The restaurant doesn't serve food; it programs simulated childhood memories into diners' brains.",
+  "ending": "Do you actually remember your mother, or did you just pay for the recipe?",
+  "scenes": [
+   {
+    "narration": "My grandmother's secret stew makes every customer cry, but nobody knows the terrifying reason why.",
+    "visual_prompt": "Maya, a 22-year-old chef with messy dark curls and a stained white apron, inside a glowing rustic restaurant kitchen.",
+    "camera": "Extreme close-up on steaming pot, rapid push-in",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Maya stirs the boiling pot of dark broth, watching the strange glowing silver flakes dissolve completely.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, staring intensely into a large copper pot inside the glowing rustic restaurant kitchen.",
+    "camera": "Medium shot, slight Dutch angle",
+    "transition": "Smooth match cut",
+    "mood": "Suspicious"
+   },
+   {
+    "narration": "They line up around the block every single night just to taste a single bowl of this warmth.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, peeking through the kitchen service window at a packed, dimly lit restaurant dining room.",
+    "camera": "Over-the-shoulder tracking shot",
+    "transition": "Quick pan",
+    "mood": "Restless"
+   },
+   {
+    "narration": "An elderly man takes his first bite at table four, and instantly his hands fly to his face.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, watching anxiously from the kitchen door as an old man weeps over a ceramic bowl.",
+    "camera": "Medium close-up, rack focus",
+    "transition": "Fast zoom",
+    "mood": "Emotional"
+   },
+   {
+    "narration": "He whispers the exact same words every single person says. Words about a kitchen he never had.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, gripping a wooden spoon tightly while listening intently with wide eyes.",
+    "camera": "Close-up on Maya's face",
+    "transition": "Hard cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "Curiosity finally breaks my fear. I sneak into the locked cellar beneath the heavy wooden floorboards.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, descending dark stone stairs into a basement holding a flickering flashlight.",
+    "camera": "Low angle, tracking backward",
+    "transition": "Fade through black",
+    "mood": "Sinister"
+   },
+   {
+    "narration": "There are no vegetables down here. No meat. Just rows of glowing glass jars labeled with human names.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, staring in horror at glowing blue jars on metal shelves in a dark basement.",
+    "camera": "Wide panning shot",
+    "transition": "Quick whip pan",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "I pick up a jar with my own name on it and realize the terrifying truth hits me hard.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, holding a glowing jar labeled with her own name, illuminated by blue light.",
+    "camera": "Extreme close-up on the jar label",
+    "transition": "Match cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "We aren't cooking food. We are spooning out manufactured childhood memories to starving strangers.",
+    "visual_prompt": "Maya, 22, dark curls, white apron, dropping the glowing jar in terror as it shatters on the concrete floor.",
+    "camera": "High-angle shot looking down",
+    "transition": "Jump cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Do you actually remember your mother, or did you just pay for the recipe?",
+    "visual_prompt": "Maya, 22, dark curls, white apron, staring directly into the camera lens with tear-filled, haunted eyes.",
+    "camera": "Direct-to-camera slow zoom in",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her secret ingredient wasn't food at all.",
+  "title": "The Ghost Recipe",
+  "caption": "For decades, people traveled miles just to taste my grandmother's nostalgic dishes. But tonight, I looked into the kitchen and realized nobody was eating. What are we really craving when we chase the past?",
+  "hashtags": [
+   "scifithriller",
+   "shortstory",
+   "cyberpunk",
+   "memory",
+   "writing",
+   "creativewriting",
+   "mindfuck",
+   "dystopia",
+   "cinematic",
+   "mystery"
+  ]
+ }
+}
