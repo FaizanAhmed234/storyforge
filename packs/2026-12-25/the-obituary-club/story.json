@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Obituary Club",
+  "logline": "A man attends an exclusive club where people pre-write their own glowing obituaries, only to realize the club dictates the exact hour they die.",
+  "theme": "The illusion of controlling one's legacy.",
+  "twist": "The club doesn't record deaths; it schedules them based on when the catering hall is booked.",
+  "ending": "Your eulogy is touching, sir. But your wake is scheduled for tomorrow at noon.",
+  "scenes": [
+   {
+    "narration": "I paid ten thousand dollars to write my own obituary before I die.",
+    "visual_prompt": "Close-up of Arthur, a 30-year-old man with messy brown hair and a sharp black suit, sitting in a dimly lit mahogany-paneled club room, looking intently at a fountain pen.",
+    "camera": "Extreme close-up pushing slowly into Arthur's intense eyes.",
+    "transition": "Hard cut",
+    "mood": "Eerie and mysterious"
+   },
+   {
+    "narration": "The club promises immortality through ink, letting you craft the perfect final chapter of your life.",
+    "visual_prompt": "Medium shot of Arthur, the same 30-year-old man with messy brown hair and a sharp black suit, sliding a leather-bound journal across a polished oak table to an elderly receptionist.",
+    "camera": "Tracking shot following the journal's movement.",
+    "transition": "Smooth match cut",
+    "mood": "Calculated and sleek"
+   },
+   {
+    "narration": "I wrote about dying peacefully in my sleep at age ninety, surrounded by grateful grandchildren.",
+    "visual_prompt": "Insert shot of Arthur's hand, wearing the same sharp suit cuff, writing neatly on thick parchment paper inside the dimly lit club room.",
+    "camera": "Top-down overhead macro shot.",
+    "transition": "Quick dissolve",
+    "mood": "Hopeful and deliberate"
+   },
+   {
+    "narration": "The receptionist read my words, smiled coldly, and stamped the page with a heavy red seal.",
+    "visual_prompt": "Close-up of the elderly receptionist pressing a crimson wax seal onto Arthur's paper, while Arthur, 30-year-old with messy brown hair, watches anxiously in the background.",
+    "camera": "Shallow depth of field focusing sharply on the stamp.",
+    "transition": "Fast whip pan",
+    "mood": "Ominous and tense"
+   },
+   {
+    "narration": "He didn't praise my storytelling. He checked a small ledger and whispered that my timeline was adjusted.",
+    "visual_prompt": "Medium shot of Arthur, 30-year-old with messy brown hair and a sharp black suit, leaning forward across the desk as the receptionist closes a thick black ledger.",
+    "camera": "Low angle looking up at the stern receptionist.",
+    "transition": "Quick zoom in",
+    "mood": "Unsettling and cold"
+   },
+   {
+    "narration": "Adjusted? I demanded, my chest tightening as the room suddenly felt entirely devoid of fresh oxygen.",
+    "visual_prompt": "Close-up of Arthur, 30-year-old with messy brown hair and a sharp black suit, gasping slightly, his hands gripping the edge of the polished mahogany desk.",
+    "camera": "Handheld jittery camera capturing Arthur's panic.",
+    "transition": "Jump cut",
+    "mood": "Panicky and claustrophobic"
+   },
+   {
+    "narration": "We don't predict the end, he replied calmly, sliding a printed catering invoice across the desk.",
+    "visual_prompt": "Insert shot of a white invoice resting on the dark wood, showing a floral arrangement and banquet hall reservation for the next day.",
+    "camera": "Rack focus from Arthur's blurred face to the crisp paper.",
+    "transition": "Slow push in",
+    "mood": "Chilling realization"
+   },
+   {
+    "narration": "My eyes scanned the date on the paper. It wasn't fifty years from now. It was tomorrow.",
+    "visual_prompt": "Extreme close-up of Arthur's terrified eyes widening as he reads the date printed on the catering invoice, still wearing his sharp black suit in the club room.",
+    "camera": "Rapid zoom into Arthur's pupil reflection.",
+    "transition": "Flash frame",
+    "mood": "Pure dread"
+   },
+   {
+    "narration": "I tried to stand, to tear the page apart, but my legs suddenly refused to obey.",
+    "visual_prompt": "Medium shot of Arthur, 30-year-old with messy brown hair and a sharp black suit, slumping heavily back into his leather chair as his arms go limp.",
+    "camera": "Dutch angle tilting downward.",
+    "transition": "Slow fade to black",
+    "mood": "Paralyzing horror"
+   },
+   {
+    "narration": "Your eulogy is touching, sir. But your wake is scheduled for tomorrow at noon.",
+    "visual_prompt": "Close-up of the receptionist looking down past the camera with a polite, professional smile, holding up Arthur's signed obituary.",
+    "camera": "Static locked-off shot holding dead center.",
+    "transition": "Fade out",
+    "mood": "Haunting and final"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Write your legacy. Pick your expiration date.",
+  "title": "The Obituary Club",
+  "caption": "He thought he was paying to write his own perfect eulogy. Then he saw the catering schedule.\n\nSome deadlines are more final than others. Would you want to know when your curtain falls?",
+  "hashtags": [
+   "darkacademia",
+   "shortstory",
+   "thriller",
+   "cinematic",
+   "storytelling",
+   "psychologicalthriller",
+   "twistofthefate",
+   "writingcommunity",
+   "suspense",
+   "fiction"
+  ]
+ }
+}

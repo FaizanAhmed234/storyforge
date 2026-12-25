@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Silence Timer",
+  "logline": "A woman discovers her smartwatch counts down not her steps, but the exact remaining moments she will be allowed to speak.",
+  "theme": "The hidden cost of unsaid words",
+  "twist": "The timer does not measure her life, but the total volume of words left in the world's shared reserve.",
+  "ending": "If every word steals tomorrow, how long can we afford to stay silent?",
+  "scenes": [
+   {
+    "narration": "My watch doesn't count steps today. It counts words, ticking backward every time my lips move to speak.",
+    "visual_prompt": "Close-up of a 22-year-old woman with messy dark hair and a worn denim jacket staring at a glowing digital watch on her wrist showing a countdown of spoken words, dimly lit bedroom, vertical 9:16",
+    "camera": "Extreme close-up to medium shot, handheld",
+    "transition": "Hard cut",
+    "mood": "Tense and mysterious"
+   },
+   {
+    "narration": "At first, I thought it was a glitch. Then I told my roommate goodbye, and the number dropped by fifty.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket in a messy apartment kitchen, watching the numbers drop rapidly, vertical 9:16",
+    "camera": "Medium eye-level shot",
+    "transition": "Quick pan",
+    "mood": "Anxious realization"
+   },
+   {
+    "narration": "Panic tightened my chest. I clamped my hand over my mouth, refusing to make a single sound all morning.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket sitting silently on a bus, hand pressed firmly over her mouth, looking terrified, vertical 9:16",
+    "camera": "Tight profile shot",
+    "transition": "Smash cut",
+    "mood": "Claustrophobic dread"
+   },
+   {
+    "narration": "The numbers froze. Silence was currency, and keeping it safely hoarded meant buying myself precious extra time.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket looking down at her stable watch display while sitting on the bus, vertical 9:16",
+    "camera": "Close-up tracking shot",
+    "transition": "Smooth slide",
+    "mood": "Relieved caution"
+   },
+   {
+    "narration": "I decided to test the cruel system. I whispered a simple hello to a stranger passing by.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket on a crowded city sidewalk, leaning in to whisper, vertical 9:16",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Fast zoom",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Ten words vanished in an instant. But the stranger's watch flashed green, ticking upward by the exact same amount.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket watching the stranger's wrist light up with stolen numbers on the sidewalk, vertical 9:16",
+    "camera": "Rack focus from her face to the stranger's wrist",
+    "transition": "Match cut",
+    "mood": "Shocking discovery"
+   },
+   {
+    "narration": "We aren't spending our own lives. We are trading speech from a single, depleting global reserve.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket looking around at a bustling city crowd, all staring down at their wrists, vertical 9:16",
+    "camera": "Wide angle pull back",
+    "transition": "Slow dissolve",
+    "mood": "Dystopian realization"
+   },
+   {
+    "narration": "Every complaint, every casual greeting, every whispered lie steals breath straight from someone else's mouth.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket standing frozen in the middle of the busy street, looking guilty, vertical 9:16",
+    "camera": "Low angle rotating shot",
+    "transition": "Hard cut",
+    "mood": "Heavy guilt"
+   },
+   {
+    "narration": "The entire world stayed completely mute, locked in a terrified staring contest of survival.",
+    "visual_prompt": "The same 22-year-old woman with messy dark hair and worn denim jacket standing silently among hundreds of mute people in the city center, vertical 9:16",
+    "camera": "Sweeping overhead drone shot",
+    "transition": "Slow fade",
+    "mood": "Eerie stillness"
+   },
+   {
+    "narration": "If every word steals tomorrow, how long can we afford to stay silent?",
+    "visual_prompt": "Close-up of the same 22-year-old woman with messy dark hair and worn denim jacket looking directly into the camera lens with tear-filled eyes, vertical 9:16",
+    "camera": "Static extreme close-up",
+    "transition": "Fade to black",
+    "mood": "Haunting question"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Your voice has an expiration date.",
+  "title": "The Silence Timer",
+  "caption": "Every word you spend brings the world closer to total silence. When you realize the timer isn't measuring your life, but humanity's shared voice, how much longer will you dare to speak?\n\nWhat would you say if your words suddenly ran out?",
+  "hashtags": [
+   "shorts",
+   "cinematic",
+   "scifi",
+   "dystopia",
+   "shortstory",
+   "mindblown",
+   "mystery",
+   "existential",
+   "storytelling",
+   "thriller",
+   "original"
+  ]
+ }
+}

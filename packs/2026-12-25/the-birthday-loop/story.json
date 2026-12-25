@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Birthday Loop",
+  "logline": "A woman relives her disastrous thirtieth birthday party over and over, until she realizes the cake is counting down to her execution.",
+  "theme": "Consequences of avoiding hard truths",
+  "twist": "The guests aren't celebrating her birthday; they are jury members watching the final playback of her fatal hit-and-run.",
+  "ending": "Are you sure you want to blow out the candles, or keep driving in the dark?",
+  "scenes": [
+   {
+    "narration": "I have blown out these exact thirty candles four hundred times, and my lungs are finally burning.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, standing in a cramped neon-lit apartment blowing candles on a cake.",
+    "camera": "Extreme close-up on Maya's face, shallow depth of field",
+    "transition": "Hard cut",
+    "mood": "Restless"
+   },
+   {
+    "narration": "Everyone clutched their wine glasses, singing the exact same off-key chorus while smiling like terrifying porcelain dolls.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, in the neon apartment looking at cheering friends.",
+    "camera": "Pan right following the candlelight",
+    "transition": "Match cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Then Leo hands me the silver knife, whispering that I need to cut deep to find the truth inside.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, holding a silver cake knife with Leo standing close.",
+    "camera": "Medium shot, tight framing",
+    "transition": "Smooth pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The blade hits something hard and metallic right beneath the sweet vanilla frosting, making a sickening scrape.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, cutting into a dark grey metallic object hidden in the cake.",
+    "camera": "Macro insert shot on the knife edge",
+    "transition": "Quick zoom",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "I pull out a blood-stained car key instead of a slice, and the cheerful room instantly falls dead silent.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, holding up a bloody car key in a silent room.",
+    "camera": "Push in on Maya's terrified eyes",
+    "transition": "Jump cut",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "The neon lights flicker and die, replaced by harsh police interrogation lamps glaring down from the ceiling.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, sitting alone at an aluminum table under a harsh overhead light.",
+    "camera": "Overhead wide shot",
+    "transition": "Flash dissolve",
+    "mood": "Desolate"
+   },
+   {
+    "narration": "Leo steps out of the shadows, no longer a party guest, but a detective holding my actual arrest warrant.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, looking up at a stern detective in a dark suit.",
+    "camera": "Low angle shot looking up at the detective",
+    "transition": "Hard cut",
+    "mood": "Confrontational"
+   },
+   {
+    "narration": "He plays the audio recording from the night of the crash, and my own voice screams for me to stop.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, covering her ears as a vintage tape recorder plays.",
+    "camera": "Close-up on Maya shaking",
+    "transition": "Slow push in",
+    "mood": "Guilty"
+   },
+   {
+    "narration": "This room isn't a birthday party, it's the looping simulation my mind built to hide from what I did.",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, staring at her hands as the interrogation room walls dissolve into static.",
+    "camera": "Whip pan revealing digital glitches",
+    "transition": "Glitch dissolve",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "Are you sure you want to blow out the candles, or keep driving in the dark?",
+    "visual_prompt": "Maya, 30, short dark bob hair, wearing a bright yellow silk dress, staring directly into the camera lens with tears frozen on her cheeks.",
+    "camera": "Static extreme close-up",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Same cake. Same party. Death sentence.",
+  "title": "The Birthday Loop",
+  "caption": "Thirty candles burning down to the final verdict. She thought she was reliving her worst day, but the guests aren't celebrating\u2014they're watching her execution.\n\nWhat truth are you running from?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "thriller",
+   "timeloop",
+   "darkfiction",
+   "mystery",
+   "plottwist",
+   "psychological",
+   "suspense",
+   "storytelling"
+  ]
+ }
+}
