@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Third Shadow",
+  "logline": "A woman notices a second shadow following her everywhere, only to realize it is trying to warn her about the first one.",
+  "theme": "Perception and hidden danger",
+  "twist": "The normal shadow is actually the threat, and the impossible second shadow is her only protector.",
+  "ending": "Which one of them are you really running away from right now?",
+  "scenes": [
+   {
+    "narration": "Look closely at your own feet right now. What if your shadow isn't copying you anymore?",
+    "visual_prompt": "Maya, a 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, standing on a dimly lit concrete sidewalk.",
+    "camera": "Extreme close-up on feet and pavement",
+    "transition": "Hard cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Maya, 25, in her gray hoodie, stared down at the pavement beneath the harsh streetlamps. There were two distinct shadows.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, looking down in shock at two shadows cast on the pavement.",
+    "camera": "Medium tracking shot",
+    "transition": "Smooth pan",
+    "mood": "Tense"
+   },
+   {
+    "narration": "One shadow mirrored every single move she made. But the second one moved completely on its own accord.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, watching one shadow lag behind her movements.",
+    "camera": "Over-the-shoulder angle",
+    "transition": "Quick zoom",
+    "mood": "Spooky"
+   },
+   {
+    "narration": "Panic tightened her chest like a vise. She ran faster down the empty alley, desperate to escape.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, sprinting frantically down a narrow urban alleyway.",
+    "camera": "Low angle running shot",
+    "transition": "Fast whip pan",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "She stopped beneath a blinking neon sign, gasping for air. Both shadows stretched out before her now.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, breathing heavily under red neon light in the alley.",
+    "camera": "Medium frontal shot",
+    "transition": "Match cut",
+    "mood": "Anxious"
+   },
+   {
+    "narration": "Suddenly, the second shadow reached out a hand and violently shoved her out of the way.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, stumbling sideways as if pushed by an invisible force.",
+    "camera": "Wide dynamic angle",
+    "transition": "Fast push-in",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "A heavy brick plummeted from the brick wall above, smashing hard into the exact spot she stood.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, staring wide-eyed at a shattered brick on the ground.",
+    "camera": "High angle looking down",
+    "transition": "Quick cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "Maya gasped, finally understanding the truth. The impossible shadow hadn't been hunting her down at all.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, looking down at her shadows with sudden realization.",
+    "camera": "Close-up on face",
+    "transition": "Slow zoom",
+    "mood": "Realization"
+   },
+   {
+    "narration": "Her primary shadow rose up from the concrete behind her, shifting into a sharp, jagged silhouette.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, watching her main shadow distort into a monstrous shape.",
+    "camera": "Wide shot from behind",
+    "transition": "Creeping push",
+    "mood": "Dread"
+   },
+   {
+    "narration": "Which one of them are you really running away from right now? Think about it carefully.",
+    "visual_prompt": "Maya, 25-year-old woman with shoulder-length dark hair wearing a gray hoodie, staring directly into the camera lens with fear.",
+    "camera": "Extreme close-up",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Your shadow isn't yours anymore.",
+  "title": "The Third Shadow",
+  "caption": "She thought the extra silhouette was haunting her. She was wrong. The monster was the one casting the first shadow.\n\nWho do you trust when the light lies?",
+  "hashtags": [
+   "thriller",
+   "shortstory",
+   "cinematic",
+   "horrorstories",
+   "mindbend",
+   "suspense",
+   "darkfiction",
+   "twistending",
+   "creepy",
+   "psychologicalthriller"
+  ]
+ }
+}

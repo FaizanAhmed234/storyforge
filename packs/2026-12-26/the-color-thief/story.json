@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Color Thief",
+  "logline": "A woman who steals the world's colors to cure her blindness discovers that every stolen hue erases a living person.",
+  "theme": "The hidden cost of personal healing.",
+  "twist": "The people fading into gray are not dying; they are the previous owners of the stolen sight.",
+  "ending": "If beauty requires someone else's darkness, how many worlds will you blind?",
+  "scenes": [
+   {
+    "narration": "My eyes were dead stone until I stole the blue from that weeping child's favorite summer sky.",
+    "visual_prompt": "A 25-year-old woman with messy dark hair wearing a gray trench coat in a drab alley, holding a glowing glass vial of bright blue light.",
+    "camera": "Close-up on her face, sudden snap zoom to the glowing vial",
+    "transition": "Hard cut",
+    "mood": "Desperate and eerie"
+   },
+   {
+    "narration": "Vision is a thief's game. You pluck a red from a rose, a green from a leaf, and you see.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat, holding a glowing red light near a faded garden.",
+    "camera": "Medium tracking shot following her hand",
+    "transition": "Smooth match cut",
+    "mood": "Calculated and cold"
+   },
+   {
+    "narration": "For twenty years I lived in velvet blackness. Now my apartment explodes with stolen sunsets and borrowed gold.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat standing in a vibrant room filled with captured glowing colors.",
+    "camera": "Wide panning shot revealing the colorful room",
+    "transition": "Slow dissolve",
+    "mood": "Awe-inspiring yet guilty"
+   },
+   {
+    "narration": "But every time I capture a shade, a stranger in the city streets bleeds out their color completely.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat watching a pedestrian turn entirely into grayscale.",
+    "camera": "Over-the-shoulder shot looking down at the street",
+    "transition": "Fast whip pan",
+    "mood": "Disturbing and alarming"
+   },
+   {
+    "narration": "I told myself they just had bad luck. I told myself my sight was worth more than their dull lives.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat touching her vibrant green eyes in a cracked mirror.",
+    "camera": "Tight close-up on her piercing green eyes",
+    "transition": "Jump cut",
+    "mood": "Defensive and conflicted"
+   },
+   {
+    "narration": "Today I aimed my glass jar at the brightest thing left: the golden wedding ring of an old blind man.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat holding her extraction jar near an elderly blind man.",
+    "camera": "Low angle shot framing both figures",
+    "transition": "Match cut on action",
+    "mood": "Tense and suspenseful"
+   },
+   {
+    "narration": "As the gold poured into my vial, the old man blinked. And then, he smiled right at me.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat looking shocked as the blind man opens perfectly clear eyes.",
+    "camera": "Rapid push-in on her terrified expression",
+    "transition": "Hard cut",
+    "mood": "Shocking realization"
+   },
+   {
+    "narration": "He didn't lose his sight. He gave it back. Every color I stole belonged to him before I was born.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat watching her own hands rapidly lose their vibrant skin tone.",
+    "camera": "Close-up on her hands turning pale gray",
+    "transition": "Slow fade",
+    "mood": "Tragic and inevitable"
+   },
+   {
+    "narration": "My world shatters back into ash and hollow shadows. The sight was never mine to keep.",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat standing in total darkness as her colorful room fades away.",
+    "camera": "Wide static shot as darkness consumes the frame",
+    "transition": "Fade to black",
+    "mood": "Devastating and lonely"
+   },
+   {
+    "narration": "If beauty requires someone else's darkness, how many worlds would you blind to see just once?",
+    "visual_prompt": "The same 25-year-old woman with messy dark hair in a gray trench coat staring blindly into the camera lens.",
+    "camera": "Extreme close-up on her blind, milky eyes",
+    "transition": "Final fade",
+    "mood": "Haunting and philosophical"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her sight cost their entire world.",
+  "title": "The Color Thief",
+  "caption": "She finally saw the sunset, but the streets turned to ash. Every stolen hue erased a soul, only to reveal they were the ones who lent her their eyes all along.\n\nWould you trade the world's color to see again?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "plotwist",
+   "darkfantasy",
+   "scifi",
+   "storytelling",
+   "microfiction",
+   "emotional",
+   "creativewriting",
+   "mystery"
+  ]
+ }
+}
