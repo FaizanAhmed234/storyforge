@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Obituary Club",
+  "logline": "A man discovers an underground club where wealthy people pay to read their own fake obituaries, only to find the death dates are dangerously real.",
+  "theme": "The cost of buying your own legacy.",
+  "twist": "The person reading the final obituary realizes he is not a patron, but the club's next featured entry.",
+  "ending": "Why buy a lie when the truth is already printed?",
+  "scenes": [
+   {
+    "narration": "I bought my own death notice for five grand today.",
+    "visual_prompt": "Leo, 30, wearing a sharp black suit and messy dark hair, inside a dimly lit wood-paneled office.",
+    "camera": "Extreme close-up on Leo's face, shaking as he holds a crisp piece of paper.",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The underground club sells obituaries to the living. Rich folks want to know how the world will mourn them.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, standing in a secret velvet-lined lounge filled with elite patrons.",
+    "camera": "Medium tracking shot following Leo as he looks around the room.",
+    "transition": "Smooth pan",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "My writer was a genius. She made me sound brave. A hero who died saving orphans in a fire.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, smiling faintly while reading the paper under a brass desk lamp.",
+    "camera": "Close-up on the glowing text of the obituary.",
+    "transition": "Quick zoom",
+    "mood": "Nostalgic"
+   },
+   {
+    "narration": "I paid extra for the date. Next Tuesday, it said. Just to feel something real for once.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, sliding a black credit card across a mahogany table to a shadowy broker.",
+    "camera": "Over-the-shoulder shot focusing on the transaction.",
+    "transition": "Cut to",
+    "mood": "Ominous"
+   },
+   {
+    "narration": "Then I noticed a terrifying pattern on the club's wall of fame. Every single client died on their scheduled day.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, staring at a wall of framed obituaries with black ribbons tied to them.",
+    "camera": "Slow push-in on Leo's widening eyes.",
+    "transition": "Whip pan",
+    "mood": "Dread"
+   },
+   {
+    "narration": "Panic grabbed my chest. I tried to tear the paper, but the ink wouldn't smudge. It was baked into the fiber.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, frantically clawing at the paper in a panic under flickering lights.",
+    "camera": "Handheld chaotic close-up on his shaking hands.",
+    "transition": "Fast cut",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "I ran for the exit door, but the heavy oak panels clicked shut and locked from the outside.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, slamming his fists against a massive locked wooden door.",
+    "camera": "Wide shot emphasizing Leo's isolation in the grand room.",
+    "transition": "Match cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "The broker stepped out from the shadows, smiling softly with a fresh stack of papers in his hand.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, turning around slowly as a calm broker approaches him holding a new document.",
+    "camera": "Low angle shot looking up at the approaching broker.",
+    "transition": "Slow push-in",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "You didn't buy a fantasy, he whispered. You signed a contract. And your fire starts in five minutes.",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, standing frozen as smoke begins to curl under the heavy door.",
+    "camera": "Close-up on Leo's terrified face reflecting orange light.",
+    "transition": "Fade to black",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "Why buy a lie when the truth is already printed?",
+    "visual_prompt": "Leo, 30, in a sharp black suit and messy dark hair, completely obscured by rising smoke as the obituary burns.",
+    "camera": "Static wide shot of the empty room with the burning paper.",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "He bought his obituary. Then the date came.",
+  "title": "The Obituary Club",
+  "caption": "Wealthy elites pay millions to read their own perfect eulogies in secret. But tonight, the man at the head of the table realizes he isn't a paying guest... he's the main event.\n\nWould you want to know the exact day you die?",
+  "hashtags": [
+   "darkacademia",
+   "thriller",
+   "shortstory",
+   "suspense",
+   "psychologicalthriller",
+   "cinematic",
+   "mysterious",
+   "storytelling",
+   "plottwist",
+   "creepy"
+  ]
+ }
+}

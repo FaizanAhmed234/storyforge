@@ -1,0 +1,99 @@
+{
+ "story": {
+  "title": "The Honest Mirror",
+  "logline": "A woman discovers her mirror doesn't reflect her face, but the exact thoughts she is trying to hide from the world.",
+  "theme": "Emotional honesty and inner truth",
+  "twist": "The mirror is not showing her own mind, but the thoughts of the person standing directly behind her.",
+  "ending": "If my reflection has always been your secret, then whose face am I looking at right now?",
+  "scenes": [
+   {
+    "narration": "My reflection just lied to me. I blinked, and the glass showed me smiling while I was crying.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy brown hair and a dark green hoodie, staring at a bathroom mirror in a small lit apartment, looking shocked.",
+    "camera": "Extreme close-up pushing back",
+    "transition": "hard cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "I leaned closer, whispering my deepest fear. The glass didn't show my lips move. It showed the word 'coward'.",
+    "visual_prompt": "Medium shot of 25-year-old Mia with messy brown hair and a dark green hoodie, staring closely at the bathroom mirror, hands pressed to the glass.",
+    "camera": "Tracking shot orbiting Mia",
+    "transition": "match cut",
+    "mood": "uneasy"
+   },
+   {
+    "narration": "Panic tightened my chest. I thought about quitting my job. The mirror instantly fogged up with a glowing red dollar sign.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy brown hair and a dark green hoodie, eyes wide with fear in front of the steamy bathroom mirror.",
+    "camera": "Handheld push in",
+    "transition": "quick dissolve",
+    "transition_fix": "quick dissolve",
+    "mood": "panicked"
+   },
+   {
+    "narration": "This glass isn't showing my face. It's reading my mind. Every hidden choice, every secret ambition, laid bare.",
+    "visual_prompt": "Medium wide shot of 25-year-old Mia with messy brown hair and a dark green hoodie, backing away from the bathroom mirror in terror.",
+    "camera": "Low angle tilt up",
+    "transition": "hard cut",
+    "mood": "surreal"
+   },
+   {
+    "narration": "I tested it. I thought of someone I love, and a blooming red rose appeared right across my cheeks.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy brown hair and a dark green hoodie, taking a deep breath and softening her expression in front of the mirror.",
+    "camera": "Static eye-level shot",
+    "transition": "smooth pan",
+    "mood": "curious"
+   },
+   {
+    "narration": "Then, a cold draft hit my neck. I thought of betrayal, and the glass shattered into a web of jagged black cracks.",
+    "visual_prompt": "Medium shot of 25-year-old Mia with messy brown hair and a dark green hoodie, flinching as a sudden draft ripples her hair in the bathroom.",
+    "camera": "Jumpy handheld zoom",
+    "transition": "fast cut",
+    "mood": "frightened"
+   },
+   {
+    "narration": "I turned around to run, but the hallway was empty. No one was there. Or so I foolishly believed.",
+    "visual_prompt": "Medium wide shot of 25-year-old Mia with messy brown hair and a dark green hoodie, spinning around to look down a dark apartment hallway.",
+    "camera": "Whip pan to the hallway",
+    "transition": "swish pan",
+    "mood": "dread"
+   },
+   {
+    "narration": "I looked back at the broken mirror. The cracks weren't random. They spelled out a name that wasn't mine.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy brown hair and a dark green hoodie, staring back at the cracked mirror reflecting strange text.",
+    "camera": "Push in on the glass",
+    "transition": "hard cut",
+    "mood": "chilling"
+   },
+   {
+    "narration": "It was my roommate's name. And the thoughts scrolling past weren't mine either. They were all about hating me.",
+    "visual_prompt": "Close-up of 25-year-old Mia with messy brown hair and a dark green hoodie, gasping as she reads the reflection of someone standing right behind her.",
+    "camera": "Slow zoom on her wide eyes",
+    "transition": "slow fade",
+    "mood": "shocking"
+   },
+   {
+    "narration": "If my reflection has always been your secret, then whose face am I looking at right now?",
+    "visual_prompt": "Extreme close-up of 25-year-old Mia with messy brown hair and a dark green hoodie, staring straight into the camera lens as the mirror darkens.",
+    "camera": "Static locked-off shot",
+    "transition": "fade to black",
+    "mood": "haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "It wasn't her reflection looking back.",
+  "title": "The Honest Mirror",
+  "caption": "She thought the glass was revealing her deepest, darkest secrets. But as the shadows shifted, she realized the terrifying truth of who was actually in the room with her.\n\nWould you dare to see what others are truly thinking?",
+  "hashtags": [
+   "cinematic",
+   "shortstory",
+   "psychologicalthriller",
+   "plottwist",
+   "mystery",
+   "storytime",
+   "suspense",
+   "creativewriting",
+   "darkfiction",
+   "thrillerstories"
+  ]
+ }
+}
