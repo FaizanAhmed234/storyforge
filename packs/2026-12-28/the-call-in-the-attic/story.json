@@ -1,0 +1,100 @@
+{
+ "story": {
+  "title": "The Call in the Attic",
+  "logline": "A grieving teenager follows a impossible phone call from her late mother into their dusty attic, only to unearth a horrifying truth about her own existence.",
+  "theme": "The haunting weight of unresolved grief",
+  "twist": "The main character died as an infant years ago, and she is merely a ghost created by her mother's eternal sorrow.",
+  "ending": "The phone rings again, trapping her forever in the realization of her phantom existence.",
+  "scenes": [
+   {
+    "narration": "My dead mother just called my phone. Her voice was frantic, screaming for me to search the old family attic.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, stands in a hallway looking in terror at her glowing smartphone screen inside a dimly lit, dusty house.",
+    "camera": "Slow close-up zoom on her shocked expression",
+    "transition": "Quick cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "I forced my legs up the creaky stairs into the freezing, dusty attic, my flashlight trembling against the dark.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, slowly climbs wooden stairs into a dimly lit, dusty attic with exposed roof beams and cobwebs, holding a bright flashlight.",
+    "camera": "Low angle tracking shot following her feet",
+    "transition": "Dissolve",
+    "mood": "Tense"
+   },
+   {
+    "narration": "In the center sat an antique brass landline phone, its wire severed completely, resting inside a circle of undisturbed dust.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, shines her flashlight on an antique brass phone with a severed wire on a wooden crate in a dimly lit, dusty attic with exposed roof beams.",
+    "camera": "Medium pan across the room to the table",
+    "transition": "Cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I took a step backward, but the severed phone suddenly chimed, ringing relentlessly despite having no wire attached to it.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, recoils in horror as the brass phone on the crate vibrates and rings in the dimly lit, dusty attic with exposed roof beams.",
+    "camera": "Whip pan to the ringing phone",
+    "transition": "Fast cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "With shaking hands, I lifted the icy receiver and heard her desperate whisper: 'Whatever you do, don't lift the center floorboard.'",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, holds the antique brass phone receiver to her ear with trembling hands in the dimly lit, dusty attic with exposed roof beams.",
+    "camera": "Tight close-up on her face and receiver",
+    "transition": "Fade to dark",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "Panic overwhelmed my common sense. I dropped the receiver, pried open the loose plank, and found an old polaroid photo.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, kneels on the wooden floor pulling up a floorboard to reveal a faded photo in the dimly lit, dusty attic with exposed roof beams.",
+    "camera": "High angle top-down view",
+    "transition": "Cut",
+    "mood": "Urgent"
+   },
+   {
+    "narration": "The photograph showed a teenager holding an infant in this very room, surrounded by identical shadow patterns on the wall.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, holds a yellowed polaroid photo showing a teenager cradling a baby inside the dimly lit, dusty attic with exposed roof beams.",
+    "camera": "Macro detail shot on the photograph",
+    "transition": "Slow push in",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "I flipped the picture over to find my mother's neat handwriting: 'Maya didn't wake up today. I lost my baby girl.'",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, holding the back of the polaroid showing handwritten black ink in the dimly lit, dusty attic with exposed roof beams.",
+    "camera": "Extreme close-up on the handwritten text",
+    "transition": "Cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "The truth shattered my mind; I was never the daughter who grew up, just a lingering echo trapped in grief.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, looks up with tear-filled eyes, slightly translucent against the dimly lit, dusty attic with exposed roof beams.",
+    "camera": "Slow pull back centered on her face",
+    "transition": "Soft dissolve",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "The disconnected phone rings again, demanding to know if I finally understand why I can never leave this attic.",
+    "visual_prompt": "Vertical shot, Maya, an 18-year-old girl with messy hazel hair, wearing an oversized gray wool sweater and a silver key necklace, stands motionless staring at the ringing brass phone in the dimly lit, dusty attic with exposed roof beams as dusk hits.",
+    "camera": "Wide lock-off shot slowly fading to black",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Mom died, so who just called me?",
+  "title": "The Call in the Attic",
+  "caption": "The attic held secrets thicker than the dust, but none more bone-chilling than my mother\u2019s final request. I searched for closure, only to find that my entire life was a haunting manifestation of her grief. What if the person you see in the mirror isn't really there?",
+  "hashtags": [
+   "horror",
+   "ghoststory",
+   "cinematic",
+   "thriller",
+   "shortfilm",
+   "grief",
+   "paranormal",
+   "plotwist",
+   "darkfantasy",
+   "storytelling",
+   "haunted",
+   "mystery"
+  ]
+ }
+}

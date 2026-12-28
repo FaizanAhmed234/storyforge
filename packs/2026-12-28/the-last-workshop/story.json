@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Last Workshop",
+  "logline": "After discovering her own name carved inside a new casket in her grandfather's shop, a teenage girl uncovers a heartbreaking truth about her existence.",
+  "theme": "Grief and Acceptance",
+  "twist": "Maya is not a living girl investigating a mystery; she died three days ago, and her ghost only exists while her grieving grandfather builds caskets in her memory.",
+  "ending": "A haunting realization that echoes the opening line about who is truly stuck inside the workshop.",
+  "scenes": [
+   {
+    "narration": "I found my name carved inside a polished wooden casket in my grandfather\u2019s workshop tonight, right next to today's date.",
+    "visual_prompt": "Vertical cinematic shot of 17-year-old girl Maya with a messy brown ponytail, wearing an oversized denim jacket over a red hoodie, looking down in terror inside a dimly lit vintage carpentry workshop filled with wood shavings and warm tungsten lanterns.",
+    "camera": "Close-up slow tilt up from casket interior to her face",
+    "transition": "Cut",
+    "mood": "Uncanny"
+   },
+   {
+    "narration": "Grandpa always worked alone late at night, shaping mahogany for the local cemetery, but he never carved names inside the lids.",
+    "visual_prompt": "Vertical shot of 17-year-old girl Maya with a messy brown ponytail, wearing an oversized denim jacket over a red hoodie, examining rows of unfinished wooden caskets in a dimly lit vintage carpentry workshop with wood shavings on the floor.",
+    "camera": "Medium tracking shot",
+    "transition": "Dissolve",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "I dragged my fingertips across the freshly sanded edge, leaving a thin smudge of ash on the polished golden brown surface.",
+    "visual_prompt": "Vertical extreme close-up of the hand of 17-year-old girl Maya with her oversized denim jacket sleeve, touching carved letters on polished wood inside a dimly lit vintage carpentry workshop.",
+    "camera": "Macro detail shot",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Footsteps echoed down the wooden stairs, and Grandpa stepped into the yellow light, holding his worn silver chisels without a word.",
+    "visual_prompt": "Vertical shot of an elderly man entering the frame past 17-year-old girl Maya with a messy brown ponytail and denim jacket, standing in a dimly lit vintage carpentry workshop under warm tungsten lanterns.",
+    "camera": "Wide low-angle shot",
+    "transition": "Cut",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "I demanded to know why my name was etched inside, but he just stared through me with hollow, tear-filled eyes.",
+    "visual_prompt": "Vertical shot of 17-year-old girl Maya with a messy brown ponytail and denim jacket confronting an elderly carpenter in a dimly lit vintage carpentry workshop surrounded by wood shavings.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Cut",
+    "mood": "Emotional"
+   },
+   {
+    "narration": "He didn't answer my screams; instead, he picked up his hammer and began nailing the heavy lid completely shut right before me.",
+    "visual_prompt": "Vertical shot of the elderly carpenter hammering nails into a mahogany casket while 17-year-old girl Maya with a messy brown ponytail and red hoodie watches in panic in a dimly lit vintage carpentry workshop.",
+    "camera": "Fast pan and shaky focus",
+    "transition": "Cut",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "Panicking, I tried to grab his arm to stop him, but my hand passed straight through his sleeve like cold thin air.",
+    "visual_prompt": "Vertical close-up of 17-year-old girl Maya with a messy brown ponytail and denim jacket whose translucent hand passes through an old man's arm in a dimly lit vintage carpentry workshop with wood shavings.",
+    "camera": "Tight focus slow motion",
+    "transition": "Dissolve",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "That was when I noticed the framed photograph resting on his workbench\u2014a funeral portrait of me surrounded by white lilies.",
+    "visual_prompt": "Vertical shot of 17-year-old girl Maya with a messy brown ponytail looking at a framed photo of herself beside white flowers on a dusty table in a dimly lit vintage carpentry workshop.",
+    "camera": "Slow zoom in on the portrait",
+    "transition": "Cut",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "Grandpa whispered to the empty room that building these wooden boxes was the only way he could still feel my presence.",
+    "visual_prompt": "Vertical shot of the weeping elderly carpenter resting his head on a sealed casket, while translucent 17-year-old girl Maya in her denim jacket stands behind him in a dimly lit vintage carpentry workshop.",
+    "camera": "High-angle wide shot",
+    "transition": "Dissolve",
+    "mood": "Sorrowful"
+   },
+   {
+    "narration": "I didn't escape the wreck three days ago, and now I wonder whose ghost is truly trapped inside this quiet workshop tonight.",
+    "visual_prompt": "Vertical cinematic shot of 17-year-old girl Maya with a messy brown ponytail and red hoodie fading into golden light particles inside a dimly lit vintage carpentry workshop surrounded by caskets.",
+    "camera": "Slow pull back to full portrait vertical view",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her name was carved in the wood.",
+  "title": "The Last Workshop",
+  "caption": "She thought she was helping him finish his final order. Then she saw her own name on the lid and realized why no one else could see her.\n\nHow do you say goodbye when you don't know you've already left?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "ghoststories",
+   "grief",
+   "plottwist",
+   "emotional",
+   "storytelling",
+   "writer",
+   "darkfantasy",
+   "microfiction"
+  ]
+ }
+}
