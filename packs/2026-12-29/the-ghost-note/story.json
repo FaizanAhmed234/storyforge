@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Ghost Note",
+  "logline": "A pianist discovers that the song she plays only in her head is actually being physically recorded by strangers miles away.",
+  "theme": "The unexpected boundary between private thoughts and physical reality.",
+  "twist": "The strangers are not hearing her music; they are dying every time she plays a wrong note.",
+  "ending": "Are you listening to your thoughts, or are they listening to you?",
+  "scenes": [
+   {
+    "narration": "Stop thinking that melody right now, or someone across town is going to drop dead from it.",
+    "visual_prompt": "Close-up vertical video of Maya, 25, dark messy hair, wearing a worn gray hoodie, standing in a quiet, cluttered apartment.",
+    "camera": "Extreme close-up on eyes, rapid push in",
+    "transition": "Hard cut",
+    "mood": "Paranoid and tense"
+   },
+   {
+    "narration": "I never play the piano out loud anymore. I just think the chords inside my tired, restless head.",
+    "visual_prompt": "Medium shot of Maya, 25, dark messy hair, wearing a worn gray hoodie, staring blankly at a silent upright piano in her apartment.",
+    "camera": "Static eye-level shot",
+    "transition": "Smash cut",
+    "mood": "Quiet and isolated"
+   },
+   {
+    "narration": "Yesterday, my phone buzzed with a bizarre emergency alert. A stranger flatlined the exact second I missed a note.",
+    "visual_prompt": "Insert shot of Maya, 25, dark messy hair, looking down at her glowing smartphone screen in the dim apartment, pupils wide with fear.",
+    "camera": "Top-down macro shot",
+    "transition": "Fast zoom",
+    "mood": "Shocked realization"
+   },
+   {
+    "narration": "At first, I thought it was a cruel joke. A glitch in the matrix of my lonely, looping life.",
+    "visual_prompt": "Medium close-up of Maya, 25, dark messy hair, wearing a worn gray hoodie, biting her lip inside the dimly lit apartment.",
+    "camera": "Handheld tracking shot",
+    "transition": "Whip pan",
+    "mood": "Skeptical disbelief"
+   },
+   {
+    "narration": "So I tested it. I deliberately imagined a sharp, dissonant chord, feeling the bitter tension rise up.",
+    "visual_prompt": "Close-up of Maya, 25, dark messy hair, wearing a worn gray hoodie, gripping the sides of her head inside the apartment.",
+    "camera": "Push in slowly",
+    "transition": "Dissolve",
+    "mood": "Deliberate and chilling"
+   },
+   {
+    "narration": "Instantly, local news alerts flashed red across my screen. Another unexplained collapse in the downtown district.",
+    "visual_prompt": "Medium shot of Maya, 25, dark messy hair, wearing a worn gray hoodie, watching multiple breaking news banners glow on her phone in the apartment.",
+    "camera": "Low angle looking up",
+    "transition": "Quick cut",
+    "mood": "Horrified guilt"
+   },
+   {
+    "narration": "My mind is an instrument of destruction. Every stray thought is a hammer striking an invisible, fragile glass.",
+    "visual_prompt": "Close-up of Maya, 25, dark messy hair, wearing a worn gray hoodie, tears welling in her eyes inside the quiet apartment.",
+    "camera": "Slow orbit around face",
+    "transition": "Hard cut",
+    "mood": "Devastated realization"
+   },
+   {
+    "narration": "I tried to empty my brain, to think of nothing at all, but silence itself became a heavy burden.",
+    "visual_prompt": "Medium shot of Maya, 25, dark messy hair, wearing a worn gray hoodie, sitting cross-legged on the floor of her apartment.",
+    "camera": "High angle wide shot",
+    "transition": "Slow fade",
+    "mood": "Desperate and trapped"
+   },
+   {
+    "narration": "Now I am too terrified to sleep. Because even in my dreams, my fingers keep moving on the keys.",
+    "visual_prompt": "Close-up of Maya, 25, dark messy hair, wearing a worn gray hoodie, eyes bloodshot and wide awake in the dark apartment.",
+    "camera": "Jittery handheld close-up",
+    "transition": "Smash cut",
+    "mood": "Nightmarish terror"
+   },
+   {
+    "narration": "Be careful what song you play inside your head today. Someone out there is waiting for your final chord.",
+    "visual_prompt": "Extreme close-up of Maya, 25, dark messy hair, wearing a worn gray hoodie, staring directly into the camera lens inside the dark apartment.",
+    "camera": "Slow creepy zoom into pupil",
+    "transition": "Fade to black",
+    "mood": "Haunting and unresolved"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Her private melody was killing strangers.",
+  "title": "The Ghost Note",
+  "caption": "She thought the music inside her head belonged only to her. But every time her fingers slipped, someone miles away drew their final breath. How safe are your thoughts?",
+  "hashtags": [
+   "horror",
+   "psychologicalthriller",
+   "shortstory",
+   "darkfiction",
+   "suspense",
+   "creepy",
+   "pianomusic",
+   "unsettling",
+   "mystery",
+   "fiction"
+  ]
+ }
+}

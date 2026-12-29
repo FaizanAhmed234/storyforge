@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Smile Tax",
+  "logline": "A man living in a society where public smiling is legally mandated discovers that a frown carries a catastrophic financial penalty.",
+  "theme": "Forced happiness destroys genuine emotion.",
+  "twist": "The emotion-tracking meters don't measure internal joy; they measure how much money you owe the state.",
+  "ending": "If a tear costs a fortune, what price do we pay to feel alive?",
+  "scenes": [
+   {
+    "narration": "One tear cost me three hundred dollars. That is the price of grief in the City of Joy.",
+    "visual_prompt": "Close-up of Leo, a 25-year-old man with messy dark hair and a gray woolen sweater, standing in a brightly lit, sterile futuristic city street with a glowing digital counter floating near his face.",
+    "camera": "Extreme close-up on eye, tracking down to the tear, fast zoom out",
+    "transition": "Hard cut",
+    "mood": "Stark and oppressive"
+   },
+   {
+    "narration": "Leo, stop that right now, the Enforcers are watching. You know the law. Happiness is mandatory.",
+    "visual_prompt": "Medium shot of Leo, 25, dark hair, gray sweater, standing in the bright city street, looking nervously at a towering neon billboard flashing 'SMILE'.",
+    "camera": "Handheld medium shot, slight pan following his gaze",
+    "transition": "Quick whip pan",
+    "mood": "Paranoid and tense"
+   },
+   {
+    "narration": "My lips stretch into a fake grin. The digital counter above my head flashes green and ticks upward.",
+    "visual_prompt": "Medium close-up of Leo, 25, dark hair, gray sweater, forcing a rigid, unnatural smile as a green holographic number glows and rises above his forehead.",
+    "camera": "Push in slowly on his forced smile",
+    "transition": "Match cut",
+    "mood": "Artificial and chilling"
+   },
+   {
+    "narration": "Every morning, millions of us buy our mood with credit cards, renting the privilege of an upturned mouth.",
+    "visual_prompt": "Wide shot of Leo, 25, dark hair, gray sweater, walking past crowds of identical people wearing wide, manic, painted-on grins in a towering corporate plaza.",
+    "camera": "High-angle wide shot, static and symmetrical",
+    "transition": "Smooth slide",
+    "mood": "Bleak and dystopian"
+   },
+   {
+    "narration": "I reach the Ministry of Joy, desperate to pay off yesterday's debt before my account goes into the red.",
+    "visual_prompt": "Medium shot of Leo, 25, dark hair, gray sweater, pushing open heavy glass doors into a minimalist, blindingly white government lobby.",
+    "camera": "Tracking shot backing up in front of him",
+    "transition": "Hard cut",
+    "mood": "Sterile and intimidating"
+   },
+   {
+    "narration": "The clerk scans my retinal joy-index without a word. Her own smile never falters, even when she blinks.",
+    "visual_prompt": "Over-the-shoulder shot of Leo, 25, dark hair, gray sweater, facing a robotic clerk behind a glass desk who wears a permanent, unblinking plastic smile.",
+    "camera": "Over-the-shoulder, shallow depth of field",
+    "transition": "Quick cut",
+    "mood": "Unsettling and cold"
+   },
+   {
+    "narration": "Your account is depleted, citizen. One more sigh and your entire life's assets will be liquidated.",
+    "visual_prompt": "Close-up of the clerk's glowing terminal reflecting in Leo's wide, terrified eyes, showing a zero balance and flashing red warning alerts.",
+    "camera": "Push in rapidly on the reflection in his eyes",
+    "transition": "Fast zoom",
+    "mood": "Terrifying and urgent"
+   },
+   {
+    "narration": "I feel the terrible pressure build in my chest, a desperate human need to simply break down and cry.",
+    "visual_prompt": "Medium close-up of Leo, 25, dark hair, gray sweater, gripping his chest in the empty hallway, his forced smile trembling and beginning to crack.",
+    "camera": "Handheld shaky cam, tight on his face",
+    "transition": "Fade to slightly darker tone",
+    "mood": "Painful and claustrophobic"
+   },
+   {
+    "narration": "Then I look at the fine print on the receipt. We aren't paying for joy. We are paying the machine to harvest it.",
+    "visual_prompt": "Extreme close-up of Leo, 25, dark hair, gray sweater, reading a glowing digital receipt where the fine print shows a wire diagram linking smiles to a central power grid.",
+    "camera": "Slow tilt down the glowing receipt",
+    "transition": "Hard cut",
+    "mood": "Shocking and revelatory"
+   },
+   {
+    "narration": "If a tear costs a fortune, what price do we pay to feel alive?",
+    "visual_prompt": "Close-up of Leo, 25, dark hair, gray sweater, letting his smile completely drop into a neutral, defiant expression as the city lights go dark around him.",
+    "camera": "Static extreme close-up, holding on his deadpan face",
+    "transition": "Fade to black",
+    "mood": "Haunting and unresolved"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Smile. That'll cost you everything.",
+  "title": "The Smile Tax",
+  "caption": "In a world where happiness is legally mandated, keeping your lips turned upward is the only way to avoid bankruptcy. But when the meter starts running, you realize you aren't paying for joy\u2014you're funding your own despair. What is a genuine smile worth when your life savings depends on it?",
+  "hashtags": [
+   "dystopia",
+   "scifi",
+   "shortstory",
+   "thoughtprovoking",
+   "cinematic",
+   "darksci",
+   "storytelling",
+   "fiction",
+   "socialcommentary",
+   "creativewriting"
+  ]
+ }
+}
