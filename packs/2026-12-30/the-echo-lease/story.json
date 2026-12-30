@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Echo Lease",
+  "logline": "A man rents out his unspoken thoughts to lonely strangers, until he realizes someone else is living inside his mind.",
+  "theme": "Identity and ownership of internal life",
+  "twist": "The person renting his thoughts is actually his future self, trying to stop him from making the final sale.",
+  "ending": "Who is currently listening to the thoughts inside your head right now?",
+  "scenes": [
+   {
+    "narration": "My mind is completely empty, and people pay a fortune to rent the quiet space inside.",
+    "visual_prompt": "Close-up of Leo, 25, messy dark hair, wearing a gray hoodie, sitting in a stark white minimalist room.",
+    "camera": "Extreme close-up on eyes",
+    "transition": "hard cut",
+    "mood": "sterile"
+   },
+   {
+    "narration": "I plug the neural cable into my temple, transferring my raw, unspoken daily stream to the server.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, plugging a glowing blue cable into his right temple inside the stark white room.",
+    "camera": "Medium tracking shot",
+    "transition": "smooth pan",
+    "mood": "clinical"
+   },
+   {
+    "narration": "Lonely clients buy my silence to feel human again. They experience my unlived moments for an hour.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, watching digital data streams pulse on a transparent screen in the white room.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "quick zoom",
+    "mood": "detached"
+   },
+   {
+    "narration": "Today, the system flashed an error. Someone was already broadcasting inside my personal memory sector.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, staring wide-eyed at a flashing red warning prompt on the transparent screen.",
+    "camera": "Push in on face",
+    "transition": "jump cut",
+    "mood": "alarmed"
+   },
+   {
+    "narration": "A strange voice echoed in my head, warning me to pull the cable out immediately before midnight.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, grabbing his head in pain inside the white room, neon red lighting.",
+    "camera": "Low angle shaky cam",
+    "transition": "rapid fade",
+    "mood": "chaotic"
+   },
+   {
+    "narration": "I refused the warning. The rental check was too big. I needed the money to finally leave.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, smiling nervously while tapping a confirm button on the glowing console.",
+    "camera": "Medium shot",
+    "transition": "match cut",
+    "mood": "greedy"
+   },
+   {
+    "narration": "Suddenly, my own hand moved against my will, typing a message I had never planned to write.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, staring in horror as his right hand aggressively types on the glass keyboard.",
+    "camera": "Close-up on hands",
+    "transition": "fast push",
+    "mood": "terrified"
+   },
+   {
+    "narration": "The screen displayed the renter's identity. It was me, ten years older, screaming from inside the loop.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, seeing an older, scarred face appear on the monitor screen in the white room.",
+    "camera": "Two-shot reflection",
+    "transition": "slow dissolve",
+    "mood": "dread"
+   },
+   {
+    "narration": "He rented my brain to warn me that selling silence permanently locks you out of your own soul.",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, frantically pulling the glowing blue cable from his temple as sparks fly.",
+    "camera": "Dutch angle shaky cam",
+    "transition": "flash cut",
+    "mood": "panic"
+   },
+   {
+    "narration": "The cable snapped, but the voice remained. Who is currently listening to the thoughts inside your head right now?",
+    "visual_prompt": "Leo, 25, messy dark hair, gray hoodie, breathing heavily in complete darkness, a single blue LED blinking on his neck.",
+    "camera": "Slow pull back to black",
+    "transition": "fade to black",
+    "mood": "haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Who is whispering from inside my mind?",
+  "title": "The Echo Lease",
+  "caption": "I thought I was just renting out my silence to lonely strangers for easy cash. But tonight, the voice in my head started answering back\u2014and it knows every mistake I'm about to make.\n\nWould you sell your private thoughts to survive?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "cinematic",
+   "psychologicalthriller",
+   "mindbend",
+   "identity",
+   "twistaround",
+   "darkfiction",
+   "future",
+   "creativestorymaking"
+  ]
+ }
+}

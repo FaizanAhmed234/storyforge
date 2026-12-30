@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Cold Footprint",
+  "logline": "A detective tracking a missing girl in an abandoned train depot discovers the thermal footprint evidence points back to her own forgotten actions.",
+  "theme": "Guilt and Dissociation",
+  "twist": "The pursuer and the victim were the same person; the detective hunted down her own repressed crime.",
+  "ending": "A haunting realization that you cannot run from a truth stored inside your own hands.",
+  "scenes": [
+   {
+    "narration": "You are stepping on your own crime scene, and you do not even realize it yet. Look down closely right now.",
+    "visual_prompt": "Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat and black leather gloves, looking down at glowing thermal footprints on damp concrete inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Close-up tilted down",
+    "transition": "Cut",
+    "mood": "Suspenseful"
+   },
+   {
+    "narration": "Detective Maya sweeps her glowing thermal scanner across the freezing concrete of an abandoned train depot in the deep night.",
+    "visual_prompt": "Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat and black leather gloves, pointing a handheld thermal scanner across dim rusted tracks inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Medium tracking shot",
+    "transition": "Fade in",
+    "mood": "Mysterious"
+   },
+   {
+    "narration": "She is tracking a missing girl who vanished exactly one day ago, leaving behind only glowing heat trails of footprints.",
+    "visual_prompt": "Cyan neon glowing footprints leading down dark gravel paths beside decaying train cars, viewed by Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "POV moving forward",
+    "transition": "Cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "The heat trail leads deeper into the foggy dark, weaving between rusted train cars and broken glass along the floor.",
+    "visual_prompt": "Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat and black leather gloves, walking cautiously past broken glass and rusted train cars inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Wide shot following subject",
+    "transition": "Cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "Maya stops instantly as the scanner reveals the boot prints perfectly match the unique worn pattern on her own shoes.",
+    "visual_prompt": "Close-up of the glowing thermal print on the ground matching the exact boot sole of Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Extreme close-up",
+    "transition": "Match cut",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "On the rusty tracks, she spots a dropped silver pocket watch ticking rapidly backward, engraved clearly with her own full name.",
+    "visual_prompt": "Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat, picking up a tarnished silver pocket watch engraved with her name from rusted tracks inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "Panic shatters her focus as a second set of heavy glowing footprints appears right beside hers, running fast in terror.",
+    "visual_prompt": "Two overlapping sets of brightly glowing thermal footprints on dusty concrete beneath the flashlight of Maya, a 22-year-old female investigator with a sharp raven pixie cut, wearing a charcoal wool trench coat inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Low angle tilt up",
+    "transition": "Whip pan",
+    "mood": "Frantic"
+   },
+   {
+    "narration": "The scanner shows the victim and pursuer struggling fiercely until the two distinct sets of footprints suddenly merge into one.",
+    "visual_prompt": "Thermal imaging overlay showing two glowing silhouettes grappling on the wall before merging into a single standing figure, observed by Maya, a 22-year-old female investigator wearing a charcoal wool trench coat inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Medium static shot",
+    "transition": "Dissolve",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "Maya drops her thermal scanner in pure horror, looking down to find her leather gloves covered in wet crimson blood.",
+    "visual_prompt": "Maya, a 22-year-old female investigator with a sharp raven pixie cut, staring in terror at her blood-stained black leather gloves after dropping her device onto rusted tracks inside an abandoned, foggy train depot, vertical 9:16 frame.",
+    "camera": "Close-up on face and hands",
+    "transition": "Cut",
+    "mood": "Horrifying"
+   },
+   {
+    "narration": "You came here hunting a killer tonight, but the dark tracks prove your shattered mind was only hiding from yourself.",
+    "visual_prompt": "Maya, a 22-year-old female investigator with a sharp raven pixie cut, standing motionless in fog beside rusted tracks, her reflection distorted in a dirty train window inside an abandoned train depot, vertical 9:16 frame.",
+    "camera": "Slow zoom out to wide",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "She hunted a ghost. It was her.",
+  "title": "The Cold Footprint",
+  "caption": "Every step in the freezing depot brought her closer to the truth she buried. But finding the missing girl meant facing what her own mind tried to erase.\n\nHow do you arrest yourself for a crime you don't remember committing?",
+  "hashtags": [
+   "psychologicalthriller",
+   "shortfilm",
+   "cinematic",
+   "darkmystery",
+   "dissociation",
+   "storytelling",
+   "plottwist",
+   "thriller",
+   "filmmaking",
+   "mindbend"
+  ]
+ }
+}
