@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Birthday Loop",
+  "logline": "A man wakes up on his thirtieth birthday only to realize he is repeating the exact same day for the ten-thousandth time.",
+  "theme": "The psychological prison of eternal perfection.",
+  "twist": "He is not trapped by a curse; he programmed the simulation to escape a real tragedy.",
+  "ending": "Would you rather live a fake perfection forever, or wake up to a broken heart?",
+  "scenes": [
+   {
+    "narration": "My alarm rings at exactly seven AM, playing the same terrible pop song it has played for thirty years.",
+    "visual_prompt": "Close-up vertical video of Leo, 30, messy brown hair, wearing a gray cotton t-shirt, waking up in a sunlit minimalist bedroom.",
+    "camera": "Static close-up on the phone screen",
+    "transition": "Hard cut",
+    "mood": "Annoyed"
+   },
+   {
+    "narration": "I burn my tongue on the very first sip of coffee, just like yesterday, and the day before that.",
+    "visual_prompt": "Vertical medium shot of Leo, 30, messy brown hair, gray t-shirt, dropping a white mug in a modern clean kitchen.",
+    "camera": "Quick pan down following the mug",
+    "transition": "Smash cut",
+    "mood": "Frustrated"
+   },
+   {
+    "narration": "Every stranger on the crowded subway platform drops their phone at the exact same second. Every single time.",
+    "visual_prompt": "Vertical wide shot of Leo, 30, messy brown hair, gray t-shirt, standing on a bustling subway platform as people drop phones.",
+    "camera": "Whip pan left to right",
+    "transition": "Whip pan",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "At the office, my boss yells about the Q4 numbers, using the exact same misplaced coffee cup gesture.",
+    "visual_prompt": "Vertical over-the-shoulder shot of Leo, 30, messy brown hair, gray t-shirt, listening to an angry manager in a glass office.",
+    "camera": "Slow push-in on Leo's eyes",
+    "transition": "Match cut",
+    "mood": "Stifling"
+   },
+   {
+    "narration": "I try to scream a warning, but my vocal cords lock tight, refusing to break the sacred script.",
+    "visual_prompt": "Vertical close-up of Leo, 30, messy brown hair, gray t-shirt, mouth open in a silent scream under harsh office lights.",
+    "camera": "Extreme close-up on lips",
+    "transition": "J-cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I run out into the street and smash my fist hard against the brick wall, desperate for any new pain.",
+    "visual_prompt": "Vertical medium shot of Leo, 30, messy brown hair, gray t-shirt, punching a red brick alley wall in broad daylight.",
+    "camera": "Handheld shaky cam",
+    "transition": "Quick zoom",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Instead of bleeding, my skin glows blue and digital code scrolls rapidly across my bruised knuckles.",
+    "visual_prompt": "Vertical close-up of Leo's hand glowing with bright blue holographic data lines, messy brown hair visible in the top frame.",
+    "camera": "Macro shot tracking the skin",
+    "transition": "Glitch dissolve",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "A floating holographic window blinks open in front of my face, displaying a blinking progress bar at ninety-nine percent.",
+    "visual_prompt": "Vertical POV shot of Leo, 30, looking at a translucent floating UI window with code in an alleyway.",
+    "camera": "Tracking forward with the character",
+    "transition": "Digital wipe",
+    "mood": "Revelatory"
+   },
+   {
+    "narration": "I built this simulation to shield my mind from the horrific car crash that really killed my family today.",
+    "visual_prompt": "Vertical medium shot of Leo, 30, messy brown hair, gray t-shirt, staring blankly as a tear falls, digital sparks around him.",
+    "camera": "Slow orbit around Leo",
+    "transition": "Fade to black",
+    "mood": "Heartbreaking"
+   },
+   {
+    "narration": "Would you rather live a fake perfection forever, or wake up to a broken heart?",
+    "visual_prompt": "Vertical close-up of Leo, 30, messy brown hair, gray t-shirt, looking directly into the camera lens with a haunting gaze.",
+    "camera": "Locked-off center framing",
+    "transition": "Fade out",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Ten thousand birthdays. Zero surprises left.",
+  "title": "The Birthday Loop",
+  "caption": "Living the same perfect day loses its magic around loop 9,999. But when reality is too heavy to face, paradise quickly becomes a padded cell.\n\nWould you press play on the tragedy, or stay forever numb?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "timeloop",
+   "existential",
+   "cinematic",
+   "mindbend",
+   "storytelling",
+   "thriller",
+   "simulation",
+   "writing"
+  ]
+ }
+}

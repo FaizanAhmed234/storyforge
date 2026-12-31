@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Borrowed Breath",
+  "logline": "A man living in a smog-choked city purchases premium canned oxygen, only to realize the clean air belongs to his future self.",
+  "theme": "time and mortality",
+  "twist": "The oxygen he is buying comes from the very last days of his own extended life, shortening his total lifespan to pay for it.",
+  "ending": "Would you buy extra tomorrows if it meant stealing them from your final days?",
+  "scenes": [
+   {
+    "narration": "My lungs were dying in this smog, so I bought the most expensive canned mountain air in the entire city.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, stands in a cramped neon-lit concrete apartment.",
+    "camera": "Extreme close-up on Leo's face, shaking hands holding a silver canister.",
+    "transition": "Hard cut",
+    "mood": "claustrophobic and tense"
+   },
+   {
+    "narration": "One breath tasted like pine trees and pure freedom. I finally felt alive inside my own heavy chest.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, inhales deeply from the silver canister inside his cramped apartment.",
+    "camera": "Medium shot tracking the canister to his mouth.",
+    "transition": "Smooth match cut",
+    "mood": "relieved and hopeful"
+   },
+   {
+    "narration": "The salesman smiled and said premium oxygen is never free. It requires a direct payment from your personal account.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, looks down at a digital receipt glowing red on his phone.",
+    "camera": "Close-up on the glowing red screen.",
+    "transition": "Quick pan",
+    "mood": "uneasy and suspicious"
+   },
+   {
+    "narration": "The currency wasn't money. The store app demanded a strange deposit labeled simply as remaining vital lifespan hours.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, stares in shock at the phone display showing hours ticking down.",
+    "camera": "Push in on Leo's widening eyes.",
+    "transition": "Fast zoom",
+    "mood": "shocked and panicked"
+   },
+   {
+    "narration": "I laughed it off as a sick corporate joke. I breathed in a second lungful of that crisp, sweet mountain air.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, nervously laughs and takes another hit from the silver canister.",
+    "camera": "Medium portrait shot.",
+    "transition": "Cut on action",
+    "mood": "reckless and defiant"
+   },
+   {
+    "narration": "Suddenly, a sharp pain pierced my ribs. My phone buzzed with an urgent notification from the life insurance registry.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, clutches his chest in sudden agony as his phone flashes red.",
+    "camera": "Low angle shaking slightly.",
+    "transition": "Hard cut",
+    "mood": "alarming and painful"
+   },
+   {
+    "narration": "The app update showed my projected death date shifting backward by five whole years. Right before my trembling eyes.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, stares at the phone screen where a digital clock rapidly counts backward.",
+    "camera": "Extreme close-up on the dropping numbers.",
+    "transition": "Slow push in",
+    "mood": "dreadful and horrifying"
+   },
+   {
+    "narration": "This air wasn't imported from distant mountains. It was being extracted directly from my own distant future self.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, drops the silver canister as it rolls across the concrete floor.",
+    "camera": "High angle tracking the falling cylinder.",
+    "transition": "Whip pan",
+    "mood": "devastating realization"
+   },
+   {
+    "narration": "Every deep, clean breath I traded for today stole a heartbeat from the old man I was supposed to become.",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, gasps for air in the smoggy room, coughing heavily.",
+    "camera": "Handheld medium shot, pulsing focus.",
+    "transition": "Slow fade",
+    "mood": "tragic and breathless"
+   },
+   {
+    "narration": "Would you buy extra tomorrows if it meant stealing them from your final days?",
+    "visual_prompt": "Leo, 30-year-old man with messy brown hair wearing a dirty gray hoodie, looks directly into the camera lens with tearful, hollow eyes.",
+    "camera": "Direct-to-camera lock off, static frame.",
+    "transition": "Fade to black",
+    "mood": "haunting and unforgettable"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Buying clean air from my future self.",
+  "title": "The Borrowed Breath",
+  "caption": "In a city choking on smog, canned oxygen is the ultimate luxury. But every deep breath of pure air feels suspiciously familiar... like a memory I haven't lived yet. How much of your future would you trade just to breathe today?",
+  "hashtags": [
+   "shortstory",
+   "scifi",
+   "timetravel",
+   "dystopian",
+   "existential",
+   "cinematic",
+   "writing",
+   "twist",
+   "fiction",
+   "mortality"
+  ]
+ }
+}
