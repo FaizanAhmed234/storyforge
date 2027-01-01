@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Permanent Draft",
+  "logline": "A writer discovers that every word she deletes in her digital novel instantly erases real memories from her own mind.",
+  "theme": "The cost of editing life",
+  "twist": "Deleting the final chapter doesn't just erase the book; it erases her entire existence.",
+  "ending": "A blank screen stares back, wondering who used to sit here.",
+  "scenes": [
+   {
+    "narration": "Every single word I delete from my manuscript physically vanishes from my actual brain inside my skull.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, sitting at a glowing laptop in a dark bedroom.",
+    "camera": "Extreme close-up on terrified eyes, then pan to screen",
+    "transition": "hard cut",
+    "mood": "dread"
+   },
+   {
+    "narration": "I discovered the terrifying truth when I cut a paragraph about my tenth birthday and forgot my mother's face.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, staring blankly at a blurred photo frame on her desk.",
+    "camera": "Medium shot, shallow depth of field",
+    "transition": "smooth dissolve",
+    "mood": "confusion"
+   },
+   {
+    "narration": "My editor demands a tighter plot. She wants me to slash fifty thousand words from this massive draft.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, typing frantically while holding her temples in pain.",
+    "camera": "Over-the-shoulder tracking shot",
+    "transition": "fast cut",
+    "mood": "panic"
+   },
+   {
+    "narration": "If I obey her and delete the chapters, entire years of my childhood will completely dissolve into nothingness.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, looking at her hands shaking over the mechanical keyboard.",
+    "camera": "Close-up on trembling fingers",
+    "transition": "match cut",
+    "mood": "terror"
+   },
+   {
+    "narration": "I highlight the entire romance arc, the hardest months of my life, and my chest goes hollow.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, cursor highlighting blocks of red text on screen.",
+    "camera": "Push in on the glowing monitor",
+    "transition": "slow zoom",
+    "mood": "chilling"
+   },
+   {
+    "narration": "With one tap of the backspace key, my first love's voice vanishes from my memory forever.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, gasping for air as a tear rolls down her cheek.",
+    "camera": "Medium close-up, dramatic side lighting",
+    "transition": "hard cut",
+    "mood": "heartbroken"
+   },
+   {
+    "narration": "The publishing contract is worth a fortune, but every deleted sentence trades my identity for cash.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, bank notification popping up next to the Word document.",
+    "camera": "Insert shot of laptop screen",
+    "transition": "quick pan",
+    "mood": "despair"
+   },
+   {
+    "narration": "Now comes the final test. My editor says cut the ending or lose the whole book deal.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, staring at the cursor blinking at the very top line.",
+    "camera": "Wide shot of the lonely room",
+    "transition": "slow dissolve",
+    "mood": "suspense"
+   },
+   {
+    "narration": "I select everything from page one to the very end and press delete without any hesitation.",
+    "visual_prompt": "Maya, 25, messy dark hair, grey hoodie, finger hitting the delete key in slow motion.",
+    "camera": "Macro shot of keyboard key",
+    "transition": "flash cut",
+    "mood": "shock"
+   },
+   {
+    "narration": "The screen is completely blank now. Tell me, reader, who am I if nobody remembers me?",
+    "visual_prompt": "An empty glowing laptop screen in a dark, silent room with no person sitting there.",
+    "camera": "Static wide shot",
+    "transition": "fade to black",
+    "mood": "haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Every word deleted steals a memory.",
+  "title": "The Permanent Draft",
+  "caption": "She thought she was just refining her masterpiece. But every backspace carved a hollow space in her mind, until erasing the ending meant erasing herself. What would you sacrifice for the perfect story?",
+  "hashtags": [
+   "writing",
+   "writerlife",
+   "scifi",
+   "shortstory",
+   "mindblown",
+   "thriller",
+   "booktok",
+   "writingcommunity",
+   "darkfantasy",
+   "existential"
+  ]
+ }
+}

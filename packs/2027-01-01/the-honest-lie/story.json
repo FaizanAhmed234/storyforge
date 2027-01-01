@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Honest Lie",
+  "logline": "A woman discovers her mirror doesn't reflect her movements, but her future regrets.",
+  "theme": "The weight of unspoken truth",
+  "twist": "The mirror isn't showing tomorrow; it's showing what she refused to say today.",
+  "ending": "If your reflection starts packing a bag, do you stay or do you help it leave?",
+  "scenes": [
+   {
+    "narration": "My reflection just blinked three seconds before I did. That is not a glitch.",
+    "visual_prompt": "Close-up of Maya, 25, dark messy bun, wearing an oversized green hoodie, standing in a dim apartment bathroom, staring at a foggy bathroom mirror.",
+    "camera": "Extreme close-up on eyes, static, sudden snap zoom",
+    "transition": "Hard cut",
+    "mood": "Unsettling"
+   },
+   {
+    "narration": "I froze, my heart hammering against my ribs, but the glass Maya reached out and touched the cold surface.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, inside the dim apartment bathroom, watching her mirror hand press against the glass while her real hand stays at her side.",
+    "camera": "Medium shot over the shoulder",
+    "transition": "Smash cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "She mouthed a single word to me: Leave. Right before she grabbed a packed suitcase from the floor.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, in the dim apartment bathroom, staring wide-eyed as the reflection hoists a heavy travel bag.",
+    "camera": "Push in slowly on the mirror",
+    "transition": "Quick whip pan",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "I laughed it off, stepping back into my messy living room. I have a great job. I have a fianc\u00e9.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, walking backward out of the bathroom into a warm, cluttered apartment living room with fairy lights.",
+    "camera": "Tracking shot following Maya",
+    "transition": "Match cut",
+    "mood": "Nervous relief"
+   },
+   {
+    "narration": "Then Leo walked through the front door, smiling that easy, practiced smile he always wears.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, watching Leo, 26, blonde curly hair, wearing a sleek grey jacket, enter the cluttered apartment living room.",
+    "camera": "Two-shot, eye level",
+    "transition": "Dissolve",
+    "mood": "Deceptive calm"
+   },
+   {
+    "narration": "He kissed my cheek, smelling like rain and expensive cologne, telling me how much he missed me all day.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, standing stiffly as Leo kisses her cheek in the warm-lit living room.",
+    "camera": "Close-up on Maya's unresponsive face",
+    "transition": "Jump cut",
+    "mood": "Hollow"
+   },
+   {
+    "narration": "Except, I checked my phone history. He hadn't been at work. He had been standing outside my apartment for hours.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, looking down at a lit smartphone screen showing a red map pin in the dark living room.",
+    "camera": "Insert shot of phone screen to Maya's face",
+    "transition": "Fast zoom",
+    "mood": "Chilling"
+   },
+   {
+    "narration": "The air grew freezing cold. I looked past him at the hallway mirror hanging by the front door.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, turning her head sharply toward a full-length hallway mirror reflecting the apartment entrance.",
+    "camera": "Whip pan to the hallway mirror",
+    "transition": "Hard cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "In the glass, I wasn't standing here. The mirror Maya was already gone, and the door was wide open.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, looking at the empty glass of the hallway mirror showing an open staircase outside.",
+    "camera": "Wide shot framing Maya and the empty mirror",
+    "transition": "Slow fade",
+    "mood": "Desolate"
+   },
+   {
+    "narration": "The glass doesn't show the future. It shows the truth you are too cowardly to admit.",
+    "visual_prompt": "Maya, 25, dark messy bun, green hoodie, standing alone in the dark hallway as the front door begins to slowly creak open.",
+    "camera": "Static low angle looking up at Maya",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Your mirror knows every secret you keep.",
+  "title": "The Honest Lie",
+  "caption": "She thought the glass was showing her tomorrow. Then she realized it was just replaying the words trapped in her throat.\n\nWhat would your reflection expose if it stopped lying to you?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "psychologicalthriller",
+   "darkfantasy",
+   "storytelling",
+   "mystery",
+   "creativewriting",
+   "suspense",
+   "microfiction",
+   "mindbending"
+  ]
+ }
+}

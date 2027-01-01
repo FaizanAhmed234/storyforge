@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Decibel Debt",
+  "logline": "A teenager discovers a device that lets him purchase silence, only to realize the quiet moments are being stolen from the people he loves most.",
+  "theme": "The hidden cost of peace",
+  "twist": "The silent hours he buys are paid for by permanently erasing his mother's spoken memories.",
+  "ending": "If silence costs this much, how loud will my final goodbye be?",
+  "scenes": [
+   {
+    "narration": "Silence has a price tag, and I just bought thirty minutes of absolute peace in my noisy house.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, stands in a brightly lit, chaotic suburban kitchen, holding a sleek glowing black dial.",
+    "camera": "Close-up on the glowing dial",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "The screaming blender downstairs vanishes instantly. The neighborhood dogs stop barking. Pure, heavy quiet wraps around me like a blanket.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, sits on his bedroom floor, looking relieved as his shoulders drop.",
+    "camera": "Medium tracking shot",
+    "transition": "Smash cut",
+    "mood": "Relieved"
+   },
+   {
+    "narration": "My little sister walks into my room, her mouth moving furiously, but no sound comes out of her open lips.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, watches his younger sister enter his room with an urgent expression, her mouth forming silent words.",
+    "camera": "Over-the-shoulder shot",
+    "transition": "Match cut",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "I laugh, thinking the dial is just a noise-canceling gadget. But then my mother rushes in, panic in her wide eyes.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, sits on his bedroom floor as his stressed mother bursts through the doorway, hands flying to her face.",
+    "camera": "Rapid push-in on mother's face",
+    "transition": "Whip pan",
+    "mood": "Alarmed"
+   },
+   {
+    "narration": "She tries to scream my name, yet her throat produces nothing. She grabs a notepad and scribbles a frantic message.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, stares in shock as his mother frantically writes with a red marker on a paper pad.",
+    "camera": "Insert shot of the notepad",
+    "transition": "Hard cut",
+    "mood": "Terrifying"
+   },
+   {
+    "narration": "I look down at the device. The digital display flashes a warning: Sound transferred. Memory collateral seized.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, stares at the glowing screen of the dial in his trembling palm, reading red warning text.",
+    "camera": "Extreme close-up on the glowing screen",
+    "transition": "Quick zoom",
+    "mood": "Dread"
+   },
+   {
+    "narration": "The dial didn't block the noise. It traded my mother's voice to buy me thirty minutes of sweet quiet.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, looks up slowly from the dial toward his mother with a shattered expression.",
+    "camera": "Medium close-up",
+    "transition": "Slow fade",
+    "mood": "Heartbroken"
+   },
+   {
+    "narration": "She stares at me, tears spilling down her cheeks, realizing she can never tell me she loves me again.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, watches his mother collapse softly against the doorframe, crying silently.",
+    "camera": "Wide emotional shot",
+    "transition": "Dissolve",
+    "mood": "Devastating"
+   },
+   {
+    "narration": "I frantically spin the dial backward, begging the machine to take the silence back, to restore her voice.",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, violently twists the glowing black dial in circles, desperate tears in his eyes.",
+    "camera": "Handheld spinning motion",
+    "transition": "Fast cut",
+    "mood": "Frenzied"
+   },
+   {
+    "narration": "The room stays dead, hollow, and still. If silence costs this much, how loud will my final goodbye be?",
+    "visual_prompt": "Leo, 17 with messy dark hair wearing a black hoodie, sits frozen in an utterly silent room, looking directly into the camera lens.",
+    "camera": "Slow pull-back to total darkness",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Silence isn't free. It costs their voices.",
+  "title": "The Decibel Debt",
+  "caption": "Every quiet moment he buys steals a spoken memory from the person he loves most. How much noise would you endure to keep their words?",
+  "hashtags": [
+   "shortfilm",
+   "cinematic",
+   "storytelling",
+   "scifi",
+   "mindblown",
+   "thriller",
+   "emotional",
+   "shortstory",
+   "dramatiktok",
+   "plottwist"
+  ]
+ }
+}
