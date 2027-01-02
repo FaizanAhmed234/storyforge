@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Ghost Painter",
+  "logline": "An aspiring street artist discovers his murals are magically painting themselves before he arrives, until he finds out who the real canvas is.",
+  "theme": "Identity and creation",
+  "twist": "The murals are not predicting the future; they are painting Leo's final moments of life in real-time.",
+  "ending": "Who is holding the brush when the wall finally runs out of space?",
+  "scenes": [
+   {
+    "narration": "My graffiti appears on brick walls overnight, completely defying every law of street art and urban physics.",
+    "visual_prompt": "Leo, 22, messy brown curls, wearing a paint-splattered black hoodie, standing in a glowing neon alleyway in downtown Chicago.",
+    "camera": "Extreme close-up tracking shot",
+    "transition": "hard cut",
+    "mood": "mysterious"
+   },
+   {
+    "narration": "I never touched a spray can for this masterpiece, yet my signature drips fresh crimson paint in the cold alley.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, staring at a giant mural of a glowing red bird on a dark brick wall.",
+    "camera": "Low angle push in",
+    "transition": "match cut",
+    "mood": "tense"
+   },
+   {
+    "narration": "Crowds gather every morning to praise my phantom talent, completely unaware I am just as terrified as they are.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, hiding in a crowd watching people take photos of the mysterious mural.",
+    "camera": "Over-the-shoulder panning shot",
+    "transition": "smooth wipe",
+    "mood": "uneasy"
+   },
+   {
+    "narration": "Today the wall shows me trapped behind thick iron glass, screaming silently while the city rushes past my face.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, gasping as he looks at a mural depicting himself trapped inside a glass box.",
+    "camera": "Rapid zoom into the painted face",
+    "transition": "hard cut",
+    "mood": "dread"
+   },
+   {
+    "narration": "I run my fingers across the damp paint and realize it smells intensely of copper, iron, and fresh human blood.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, touching the wet red paint on the brick wall with a trembling hand.",
+    "camera": "Macro insert shot",
+    "transition": "slow fade",
+    "mood": "chilling"
+   },
+   {
+    "narration": "Every stroke matches my heartbeat, pounding faster against my ribs as the painted shadows stretch out toward the street.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, clutching his chest in fear as shadows on the wall move independently.",
+    "camera": "Handheld jittery medium shot",
+    "transition": "quick cut",
+    "mood": "claustrophobic"
+   },
+   {
+    "narration": "The faceless artist hiding in the dark alley finally steps forward, holding a rusted can filled with crimson liquid.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, turning around slowly to face a dark figure holding a glowing red spray can.",
+    "camera": "Reverse arc shot",
+    "transition": "hard cut",
+    "mood": "terrifying"
+   },
+   {
+    "narration": "It is not a stranger standing in the shadows. It is my own reflection, painting my final breath onto the brick.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, staring face-to-face with an exact phantom copy of himself holding a brush.",
+    "camera": "Symmetrical wide shot",
+    "transition": "slow zoom",
+    "mood": "surreal"
+   },
+   {
+    "narration": "The wall completes the very last stroke of my fading face, sealing my body inside the cold concrete forever.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, dissolving slowly into glowing red paint as he touches the brick wall.",
+    "camera": "High angle pull back",
+    "transition": "dissolve",
+    "mood": "haunting"
+   },
+   {
+    "narration": "My graffiti appeared on brick walls overnight, completely defying every law of urban physics until I became the wall.",
+    "visual_prompt": "Leo, 22, messy brown curls, black hoodie, completely merged into the brick mural as strangers walk past ignoring him.",
+    "camera": "Static wide shot",
+    "transition": "fade to black",
+    "mood": "sorrowful"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "His murals were predicting his final hours.",
+  "title": "The Ghost Painter",
+  "caption": "Leo thought he had a mysterious collaborator painting the city walls by night. But as the final mural began to take shape, he realized the canvas wasn't the brick.\n\nWho is really creating your life?",
+  "hashtags": [
+   "shortstory",
+   "cinematic",
+   "plottwist",
+   "streetart",
+   "mystery",
+   "darkfantasy",
+   "creativewriting",
+   "thriller",
+   "identity",
+   "artistic"
+  ]
+ }
+}

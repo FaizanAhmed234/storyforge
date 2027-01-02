@@ -1,0 +1,98 @@
+{
+ "story": {
+  "title": "The Silence Tax",
+  "logline": "A man living in a world where every spoken word costs money discovers he has been charged for words he never said.",
+  "theme": "Surveillance of human expression",
+  "twist": "The billing system does not record living voices, but rather the thoughts people desperately try to keep hidden.",
+  "ending": "If silence is a crime, what is the price of a truly quiet mind?",
+  "scenes": [
+   {
+    "narration": "Every single word you speak drains your bank account. I learned this the hard way today.",
+    "visual_prompt": "Close-up of Leo, 25, messy dark hair, wearing a worn gray hoodie, standing in a dimly lit concrete room looking at a glowing digital meter on his wrist.",
+    "camera": "Extreme close-up on the glowing red digital meter, tracking up to his tense face.",
+    "transition": "Hard cut",
+    "mood": "Tense"
+   },
+   {
+    "narration": "My daily balance flashed red. The meter demanded payment for sentences I never even uttered out loud.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, in the same concrete room, touching his throat in panic as the meter blinks frantically.",
+    "camera": "Medium shot, shaky hand-held perspective.",
+    "transition": "Quick pan",
+    "mood": "Panicked"
+   },
+   {
+    "narration": "I whispered an apology to the empty room. Instantly, the machine charged me double for doubting it.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, staring wide-eyed at the glowing red numbers jumping higher on his wrist.",
+    "camera": "Close-up on his terrified eyes reflecting the red numbers.",
+    "transition": "Match cut",
+    "mood": "Dread"
+   },
+   {
+    "narration": "Fear gripped my chest. If I kept breathing, would the system tax the air in my lungs too?",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, pressing his back against the cold concrete wall, chest heaving.",
+    "camera": "Wide angle, making the room feel suffocating and small.",
+    "transition": "Slow zoom",
+    "mood": "Claustrophobic"
+   },
+   {
+    "narration": "I clamped my hand over my mouth, vowing to remain completely silent for the rest of eternity.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, physically pressing his palm tightly across his mouth in absolute desperation.",
+    "camera": "Tight profile shot focusing on his locked jaw.",
+    "transition": "Jump cut",
+    "mood": "Desperate"
+   },
+   {
+    "narration": "Yet the meter kept spinning. The digits raced upward, stealing my savings while my lips stayed sealed.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, watching the wrist meter blur with rapidly ascending numbers despite his closed mouth.",
+    "camera": "Rapid push-in on the spinning digits.",
+    "transition": "Fast dissolve",
+    "mood": "Surreal"
+   },
+   {
+    "narration": "I grabbed a heavy wrench from the floor and smashed the screen into a million glowing pieces.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, swinging a heavy iron wrench down onto his own wrist device in fury.",
+    "camera": "Low angle, high-impact action shot with sparks flying.",
+    "transition": "Smash cut",
+    "mood": "Aggressive"
+   },
+   {
+    "narration": "As the glass shattered, a cold synthesized voice echoed from the metal shards inside my skin.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, staring down at his bleeding wrist as tiny blue wires wiggle out of the wound.",
+    "camera": "Macro lens focusing on the exposed wires beneath his skin.",
+    "transition": "Slow motion",
+    "mood": "Eerie"
+   },
+   {
+    "narration": "The machine wasn't tracking my voice at all. It was charging me for the thoughts I tried to hide.",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, falling backward in sheer horror as the blue wires project a floating holographic text of his secret thoughts.",
+    "camera": "Pull-back wide shot revealing walls covered in projected text.",
+    "transition": "Whip pan",
+    "mood": "Shocking"
+   },
+   {
+    "narration": "If silence is just another taxable crime, what is the true price of a truly quiet mind?",
+    "visual_prompt": "Leo, 25, messy dark hair, wearing a worn gray hoodie, sitting motionless in complete darkness as holographic words swirl around his head.",
+    "camera": "Static wide shot slowly fading to absolute black.",
+    "transition": "Fade to black",
+    "mood": "Haunting"
+   }
+  ]
+ },
+ "caption": {
+  "hook": "Charged for the words you never said.",
+  "title": "The Silence Tax",
+  "caption": "In a world where speech is a luxury, keeping quiet used to be free. But when the ledger bills him for midnight thoughts he kept locked inside, Arthur realizes his mind was never his own. What is your silence really costing you?",
+  "hashtags": [
+   "scifi",
+   "shortstory",
+   "dystopian",
+   "surveillance",
+   "mindcontrol",
+   "cinematic",
+   "thoughtprovoking",
+   "cyberpunk",
+   "writing",
+   "darkscifi"
+  ]
+ }
+}
